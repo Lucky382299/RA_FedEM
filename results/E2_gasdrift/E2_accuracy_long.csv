@@ -1,0 +1,1891 @@
+anchors_per_gas,seed,batch,method,accuracy,n_test,q_alpha,q_beta,p0
+1,0,2,No compensation,0.8659127625201939,1238,0.001,0.0001,0.1
+1,0,2,Reference-free normalisation,0.7915993537964459,1238,0.001,0.0001,0.1
+1,0,2,"Anchored refit, current batch",0.624394184168013,1238,0.001,0.0001,0.1
+1,0,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.001,0.0001,0.1
+1,0,2,RA-FedEM tracking,0.8925686591276252,1238,0.001,0.0001,0.1
+1,0,2,Classifier retrained with anchors,0.9353796445880452,1238,0.001,0.0001,0.1
+1,0,2,Oracle affine (all labels),0.777059773828756,1238,0.001,0.0001,0.1
+1,0,3,No compensation,0.6862745098039216,1581,0.001,0.0001,0.1
+1,0,3,Reference-free normalisation,0.8311195445920304,1581,0.001,0.0001,0.1
+1,0,3,"Anchored refit, current batch",0.5066413662239089,1581,0.001,0.0001,0.1
+1,0,3,"Anchoring, carried forward (no update)",0.7020872865275142,1581,0.001,0.0001,0.1
+1,0,3,RA-FedEM tracking,0.7065148640101202,1581,0.001,0.0001,0.1
+1,0,3,Classifier retrained with anchors,0.9209361163820367,1581,0.001,0.0001,0.1
+1,0,3,Oracle affine (all labels),0.5477545857052498,1581,0.001,0.0001,0.1
+1,0,4,No compensation,0.7051282051282052,156,0.001,0.0001,0.1
+1,0,4,Reference-free normalisation,0.6858974358974359,156,0.001,0.0001,0.1
+1,0,4,"Anchored refit, current batch",0.6474358974358975,156,0.001,0.0001,0.1
+1,0,4,"Anchoring, carried forward (no update)",0.8141025641025641,156,0.001,0.0001,0.1
+1,0,4,RA-FedEM tracking,0.7884615384615384,156,0.001,0.0001,0.1
+1,0,4,Classifier retrained with anchors,0.7564102564102564,156,0.001,0.0001,0.1
+1,0,4,Oracle affine (all labels),0.4423076923076923,156,0.001,0.0001,0.1
+1,0,5,No compensation,0.34375,192,0.001,0.0001,0.1
+1,0,5,Reference-free normalisation,0.7552083333333334,192,0.001,0.0001,0.1
+1,0,5,"Anchored refit, current batch",0.6927083333333334,192,0.001,0.0001,0.1
+1,0,5,"Anchoring, carried forward (no update)",0.6979166666666666,192,0.001,0.0001,0.1
+1,0,5,RA-FedEM tracking,0.71875,192,0.001,0.0001,0.1
+1,0,5,Classifier retrained with anchors,0.9010416666666666,192,0.001,0.0001,0.1
+1,0,5,Oracle affine (all labels),0.6979166666666666,192,0.001,0.0001,0.1
+1,0,6,No compensation,0.4385353095030514,2294,0.001,0.0001,0.1
+1,0,6,Reference-free normalisation,0.9197907585004359,2294,0.001,0.0001,0.1
+1,0,6,"Anchored refit, current batch",0.8374019180470793,2294,0.001,0.0001,0.1
+1,0,6,"Anchoring, carried forward (no update)",0.7101133391455972,2294,0.001,0.0001,0.1
+1,0,6,RA-FedEM tracking,0.7380122057541413,2294,0.001,0.0001,0.1
+1,0,6,Classifier retrained with anchors,0.942458587619878,2294,0.001,0.0001,0.1
+1,0,6,Oracle affine (all labels),0.7179598953792502,2294,0.001,0.0001,0.1
+1,0,7,No compensation,0.44413640144164124,3607,0.001,0.0001,0.1
+1,0,7,Reference-free normalisation,0.6340449126698087,3607,0.001,0.0001,0.1
+1,0,7,"Anchored refit, current batch",0.41946215691710564,3607,0.001,0.0001,0.1
+1,0,7,"Anchoring, carried forward (no update)",0.574715830329914,3607,0.001,0.0001,0.1
+1,0,7,RA-FedEM tracking,0.574993069032437,3607,0.001,0.0001,0.1
+1,0,7,Classifier retrained with anchors,0.6598281120044358,3607,0.001,0.0001,0.1
+1,0,7,Oracle affine (all labels),0.4918214582755753,3607,0.001,0.0001,0.1
+1,0,8,No compensation,0.2986111111111111,288,0.001,0.0001,0.1
+1,0,8,Reference-free normalisation,0.53125,288,0.001,0.0001,0.1
+1,0,8,"Anchored refit, current batch",0.4513888888888889,288,0.001,0.0001,0.1
+1,0,8,"Anchoring, carried forward (no update)",0.4236111111111111,288,0.001,0.0001,0.1
+1,0,8,RA-FedEM tracking,0.4583333333333333,288,0.001,0.0001,0.1
+1,0,8,Classifier retrained with anchors,0.6909722222222222,288,0.001,0.0001,0.1
+1,0,8,Oracle affine (all labels),0.5590277777777778,288,0.001,0.0001,0.1
+1,0,9,No compensation,0.3448275862068966,464,0.001,0.0001,0.1
+1,0,9,Reference-free normalisation,0.6142241379310345,464,0.001,0.0001,0.1
+1,0,9,"Anchored refit, current batch",0.5086206896551724,464,0.001,0.0001,0.1
+1,0,9,"Anchoring, carried forward (no update)",0.4849137931034483,464,0.001,0.0001,0.1
+1,0,9,RA-FedEM tracking,0.49137931034482757,464,0.001,0.0001,0.1
+1,0,9,Classifier retrained with anchors,0.875,464,0.001,0.0001,0.1
+1,0,9,Oracle affine (all labels),0.46336206896551724,464,0.001,0.0001,0.1
+1,0,10,No compensation,0.4468558708959377,3594,0.001,0.0001,0.1
+1,0,10,Reference-free normalisation,0.44212576516416247,3594,0.001,0.0001,0.1
+1,0,10,"Anchored refit, current batch",0.44741235392320533,3594,0.001,0.0001,0.1
+1,0,10,"Anchoring, carried forward (no update)",0.5178074568725654,3594,0.001,0.0001,0.1
+1,0,10,RA-FedEM tracking,0.5144685587089594,3594,0.001,0.0001,0.1
+1,0,10,Classifier retrained with anchors,0.6741791875347802,3594,0.001,0.0001,0.1
+1,0,10,Oracle affine (all labels),0.30662214802448523,3594,0.001,0.0001,0.1
+1,1,2,No compensation,0.8659127625201939,1238,0.001,0.0001,0.1
+1,1,2,Reference-free normalisation,0.7915993537964459,1238,0.001,0.0001,0.1
+1,1,2,"Anchored refit, current batch",0.7552504038772213,1238,0.001,0.0001,0.1
+1,1,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.001,0.0001,0.1
+1,1,2,RA-FedEM tracking,0.8949919224555735,1238,0.001,0.0001,0.1
+1,1,2,Classifier retrained with anchors,0.8909531502423264,1238,0.001,0.0001,0.1
+1,1,2,Oracle affine (all labels),0.7762520193861067,1238,0.001,0.0001,0.1
+1,1,3,No compensation,0.6862745098039216,1581,0.001,0.0001,0.1
+1,1,3,Reference-free normalisation,0.8317520556609741,1581,0.001,0.0001,0.1
+1,1,3,"Anchored refit, current batch",0.603415559772296,1581,0.001,0.0001,0.1
+1,1,3,"Anchoring, carried forward (no update)",0.7014547754585705,1581,0.001,0.0001,0.1
+1,1,3,RA-FedEM tracking,0.709044908285895,1581,0.001,0.0001,0.1
+1,1,3,Classifier retrained with anchors,0.8481973434535104,1581,0.001,0.0001,0.1
+1,1,3,Oracle affine (all labels),0.5471220746363061,1581,0.001,0.0001,0.1
+1,1,4,No compensation,0.6987179487179487,156,0.001,0.0001,0.1
+1,1,4,Reference-free normalisation,0.6794871794871795,156,0.001,0.0001,0.1
+1,1,4,"Anchored refit, current batch",0.5897435897435898,156,0.001,0.0001,0.1
+1,1,4,"Anchoring, carried forward (no update)",0.8076923076923077,156,0.001,0.0001,0.1
+1,1,4,RA-FedEM tracking,0.7948717948717948,156,0.001,0.0001,0.1
+1,1,4,Classifier retrained with anchors,0.782051282051282,156,0.001,0.0001,0.1
+1,1,4,Oracle affine (all labels),0.4423076923076923,156,0.001,0.0001,0.1
+1,1,5,No compensation,0.34375,192,0.001,0.0001,0.1
+1,1,5,Reference-free normalisation,0.75,192,0.001,0.0001,0.1
+1,1,5,"Anchored refit, current batch",0.6354166666666666,192,0.001,0.0001,0.1
+1,1,5,"Anchoring, carried forward (no update)",0.6458333333333334,192,0.001,0.0001,0.1
+1,1,5,RA-FedEM tracking,0.7083333333333334,192,0.001,0.0001,0.1
+1,1,5,Classifier retrained with anchors,0.9427083333333334,192,0.001,0.0001,0.1
+1,1,5,Oracle affine (all labels),0.7135416666666666,192,0.001,0.0001,0.1
+1,1,6,No compensation,0.4385353095030514,2294,0.001,0.0001,0.1
+1,1,6,Reference-free normalisation,0.918918918918919,2294,0.001,0.0001,0.1
+1,1,6,"Anchored refit, current batch",0.7715780296425457,2294,0.001,0.0001,0.1
+1,1,6,"Anchoring, carried forward (no update)",0.6830863121185702,2294,0.001,0.0001,0.1
+1,1,6,RA-FedEM tracking,0.7162162162162162,2294,0.001,0.0001,0.1
+1,1,6,Classifier retrained with anchors,0.8561464690496948,2294,0.001,0.0001,0.1
+1,1,6,Oracle affine (all labels),0.7183958151700087,2294,0.001,0.0001,0.1
+1,1,7,No compensation,0.44413640144164124,3607,0.001,0.0001,0.1
+1,1,7,Reference-free normalisation,0.6340449126698087,3607,0.001,0.0001,0.1
+1,1,7,"Anchored refit, current batch",0.5475464374826726,3607,0.001,0.0001,0.1
+1,1,7,"Anchoring, carried forward (no update)",0.5605766565012475,3607,0.001,0.0001,0.1
+1,1,7,RA-FedEM tracking,0.576933739950097,3607,0.001,0.0001,0.1
+1,1,7,Classifier retrained with anchors,0.7502079290268922,3607,0.001,0.0001,0.1
+1,1,7,Oracle affine (all labels),0.4915442195730524,3607,0.001,0.0001,0.1
+1,1,8,No compensation,0.2986111111111111,288,0.001,0.0001,0.1
+1,1,8,Reference-free normalisation,0.5347222222222222,288,0.001,0.0001,0.1
+1,1,8,"Anchored refit, current batch",0.7708333333333334,288,0.001,0.0001,0.1
+1,1,8,"Anchoring, carried forward (no update)",0.3715277777777778,288,0.001,0.0001,0.1
+1,1,8,RA-FedEM tracking,0.4791666666666667,288,0.001,0.0001,0.1
+1,1,8,Classifier retrained with anchors,0.8576388888888888,288,0.001,0.0001,0.1
+1,1,8,Oracle affine (all labels),0.5625,288,0.001,0.0001,0.1
+1,1,9,No compensation,0.3448275862068966,464,0.001,0.0001,0.1
+1,1,9,Reference-free normalisation,0.6142241379310345,464,0.001,0.0001,0.1
+1,1,9,"Anchored refit, current batch",0.4978448275862069,464,0.001,0.0001,0.1
+1,1,9,"Anchoring, carried forward (no update)",0.47844827586206895,464,0.001,0.0001,0.1
+1,1,9,RA-FedEM tracking,0.4827586206896552,464,0.001,0.0001,0.1
+1,1,9,Classifier retrained with anchors,0.8706896551724138,464,0.001,0.0001,0.1
+1,1,9,Oracle affine (all labels),0.46120689655172414,464,0.001,0.0001,0.1
+1,1,10,No compensation,0.44657762938230383,3594,0.001,0.0001,0.1
+1,1,10,Reference-free normalisation,0.44156928213689484,3594,0.001,0.0001,0.1
+1,1,10,"Anchored refit, current batch",0.503338898163606,3594,0.001,0.0001,0.1
+1,1,10,"Anchoring, carried forward (no update)",0.5389538119087368,3594,0.001,0.0001,0.1
+1,1,10,RA-FedEM tracking,0.5347801892042293,3594,0.001,0.0001,0.1
+1,1,10,Classifier retrained with anchors,0.6624930439621591,3594,0.001,0.0001,0.1
+1,1,10,Oracle affine (all labels),0.3063439065108514,3594,0.001,0.0001,0.1
+1,2,2,No compensation,0.8659127625201939,1238,0.001,0.0001,0.1
+1,2,2,Reference-free normalisation,0.7915993537964459,1238,0.001,0.0001,0.1
+1,2,2,"Anchored refit, current batch",0.840064620355412,1238,0.001,0.0001,0.1
+1,2,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.001,0.0001,0.1
+1,2,2,RA-FedEM tracking,0.8974151857835219,1238,0.001,0.0001,0.1
+1,2,2,Classifier retrained with anchors,0.9418416801292407,1238,0.001,0.0001,0.1
+1,2,2,Oracle affine (all labels),0.7762520193861067,1238,0.001,0.0001,0.1
+1,2,3,No compensation,0.6862745098039216,1581,0.001,0.0001,0.1
+1,2,3,Reference-free normalisation,0.8317520556609741,1581,0.001,0.0001,0.1
+1,2,3,"Anchored refit, current batch",0.45351043643263755,1581,0.001,0.0001,0.1
+1,2,3,"Anchoring, carried forward (no update)",0.7033523086654017,1581,0.001,0.0001,0.1
+1,2,3,RA-FedEM tracking,0.7216951296647691,1581,0.001,0.0001,0.1
+1,2,3,Classifier retrained with anchors,0.7811511701454775,1581,0.001,0.0001,0.1
+1,2,3,Oracle affine (all labels),0.5477545857052498,1581,0.001,0.0001,0.1
+1,2,4,No compensation,0.7051282051282052,156,0.001,0.0001,0.1
+1,2,4,Reference-free normalisation,0.6794871794871795,156,0.001,0.0001,0.1
+1,2,4,"Anchored refit, current batch",0.5448717948717948,156,0.001,0.0001,0.1
+1,2,4,"Anchoring, carried forward (no update)",0.8141025641025641,156,0.001,0.0001,0.1
+1,2,4,RA-FedEM tracking,0.7884615384615384,156,0.001,0.0001,0.1
+1,2,4,Classifier retrained with anchors,0.7051282051282052,156,0.001,0.0001,0.1
+1,2,4,Oracle affine (all labels),0.44871794871794873,156,0.001,0.0001,0.1
+1,2,5,No compensation,0.34375,192,0.001,0.0001,0.1
+1,2,5,Reference-free normalisation,0.7447916666666666,192,0.001,0.0001,0.1
+1,2,5,"Anchored refit, current batch",0.5729166666666666,192,0.001,0.0001,0.1
+1,2,5,"Anchoring, carried forward (no update)",0.6770833333333334,192,0.001,0.0001,0.1
+1,2,5,RA-FedEM tracking,0.6822916666666666,192,0.001,0.0001,0.1
+1,2,5,Classifier retrained with anchors,0.9583333333333334,192,0.001,0.0001,0.1
+1,2,5,Oracle affine (all labels),0.6979166666666666,192,0.001,0.0001,0.1
+1,2,6,No compensation,0.4385353095030514,2294,0.001,0.0001,0.1
+1,2,6,Reference-free normalisation,0.9197907585004359,2294,0.001,0.0001,0.1
+1,2,6,"Anchored refit, current batch",0.7628596338273758,2294,0.001,0.0001,0.1
+1,2,6,"Anchoring, carried forward (no update)",0.7088055797733217,2294,0.001,0.0001,0.1
+1,2,6,RA-FedEM tracking,0.7532693984306887,2294,0.001,0.0001,0.1
+1,2,6,Classifier retrained with anchors,0.9167393199651264,2294,0.001,0.0001,0.1
+1,2,6,Oracle affine (all labels),0.7183958151700087,2294,0.001,0.0001,0.1
+1,2,7,No compensation,0.44413640144164124,3607,0.001,0.0001,0.1
+1,2,7,Reference-free normalisation,0.6337676739672858,3607,0.001,0.0001,0.1
+1,2,7,"Anchored refit, current batch",0.26781258663709456,3607,0.001,0.0001,0.1
+1,2,7,"Anchoring, carried forward (no update)",0.5788744108677571,3607,0.001,0.0001,0.1
+1,2,7,RA-FedEM tracking,0.5946770169115608,3607,0.001,0.0001,0.1
+1,2,7,Classifier retrained with anchors,0.8059329082339894,3607,0.001,0.0001,0.1
+1,2,7,Oracle affine (all labels),0.4915442195730524,3607,0.001,0.0001,0.1
+1,2,8,No compensation,0.2986111111111111,288,0.001,0.0001,0.1
+1,2,8,Reference-free normalisation,0.5347222222222222,288,0.001,0.0001,0.1
+1,2,8,"Anchored refit, current batch",0.5069444444444444,288,0.001,0.0001,0.1
+1,2,8,"Anchoring, carried forward (no update)",0.4618055555555556,288,0.001,0.0001,0.1
+1,2,8,RA-FedEM tracking,0.5069444444444444,288,0.001,0.0001,0.1
+1,2,8,Classifier retrained with anchors,0.90625,288,0.001,0.0001,0.1
+1,2,8,Oracle affine (all labels),0.5625,288,0.001,0.0001,0.1
+1,2,9,No compensation,0.3448275862068966,464,0.001,0.0001,0.1
+1,2,9,Reference-free normalisation,0.6142241379310345,464,0.001,0.0001,0.1
+1,2,9,"Anchored refit, current batch",0.49137931034482757,464,0.001,0.0001,0.1
+1,2,9,"Anchoring, carried forward (no update)",0.49137931034482757,464,0.001,0.0001,0.1
+1,2,9,RA-FedEM tracking,0.49137931034482757,464,0.001,0.0001,0.1
+1,2,9,Classifier retrained with anchors,0.8879310344827587,464,0.001,0.0001,0.1
+1,2,9,Oracle affine (all labels),0.46120689655172414,464,0.001,0.0001,0.1
+1,2,10,No compensation,0.44657762938230383,3594,0.001,0.0001,0.1
+1,2,10,Reference-free normalisation,0.44212576516416247,3594,0.001,0.0001,0.1
+1,2,10,"Anchored refit, current batch",0.2840845854201447,3594,0.001,0.0001,0.1
+1,2,10,"Anchoring, carried forward (no update)",0.5403450194769059,3594,0.001,0.0001,0.1
+1,2,10,RA-FedEM tracking,0.5194769059543684,3594,0.001,0.0001,0.1
+1,2,10,Classifier retrained with anchors,0.6925431274346132,3594,0.001,0.0001,0.1
+1,2,10,Oracle affine (all labels),0.3060656649972176,3594,0.001,0.0001,0.1
+1,3,2,No compensation,0.8659127625201939,1238,0.1,0.0001,0.1
+1,3,2,Reference-free normalisation,0.7915993537964459,1238,0.1,0.0001,0.1
+1,3,2,"Anchored refit, current batch",0.7940226171243941,1238,0.1,0.0001,0.1
+1,3,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.1,0.0001,0.1
+1,3,2,RA-FedEM tracking,0.8796445880452343,1238,0.1,0.0001,0.1
+1,3,2,Classifier retrained with anchors,0.9410339256865913,1238,0.1,0.0001,0.1
+1,3,2,Oracle affine (all labels),0.7762520193861067,1238,0.1,0.0001,0.1
+1,3,3,No compensation,0.6862745098039216,1581,0.1,0.0001,0.1
+1,3,3,Reference-free normalisation,0.8317520556609741,1581,0.1,0.0001,0.1
+1,3,3,"Anchored refit, current batch",0.4092346616065781,1581,0.1,0.0001,0.1
+1,3,3,"Anchoring, carried forward (no update)",0.704617330803289,1581,0.1,0.0001,0.1
+1,3,3,RA-FedEM tracking,0.7488931056293485,1581,0.1,0.0001,0.1
+1,3,3,Classifier retrained with anchors,0.9190385831752056,1581,0.1,0.0001,0.1
+1,3,3,Oracle affine (all labels),0.5477545857052498,1581,0.1,0.0001,0.1
+1,3,4,No compensation,0.7051282051282052,156,0.1,0.0001,0.1
+1,3,4,Reference-free normalisation,0.6794871794871795,156,0.1,0.0001,0.1
+1,3,4,"Anchored refit, current batch",0.5384615384615384,156,0.1,0.0001,0.1
+1,3,4,"Anchoring, carried forward (no update)",0.7884615384615384,156,0.1,0.0001,0.1
+1,3,4,RA-FedEM tracking,0.7948717948717948,156,0.1,0.0001,0.1
+1,3,4,Classifier retrained with anchors,0.8141025641025641,156,0.1,0.0001,0.1
+1,3,4,Oracle affine (all labels),0.44871794871794873,156,0.1,0.0001,0.1
+1,3,5,No compensation,0.34375,192,0.1,0.0001,0.1
+1,3,5,Reference-free normalisation,0.75,192,0.1,0.0001,0.1
+1,3,5,"Anchored refit, current batch",0.5729166666666666,192,0.1,0.0001,0.1
+1,3,5,"Anchoring, carried forward (no update)",0.7239583333333334,192,0.1,0.0001,0.1
+1,3,5,RA-FedEM tracking,0.7135416666666666,192,0.1,0.0001,0.1
+1,3,5,Classifier retrained with anchors,0.9427083333333334,192,0.1,0.0001,0.1
+1,3,5,Oracle affine (all labels),0.6979166666666666,192,0.1,0.0001,0.1
+1,3,6,No compensation,0.4385353095030514,2294,0.1,0.0001,0.1
+1,3,6,Reference-free normalisation,0.918918918918919,2294,0.1,0.0001,0.1
+1,3,6,"Anchored refit, current batch",0.7903225806451613,2294,0.1,0.0001,0.1
+1,3,6,"Anchoring, carried forward (no update)",0.7515257192676548,2294,0.1,0.0001,0.1
+1,3,6,RA-FedEM tracking,0.8282476024411508,2294,0.1,0.0001,0.1
+1,3,6,Classifier retrained with anchors,0.9367916303400174,2294,0.1,0.0001,0.1
+1,3,6,Oracle affine (all labels),0.7179598953792502,2294,0.1,0.0001,0.1
+1,3,7,No compensation,0.44413640144164124,3607,0.1,0.0001,0.1
+1,3,7,Reference-free normalisation,0.633490435264763,3607,0.1,0.0001,0.1
+1,3,7,"Anchored refit, current batch",0.3997782090379817,3607,0.1,0.0001,0.1
+1,3,7,"Anchoring, carried forward (no update)",0.6365400609925146,3607,0.1,0.0001,0.1
+1,3,7,RA-FedEM tracking,0.6212919323537566,3607,0.1,0.0001,0.1
+1,3,7,Classifier retrained with anchors,0.6736900471305795,3607,0.1,0.0001,0.1
+1,3,7,Oracle affine (all labels),0.49209869697809816,3607,0.1,0.0001,0.1
+1,3,8,No compensation,0.2986111111111111,288,0.1,0.0001,0.1
+1,3,8,Reference-free normalisation,0.53125,288,0.1,0.0001,0.1
+1,3,8,"Anchored refit, current batch",0.6493055555555556,288,0.1,0.0001,0.1
+1,3,8,"Anchoring, carried forward (no update)",0.4444444444444444,288,0.1,0.0001,0.1
+1,3,8,RA-FedEM tracking,0.6423611111111112,288,0.1,0.0001,0.1
+1,3,8,Classifier retrained with anchors,0.6666666666666666,288,0.1,0.0001,0.1
+1,3,8,Oracle affine (all labels),0.5590277777777778,288,0.1,0.0001,0.1
+1,3,9,No compensation,0.3448275862068966,464,0.1,0.0001,0.1
+1,3,9,Reference-free normalisation,0.6142241379310345,464,0.1,0.0001,0.1
+1,3,9,"Anchored refit, current batch",0.5,464,0.1,0.0001,0.1
+1,3,9,"Anchoring, carried forward (no update)",0.28879310344827586,464,0.1,0.0001,0.1
+1,3,9,RA-FedEM tracking,0.5474137931034483,464,0.1,0.0001,0.1
+1,3,9,Classifier retrained with anchors,0.8793103448275862,464,0.1,0.0001,0.1
+1,3,9,Oracle affine (all labels),0.46120689655172414,464,0.1,0.0001,0.1
+1,3,10,No compensation,0.4468558708959377,3594,0.1,0.0001,0.1
+1,3,10,Reference-free normalisation,0.44212576516416247,3594,0.1,0.0001,0.1
+1,3,10,"Anchored refit, current batch",0.4454646633277685,3594,0.1,0.0001,0.1
+1,3,10,"Anchoring, carried forward (no update)",0.4788536449638286,3594,0.1,0.0001,0.1
+1,3,10,RA-FedEM tracking,0.5409015025041736,3594,0.1,0.0001,0.1
+1,3,10,Classifier retrained with anchors,0.6741791875347802,3594,0.1,0.0001,0.1
+1,3,10,Oracle affine (all labels),0.3069003895381191,3594,0.1,0.0001,0.1
+1,4,2,No compensation,0.8659127625201939,1238,0.01,0.01,0.1
+1,4,2,Reference-free normalisation,0.7932148626817448,1238,0.01,0.01,0.1
+1,4,2,"Anchored refit, current batch",0.7915993537964459,1238,0.01,0.01,0.1
+1,4,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.01,0.01,0.1
+1,4,2,RA-FedEM tracking,0.8780290791599353,1238,0.01,0.01,0.1
+1,4,2,Classifier retrained with anchors,0.8949919224555735,1238,0.01,0.01,0.1
+1,4,2,Oracle affine (all labels),0.7762520193861067,1238,0.01,0.01,0.1
+1,4,3,No compensation,0.6869070208728653,1581,0.01,0.01,0.1
+1,4,3,Reference-free normalisation,0.8304870335230866,1581,0.01,0.01,0.1
+1,4,3,"Anchored refit, current batch",0.540796963946869,1581,0.01,0.01,0.1
+1,4,3,"Anchoring, carried forward (no update)",0.704617330803289,1581,0.01,0.01,0.1
+1,4,3,RA-FedEM tracking,0.7488931056293485,1581,0.01,0.01,0.1
+1,4,3,Classifier retrained with anchors,0.8747628083491461,1581,0.01,0.01,0.1
+1,4,3,Oracle affine (all labels),0.5483870967741935,1581,0.01,0.01,0.1
+1,4,4,No compensation,0.7051282051282052,156,0.01,0.01,0.1
+1,4,4,Reference-free normalisation,0.6794871794871795,156,0.01,0.01,0.1
+1,4,4,"Anchored refit, current batch",0.5897435897435898,156,0.01,0.01,0.1
+1,4,4,"Anchoring, carried forward (no update)",0.7948717948717948,156,0.01,0.01,0.1
+1,4,4,RA-FedEM tracking,0.7948717948717948,156,0.01,0.01,0.1
+1,4,4,Classifier retrained with anchors,0.8012820512820513,156,0.01,0.01,0.1
+1,4,4,Oracle affine (all labels),0.4423076923076923,156,0.01,0.01,0.1
+1,4,5,No compensation,0.34375,192,0.01,0.01,0.1
+1,4,5,Reference-free normalisation,0.75,192,0.01,0.01,0.1
+1,4,5,"Anchored refit, current batch",0.6458333333333334,192,0.01,0.01,0.1
+1,4,5,"Anchoring, carried forward (no update)",0.6927083333333334,192,0.01,0.01,0.1
+1,4,5,RA-FedEM tracking,0.703125,192,0.01,0.01,0.1
+1,4,5,Classifier retrained with anchors,0.9479166666666666,192,0.01,0.01,0.1
+1,4,5,Oracle affine (all labels),0.6979166666666666,192,0.01,0.01,0.1
+1,4,6,No compensation,0.4385353095030514,2294,0.01,0.01,0.1
+1,4,6,Reference-free normalisation,0.918918918918919,2294,0.01,0.01,0.1
+1,4,6,"Anchored refit, current batch",0.9158674803836094,2294,0.01,0.01,0.1
+1,4,6,"Anchoring, carried forward (no update)",0.7349607672188317,2294,0.01,0.01,0.1
+1,4,6,RA-FedEM tracking,0.7611159546643418,2294,0.01,0.01,0.1
+1,4,6,Classifier retrained with anchors,0.9463818657367045,2294,0.01,0.01,0.1
+1,4,6,Oracle affine (all labels),0.7175239755884917,2294,0.01,0.01,0.1
+1,4,7,No compensation,0.44413640144164124,3607,0.01,0.01,0.1
+1,4,7,Reference-free normalisation,0.6340449126698087,3607,0.01,0.01,0.1
+1,4,7,"Anchored refit, current batch",0.4754643748267258,3607,0.01,0.01,0.1
+1,4,7,"Anchoring, carried forward (no update)",0.6082617133351816,3607,0.01,0.01,0.1
+1,4,7,RA-FedEM tracking,0.6132520099805933,3607,0.01,0.01,0.1
+1,4,7,Classifier retrained with anchors,0.8805101192126421,3607,0.01,0.01,0.1
+1,4,7,Oracle affine (all labels),0.492375935680621,3607,0.01,0.01,0.1
+1,4,8,No compensation,0.2986111111111111,288,0.01,0.01,0.1
+1,4,8,Reference-free normalisation,0.53125,288,0.01,0.01,0.1
+1,4,8,"Anchored refit, current batch",0.7673611111111112,288,0.01,0.01,0.1
+1,4,8,"Anchoring, carried forward (no update)",0.5173611111111112,288,0.01,0.01,0.1
+1,4,8,RA-FedEM tracking,0.7777777777777778,288,0.01,0.01,0.1
+1,4,8,Classifier retrained with anchors,0.5972222222222222,288,0.01,0.01,0.1
+1,4,8,Oracle affine (all labels),0.5590277777777778,288,0.01,0.01,0.1
+1,4,9,No compensation,0.3448275862068966,464,0.01,0.01,0.1
+1,4,9,Reference-free normalisation,0.6142241379310345,464,0.01,0.01,0.1
+1,4,9,"Anchored refit, current batch",0.5043103448275862,464,0.01,0.01,0.1
+1,4,9,"Anchoring, carried forward (no update)",0.49137931034482757,464,0.01,0.01,0.1
+1,4,9,RA-FedEM tracking,0.44396551724137934,464,0.01,0.01,0.1
+1,4,9,Classifier retrained with anchors,0.9073275862068966,464,0.01,0.01,0.1
+1,4,9,Oracle affine (all labels),0.46120689655172414,464,0.01,0.01,0.1
+1,4,10,No compensation,0.44657762938230383,3594,0.01,0.01,0.1
+1,4,10,Reference-free normalisation,0.44129104062326097,3594,0.01,0.01,0.1
+1,4,10,"Anchored refit, current batch",0.41068447412353926,3594,0.01,0.01,0.1
+1,4,10,"Anchoring, carried forward (no update)",0.431274346132443,3594,0.01,0.01,0.1
+1,4,10,RA-FedEM tracking,0.4607679465776294,3594,0.01,0.01,0.1
+1,4,10,Classifier retrained with anchors,0.6747356705620479,3594,0.01,0.01,0.1
+1,4,10,Oracle affine (all labels),0.3063439065108514,3594,0.01,0.01,0.1
+1,5,2,No compensation,0.8659127625201939,1238,0.1,0.0001,0.1
+1,5,2,Reference-free normalisation,0.7915993537964459,1238,0.1,0.0001,0.1
+1,5,2,"Anchored refit, current batch",0.777059773828756,1238,0.1,0.0001,0.1
+1,5,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.1,0.0001,0.1
+1,5,2,RA-FedEM tracking,0.7907915993537964,1238,0.1,0.0001,0.1
+1,5,2,Classifier retrained with anchors,0.9192245557350566,1238,0.1,0.0001,0.1
+1,5,2,Oracle affine (all labels),0.7762520193861067,1238,0.1,0.0001,0.1
+1,5,3,No compensation,0.6862745098039216,1581,0.1,0.0001,0.1
+1,5,3,Reference-free normalisation,0.8311195445920304,1581,0.1,0.0001,0.1
+1,5,3,"Anchored refit, current batch",0.3997469955724225,1581,0.1,0.0001,0.1
+1,5,3,"Anchoring, carried forward (no update)",0.693864642631246,1581,0.1,0.0001,0.1
+1,5,3,RA-FedEM tracking,0.7640733712839974,1581,0.1,0.0001,0.1
+1,5,3,Classifier retrained with anchors,0.8671726755218216,1581,0.1,0.0001,0.1
+1,5,3,Oracle affine (all labels),0.5477545857052498,1581,0.1,0.0001,0.1
+1,5,4,No compensation,0.7051282051282052,156,0.1,0.0001,0.1
+1,5,4,Reference-free normalisation,0.6923076923076923,156,0.1,0.0001,0.1
+1,5,4,"Anchored refit, current batch",0.5641025641025641,156,0.1,0.0001,0.1
+1,5,4,"Anchoring, carried forward (no update)",0.7948717948717948,156,0.1,0.0001,0.1
+1,5,4,RA-FedEM tracking,0.782051282051282,156,0.1,0.0001,0.1
+1,5,4,Classifier retrained with anchors,0.8846153846153846,156,0.1,0.0001,0.1
+1,5,4,Oracle affine (all labels),0.44871794871794873,156,0.1,0.0001,0.1
+1,5,5,No compensation,0.34375,192,0.1,0.0001,0.1
+1,5,5,Reference-free normalisation,0.75,192,0.1,0.0001,0.1
+1,5,5,"Anchored refit, current batch",0.578125,192,0.1,0.0001,0.1
+1,5,5,"Anchoring, carried forward (no update)",0.7083333333333334,192,0.1,0.0001,0.1
+1,5,5,RA-FedEM tracking,0.71875,192,0.1,0.0001,0.1
+1,5,5,Classifier retrained with anchors,0.9739583333333334,192,0.1,0.0001,0.1
+1,5,5,Oracle affine (all labels),0.703125,192,0.1,0.0001,0.1
+1,5,6,No compensation,0.4385353095030514,2294,0.1,0.0001,0.1
+1,5,6,Reference-free normalisation,0.9184829991281604,2294,0.1,0.0001,0.1
+1,5,6,"Anchored refit, current batch",0.7593722755013078,2294,0.1,0.0001,0.1
+1,5,6,"Anchoring, carried forward (no update)",0.7563208369659983,2294,0.1,0.0001,0.1
+1,5,6,RA-FedEM tracking,0.7454228421970357,2294,0.1,0.0001,0.1
+1,5,6,Classifier retrained with anchors,0.937227550130776,2294,0.1,0.0001,0.1
+1,5,6,Oracle affine (all labels),0.7183958151700087,2294,0.1,0.0001,0.1
+1,5,7,No compensation,0.44413640144164124,3607,0.1,0.0001,0.1
+1,5,7,Reference-free normalisation,0.6337676739672858,3607,0.1,0.0001,0.1
+1,5,7,"Anchored refit, current batch",0.5378430828943721,3607,0.1,0.0001,0.1
+1,5,7,"Anchoring, carried forward (no update)",0.6418075963404491,3607,0.1,0.0001,0.1
+1,5,7,RA-FedEM tracking,0.6351538674799002,3607,0.1,0.0001,0.1
+1,5,7,Classifier retrained with anchors,0.8012198502911007,3607,0.1,0.0001,0.1
+1,5,7,Oracle affine (all labels),0.4912669808705295,3607,0.1,0.0001,0.1
+1,5,8,No compensation,0.3020833333333333,288,0.1,0.0001,0.1
+1,5,8,Reference-free normalisation,0.5347222222222222,288,0.1,0.0001,0.1
+1,5,8,"Anchored refit, current batch",0.6493055555555556,288,0.1,0.0001,0.1
+1,5,8,"Anchoring, carried forward (no update)",0.7361111111111112,288,0.1,0.0001,0.1
+1,5,8,RA-FedEM tracking,0.7256944444444444,288,0.1,0.0001,0.1
+1,5,8,Classifier retrained with anchors,0.625,288,0.1,0.0001,0.1
+1,5,8,Oracle affine (all labels),0.5625,288,0.1,0.0001,0.1
+1,5,9,No compensation,0.3448275862068966,464,0.1,0.0001,0.1
+1,5,9,Reference-free normalisation,0.6142241379310345,464,0.1,0.0001,0.1
+1,5,9,"Anchored refit, current batch",0.5129310344827587,464,0.1,0.0001,0.1
+1,5,9,"Anchoring, carried forward (no update)",0.49137931034482757,464,0.1,0.0001,0.1
+1,5,9,RA-FedEM tracking,0.5797413793103449,464,0.1,0.0001,0.1
+1,5,9,Classifier retrained with anchors,0.9331896551724138,464,0.1,0.0001,0.1
+1,5,9,Oracle affine (all labels),0.46120689655172414,464,0.1,0.0001,0.1
+1,5,10,No compensation,0.4468558708959377,3594,0.1,0.0001,0.1
+1,5,10,Reference-free normalisation,0.44184752365052865,3594,0.1,0.0001,0.1
+1,5,10,"Anchored refit, current batch",0.4532554257095159,3594,0.1,0.0001,0.1
+1,5,10,"Anchoring, carried forward (no update)",0.5063995548135782,3594,0.1,0.0001,0.1
+1,5,10,RA-FedEM tracking,0.5392320534223706,3594,0.1,0.0001,0.1
+1,5,10,Classifier retrained with anchors,0.7047857540345019,3594,0.1,0.0001,0.1
+1,5,10,Oracle affine (all labels),0.3063439065108514,3594,0.1,0.0001,0.1
+1,6,2,No compensation,0.8667205169628432,1238,0.001,0.0001,1.0
+1,6,2,Reference-free normalisation,0.7956381260096931,1238,0.001,0.0001,1.0
+1,6,2,"Anchored refit, current batch",0.7390953150242326,1238,0.001,0.0001,1.0
+1,6,2,"Anchoring, carried forward (no update)",0.8667205169628432,1238,0.001,0.0001,1.0
+1,6,2,RA-FedEM tracking,0.7520193861066236,1238,0.001,0.0001,1.0
+1,6,2,Classifier retrained with anchors,0.925686591276252,1238,0.001,0.0001,1.0
+1,6,2,Oracle affine (all labels),0.7762520193861067,1238,0.001,0.0001,1.0
+1,6,3,No compensation,0.6862745098039216,1581,0.001,0.0001,1.0
+1,6,3,Reference-free normalisation,0.8311195445920304,1581,0.001,0.0001,1.0
+1,6,3,"Anchored refit, current batch",0.4965211891208096,1581,0.001,0.0001,1.0
+1,6,3,"Anchoring, carried forward (no update)",0.8216318785578748,1581,0.001,0.0001,1.0
+1,6,3,RA-FedEM tracking,0.8121442125237192,1581,0.001,0.0001,1.0
+1,6,3,Classifier retrained with anchors,0.905123339658444,1581,0.001,0.0001,1.0
+1,6,3,Oracle affine (all labels),0.5477545857052498,1581,0.001,0.0001,1.0
+1,6,4,No compensation,0.7051282051282052,156,0.001,0.0001,1.0
+1,6,4,Reference-free normalisation,0.6794871794871795,156,0.001,0.0001,1.0
+1,6,4,"Anchored refit, current batch",0.6025641025641025,156,0.001,0.0001,1.0
+1,6,4,"Anchoring, carried forward (no update)",0.7371794871794872,156,0.001,0.0001,1.0
+1,6,4,RA-FedEM tracking,0.717948717948718,156,0.001,0.0001,1.0
+1,6,4,Classifier retrained with anchors,0.782051282051282,156,0.001,0.0001,1.0
+1,6,4,Oracle affine (all labels),0.4423076923076923,156,0.001,0.0001,1.0
+1,6,5,No compensation,0.34375,192,0.001,0.0001,1.0
+1,6,5,Reference-free normalisation,0.75,192,0.001,0.0001,1.0
+1,6,5,"Anchored refit, current batch",0.578125,192,0.001,0.0001,1.0
+1,6,5,"Anchoring, carried forward (no update)",0.703125,192,0.001,0.0001,1.0
+1,6,5,RA-FedEM tracking,0.703125,192,0.001,0.0001,1.0
+1,6,5,Classifier retrained with anchors,0.9635416666666666,192,0.001,0.0001,1.0
+1,6,5,Oracle affine (all labels),0.6979166666666666,192,0.001,0.0001,1.0
+1,6,6,No compensation,0.4385353095030514,2294,0.001,0.0001,1.0
+1,6,6,Reference-free normalisation,0.9180470793374019,2294,0.001,0.0001,1.0
+1,6,6,"Anchored refit, current batch",0.8966870095902354,2294,0.001,0.0001,1.0
+1,6,6,"Anchoring, carried forward (no update)",0.7449869224062773,2294,0.001,0.0001,1.0
+1,6,6,RA-FedEM tracking,0.7554489973844812,2294,0.001,0.0001,1.0
+1,6,6,Classifier retrained with anchors,0.939843068875327,2294,0.001,0.0001,1.0
+1,6,6,Oracle affine (all labels),0.7179598953792502,2294,0.001,0.0001,1.0
+1,6,7,No compensation,0.44413640144164124,3607,0.001,0.0001,1.0
+1,6,7,Reference-free normalisation,0.6337676739672858,3607,0.001,0.0001,1.0
+1,6,7,"Anchored refit, current batch",0.47518713612420294,3607,0.001,0.0001,1.0
+1,6,7,"Anchoring, carried forward (no update)",0.6243415580815082,3607,0.001,0.0001,1.0
+1,6,7,RA-FedEM tracking,0.6196285001386194,3607,0.001,0.0001,1.0
+1,6,7,Classifier retrained with anchors,0.8533407263654006,3607,0.001,0.0001,1.0
+1,6,7,Oracle affine (all labels),0.4918214582755753,3607,0.001,0.0001,1.0
+1,6,8,No compensation,0.2986111111111111,288,0.001,0.0001,1.0
+1,6,8,Reference-free normalisation,0.53125,288,0.001,0.0001,1.0
+1,6,8,"Anchored refit, current batch",0.7430555555555556,288,0.001,0.0001,1.0
+1,6,8,"Anchoring, carried forward (no update)",0.7916666666666666,288,0.001,0.0001,1.0
+1,6,8,RA-FedEM tracking,0.7951388888888888,288,0.001,0.0001,1.0
+1,6,8,Classifier retrained with anchors,0.6597222222222222,288,0.001,0.0001,1.0
+1,6,8,Oracle affine (all labels),0.5590277777777778,288,0.001,0.0001,1.0
+1,6,9,No compensation,0.3426724137931034,464,0.001,0.0001,1.0
+1,6,9,Reference-free normalisation,0.6099137931034483,464,0.001,0.0001,1.0
+1,6,9,"Anchored refit, current batch",0.5926724137931034,464,0.001,0.0001,1.0
+1,6,9,"Anchoring, carried forward (no update)",0.5064655172413793,464,0.001,0.0001,1.0
+1,6,9,RA-FedEM tracking,0.5,464,0.001,0.0001,1.0
+1,6,9,Classifier retrained with anchors,0.7392241379310345,464,0.001,0.0001,1.0
+1,6,9,Oracle affine (all labels),0.46120689655172414,464,0.001,0.0001,1.0
+1,6,10,No compensation,0.44629938786867,3594,0.001,0.0001,1.0
+1,6,10,Reference-free normalisation,0.44156928213689484,3594,0.001,0.0001,1.0
+1,6,10,"Anchored refit, current batch",0.36449638286032277,3594,0.001,0.0001,1.0
+1,6,10,"Anchoring, carried forward (no update)",0.4796883695047301,3594,0.001,0.0001,1.0
+1,6,10,RA-FedEM tracking,0.42292710072342793,3594,0.001,0.0001,1.0
+1,6,10,Classifier retrained with anchors,0.6675013912075681,3594,0.001,0.0001,1.0
+1,6,10,Oracle affine (all labels),0.3060656649972176,3594,0.001,0.0001,1.0
+1,7,2,No compensation,0.8659127625201939,1238,0.001,0.0001,0.1
+1,7,2,Reference-free normalisation,0.7907915993537964,1238,0.001,0.0001,0.1
+1,7,2,"Anchored refit, current batch",0.8473344103392568,1238,0.001,0.0001,0.1
+1,7,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.001,0.0001,0.1
+1,7,2,RA-FedEM tracking,0.8974151857835219,1238,0.001,0.0001,0.1
+1,7,2,Classifier retrained with anchors,0.8691437802907916,1238,0.001,0.0001,0.1
+1,7,2,Oracle affine (all labels),0.7754442649434572,1238,0.001,0.0001,0.1
+1,7,3,No compensation,0.6862745098039216,1581,0.001,0.0001,0.1
+1,7,3,Reference-free normalisation,0.8304870335230866,1581,0.001,0.0001,0.1
+1,7,3,"Anchored refit, current batch",0.5812776723592663,1581,0.001,0.0001,0.1
+1,7,3,"Anchoring, carried forward (no update)",0.7033523086654017,1581,0.001,0.0001,0.1
+1,7,3,RA-FedEM tracking,0.7539531941808981,1581,0.001,0.0001,0.1
+1,7,3,Classifier retrained with anchors,0.8804554079696395,1581,0.001,0.0001,0.1
+1,7,3,Oracle affine (all labels),0.5477545857052498,1581,0.001,0.0001,0.1
+1,7,4,No compensation,0.7051282051282052,156,0.001,0.0001,0.1
+1,7,4,Reference-free normalisation,0.6923076923076923,156,0.001,0.0001,0.1
+1,7,4,"Anchored refit, current batch",0.5705128205128205,156,0.001,0.0001,0.1
+1,7,4,"Anchoring, carried forward (no update)",0.8141025641025641,156,0.001,0.0001,0.1
+1,7,4,RA-FedEM tracking,0.7948717948717948,156,0.001,0.0001,0.1
+1,7,4,Classifier retrained with anchors,0.8589743589743589,156,0.001,0.0001,0.1
+1,7,4,Oracle affine (all labels),0.44871794871794873,156,0.001,0.0001,0.1
+1,7,5,No compensation,0.34375,192,0.001,0.0001,0.1
+1,7,5,Reference-free normalisation,0.75,192,0.001,0.0001,0.1
+1,7,5,"Anchored refit, current batch",0.6875,192,0.001,0.0001,0.1
+1,7,5,"Anchoring, carried forward (no update)",0.6927083333333334,192,0.001,0.0001,0.1
+1,7,5,RA-FedEM tracking,0.7239583333333334,192,0.001,0.0001,0.1
+1,7,5,Classifier retrained with anchors,0.9375,192,0.001,0.0001,0.1
+1,7,5,Oracle affine (all labels),0.6979166666666666,192,0.001,0.0001,0.1
+1,7,6,No compensation,0.43897122929380994,2294,0.001,0.0001,0.1
+1,7,6,Reference-free normalisation,0.9193548387096774,2294,0.001,0.0001,0.1
+1,7,6,"Anchored refit, current batch",0.4995640802092415,2294,0.001,0.0001,0.1
+1,7,6,"Anchoring, carried forward (no update)",0.7009590235396687,2294,0.001,0.0001,0.1
+1,7,6,RA-FedEM tracking,0.7188317349607672,2294,0.001,0.0001,0.1
+1,7,6,Classifier retrained with anchors,0.9455100261551874,2294,0.001,0.0001,0.1
+1,7,6,Oracle affine (all labels),0.7188317349607672,2294,0.001,0.0001,0.1
+1,7,7,No compensation,0.44413640144164124,3607,0.001,0.0001,0.1
+1,7,7,Reference-free normalisation,0.6337676739672858,3607,0.001,0.0001,0.1
+1,7,7,"Anchored refit, current batch",0.48627668422511783,3607,0.001,0.0001,0.1
+1,7,7,"Anchoring, carried forward (no update)",0.5650124757416135,3607,0.001,0.0001,0.1
+1,7,7,RA-FedEM tracking,0.5691710562794566,3607,0.001,0.0001,0.1
+1,7,7,Classifier retrained with anchors,0.7757138896589963,3607,0.001,0.0001,0.1
+1,7,7,Oracle affine (all labels),0.4918214582755753,3607,0.001,0.0001,0.1
+1,7,8,No compensation,0.2986111111111111,288,0.001,0.0001,0.1
+1,7,8,Reference-free normalisation,0.53125,288,0.001,0.0001,0.1
+1,7,8,"Anchored refit, current batch",0.4895833333333333,288,0.001,0.0001,0.1
+1,7,8,"Anchoring, carried forward (no update)",0.3993055555555556,288,0.001,0.0001,0.1
+1,7,8,RA-FedEM tracking,0.46875,288,0.001,0.0001,0.1
+1,7,8,Classifier retrained with anchors,0.6805555555555556,288,0.001,0.0001,0.1
+1,7,8,Oracle affine (all labels),0.5590277777777778,288,0.001,0.0001,0.1
+1,7,9,No compensation,0.3448275862068966,464,0.001,0.0001,0.1
+1,7,9,Reference-free normalisation,0.6142241379310345,464,0.001,0.0001,0.1
+1,7,9,"Anchored refit, current batch",0.5,464,0.001,0.0001,0.1
+1,7,9,"Anchoring, carried forward (no update)",0.4827586206896552,464,0.001,0.0001,0.1
+1,7,9,RA-FedEM tracking,0.4849137931034483,464,0.001,0.0001,0.1
+1,7,9,Classifier retrained with anchors,0.8836206896551724,464,0.001,0.0001,0.1
+1,7,9,Oracle affine (all labels),0.46120689655172414,464,0.001,0.0001,0.1
+1,7,10,No compensation,0.4468558708959377,3594,0.001,0.0001,0.1
+1,7,10,Reference-free normalisation,0.44184752365052865,3594,0.001,0.0001,0.1
+1,7,10,"Anchored refit, current batch",0.36533110740122426,3594,0.001,0.0001,0.1
+1,7,10,"Anchoring, carried forward (no update)",0.5356149137451308,3594,0.001,0.0001,0.1
+1,7,10,RA-FedEM tracking,0.5339454646633278,3594,0.001,0.0001,0.1
+1,7,10,Classifier retrained with anchors,0.6382860322760155,3594,0.001,0.0001,0.1
+1,7,10,Oracle affine (all labels),0.3069003895381191,3594,0.001,0.0001,0.1
+1,8,2,No compensation,0.8659127625201939,1238,0.001,0.001,0.1
+1,8,2,Reference-free normalisation,0.7915993537964459,1238,0.001,0.001,0.1
+1,8,2,"Anchored refit, current batch",0.8473344103392568,1238,0.001,0.001,0.1
+1,8,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.001,0.001,0.1
+1,8,2,RA-FedEM tracking,0.8917609046849758,1238,0.001,0.001,0.1
+1,8,2,Classifier retrained with anchors,0.8610662358642972,1238,0.001,0.001,0.1
+1,8,2,Oracle affine (all labels),0.7754442649434572,1238,0.001,0.001,0.1
+1,8,3,No compensation,0.6862745098039216,1581,0.001,0.001,0.1
+1,8,3,Reference-free normalisation,0.8330170777988615,1581,0.001,0.001,0.1
+1,8,3,"Anchored refit, current batch",0.6565464895635673,1581,0.001,0.001,0.1
+1,8,3,"Anchoring, carried forward (no update)",0.7033523086654017,1581,0.001,0.001,0.1
+1,8,3,RA-FedEM tracking,0.7697659709044908,1581,0.001,0.001,0.1
+1,8,3,Classifier retrained with anchors,0.8374446552814674,1581,0.001,0.001,0.1
+1,8,3,Oracle affine (all labels),0.5483870967741935,1581,0.001,0.001,0.1
+1,8,4,No compensation,0.7051282051282052,156,0.001,0.001,0.1
+1,8,4,Reference-free normalisation,0.6794871794871795,156,0.001,0.001,0.1
+1,8,4,"Anchored refit, current batch",0.5961538461538461,156,0.001,0.001,0.1
+1,8,4,"Anchoring, carried forward (no update)",0.8076923076923077,156,0.001,0.001,0.1
+1,8,4,RA-FedEM tracking,0.7948717948717948,156,0.001,0.001,0.1
+1,8,4,Classifier retrained with anchors,0.7756410256410257,156,0.001,0.001,0.1
+1,8,4,Oracle affine (all labels),0.44871794871794873,156,0.001,0.001,0.1
+1,8,5,No compensation,0.34375,192,0.001,0.001,0.1
+1,8,5,Reference-free normalisation,0.7447916666666666,192,0.001,0.001,0.1
+1,8,5,"Anchored refit, current batch",0.6041666666666666,192,0.001,0.001,0.1
+1,8,5,"Anchoring, carried forward (no update)",0.703125,192,0.001,0.001,0.1
+1,8,5,RA-FedEM tracking,0.7083333333333334,192,0.001,0.001,0.1
+1,8,5,Classifier retrained with anchors,0.8854166666666666,192,0.001,0.001,0.1
+1,8,5,Oracle affine (all labels),0.703125,192,0.001,0.001,0.1
+1,8,6,No compensation,0.4385353095030514,2294,0.001,0.001,0.1
+1,8,6,Reference-free normalisation,0.918918918918919,2294,0.001,0.001,0.1
+1,8,6,"Anchored refit, current batch",0.7353966870095903,2294,0.001,0.001,0.1
+1,8,6,"Anchoring, carried forward (no update)",0.7061900610287707,2294,0.001,0.001,0.1
+1,8,6,RA-FedEM tracking,0.7262423714036618,2294,0.001,0.001,0.1
+1,8,6,Classifier retrained with anchors,0.9206625980819529,2294,0.001,0.001,0.1
+1,8,6,Oracle affine (all labels),0.7179598953792502,2294,0.001,0.001,0.1
+1,8,7,No compensation,0.44413640144164124,3607,0.001,0.001,0.1
+1,8,7,Reference-free normalisation,0.6337676739672858,3607,0.001,0.001,0.1
+1,8,7,"Anchored refit, current batch",0.492375935680621,3607,0.001,0.001,0.1
+1,8,7,"Anchoring, carried forward (no update)",0.5666759079567507,3607,0.001,0.001,0.1
+1,8,7,RA-FedEM tracking,0.5824785140005545,3607,0.001,0.001,0.1
+1,8,7,Classifier retrained with anchors,0.8317161075686166,3607,0.001,0.001,0.1
+1,8,7,Oracle affine (all labels),0.4918214582755753,3607,0.001,0.001,0.1
+1,8,8,No compensation,0.2986111111111111,288,0.001,0.001,0.1
+1,8,8,Reference-free normalisation,0.5347222222222222,288,0.001,0.001,0.1
+1,8,8,"Anchored refit, current batch",0.6458333333333334,288,0.001,0.001,0.1
+1,8,8,"Anchoring, carried forward (no update)",0.4131944444444444,288,0.001,0.001,0.1
+1,8,8,RA-FedEM tracking,0.4895833333333333,288,0.001,0.001,0.1
+1,8,8,Classifier retrained with anchors,0.90625,288,0.001,0.001,0.1
+1,8,8,Oracle affine (all labels),0.5625,288,0.001,0.001,0.1
+1,8,9,No compensation,0.3448275862068966,464,0.001,0.001,0.1
+1,8,9,Reference-free normalisation,0.6142241379310345,464,0.001,0.001,0.1
+1,8,9,"Anchored refit, current batch",0.5064655172413793,464,0.001,0.001,0.1
+1,8,9,"Anchoring, carried forward (no update)",0.4849137931034483,464,0.001,0.001,0.1
+1,8,9,RA-FedEM tracking,0.49137931034482757,464,0.001,0.001,0.1
+1,8,9,Classifier retrained with anchors,0.8275862068965517,464,0.001,0.001,0.1
+1,8,9,Oracle affine (all labels),0.45905172413793105,464,0.001,0.001,0.1
+1,8,10,No compensation,0.44629938786867,3594,0.001,0.001,0.1
+1,8,10,Reference-free normalisation,0.44212576516416247,3594,0.001,0.001,0.1
+1,8,10,"Anchored refit, current batch",0.29660545353366724,3594,0.001,0.001,0.1
+1,8,10,"Anchoring, carried forward (no update)",0.5075125208681135,3594,0.001,0.001,0.1
+1,8,10,RA-FedEM tracking,0.46048970506399556,3594,0.001,0.001,0.1
+1,8,10,Classifier retrained with anchors,0.6800222593210907,3594,0.001,0.001,0.1
+1,8,10,Oracle affine (all labels),0.30662214802448523,3594,0.001,0.001,0.1
+1,9,2,No compensation,0.8659127625201939,1238,0.1,0.0001,0.1
+1,9,2,Reference-free normalisation,0.7915993537964459,1238,0.1,0.0001,0.1
+1,9,2,"Anchored refit, current batch",0.7189014539579968,1238,0.1,0.0001,0.1
+1,9,2,"Anchoring, carried forward (no update)",0.8659127625201939,1238,0.1,0.0001,0.1
+1,9,2,RA-FedEM tracking,0.8780290791599353,1238,0.1,0.0001,0.1
+1,9,2,Classifier retrained with anchors,0.9515347334410339,1238,0.1,0.0001,0.1
+1,9,2,Oracle affine (all labels),0.7762520193861067,1238,0.1,0.0001,0.1
+1,9,3,No compensation,0.6862745098039216,1581,0.1,0.0001,0.1
+1,9,3,Reference-free normalisation,0.8342820999367488,1581,0.1,0.0001,0.1
+1,9,3,"Anchored refit, current batch",0.4010120177103099,1581,0.1,0.0001,0.1
+1,9,3,"Anchoring, carried forward (no update)",0.702719797596458,1581,0.1,0.0001,0.1
+1,9,3,RA-FedEM tracking,0.7520556609740671,1581,0.1,0.0001,0.1
+1,9,3,Classifier retrained with anchors,0.7950664136622391,1581,0.1,0.0001,0.1
+1,9,3,Oracle affine (all labels),0.5471220746363061,1581,0.1,0.0001,0.1
+1,9,4,No compensation,0.7051282051282052,156,0.1,0.0001,0.1
+1,9,4,Reference-free normalisation,0.6858974358974359,156,0.1,0.0001,0.1
+1,9,4,"Anchored refit, current batch",0.5512820512820513,156,0.1,0.0001,0.1
+1,9,4,"Anchoring, carried forward (no update)",0.7948717948717948,156,0.1,0.0001,0.1
+1,9,4,RA-FedEM tracking,0.8012820512820513,156,0.1,0.0001,0.1
+1,9,4,Classifier retrained with anchors,0.7884615384615384,156,0.1,0.0001,0.1
+1,9,4,Oracle affine (all labels),0.4423076923076923,156,0.1,0.0001,0.1
+1,9,5,No compensation,0.34375,192,0.1,0.0001,0.1
+1,9,5,Reference-free normalisation,0.7447916666666666,192,0.1,0.0001,0.1
+1,9,5,"Anchored refit, current batch",0.6041666666666666,192,0.1,0.0001,0.1
+1,9,5,"Anchoring, carried forward (no update)",0.7291666666666666,192,0.1,0.0001,0.1
+1,9,5,RA-FedEM tracking,0.734375,192,0.1,0.0001,0.1
+1,9,5,Classifier retrained with anchors,0.9270833333333334,192,0.1,0.0001,0.1
+1,9,5,Oracle affine (all labels),0.703125,192,0.1,0.0001,0.1
+1,9,6,No compensation,0.43897122929380994,2294,0.1,0.0001,0.1
+1,9,6,Reference-free normalisation,0.9206625980819529,2294,0.1,0.0001,0.1
+1,9,6,"Anchored refit, current batch",0.5666957279860506,2294,0.1,0.0001,0.1
+1,9,6,"Anchoring, carried forward (no update)",0.7523975588491717,2294,0.1,0.0001,0.1
+1,9,6,RA-FedEM tracking,0.7554489973844812,2294,0.1,0.0001,0.1
+1,9,6,Classifier retrained with anchors,0.95640802092415,2294,0.1,0.0001,0.1
+1,9,6,Oracle affine (all labels),0.7188317349607672,2294,0.1,0.0001,0.1
+1,9,7,No compensation,0.44413640144164124,3607,0.1,0.0001,0.1
+1,9,7,Reference-free normalisation,0.6340449126698087,3607,0.1,0.0001,0.1
+1,9,7,"Anchored refit, current batch",0.5317438314388688,3607,0.1,0.0001,0.1
+1,9,7,"Anchoring, carried forward (no update)",0.6229553645688938,3607,0.1,0.0001,0.1
+1,9,7,RA-FedEM tracking,0.6157471583032992,3607,0.1,0.0001,0.1
+1,9,7,Classifier retrained with anchors,0.8597172165234267,3607,0.1,0.0001,0.1
+1,9,7,Oracle affine (all labels),0.4912669808705295,3607,0.1,0.0001,0.1
+1,9,8,No compensation,0.3020833333333333,288,0.1,0.0001,0.1
+1,9,8,Reference-free normalisation,0.5347222222222222,288,0.1,0.0001,0.1
+1,9,8,"Anchored refit, current batch",0.7743055555555556,288,0.1,0.0001,0.1
+1,9,8,"Anchoring, carried forward (no update)",0.7013888888888888,288,0.1,0.0001,0.1
+1,9,8,RA-FedEM tracking,0.7361111111111112,288,0.1,0.0001,0.1
+1,9,8,Classifier retrained with anchors,0.8402777777777778,288,0.1,0.0001,0.1
+1,9,8,Oracle affine (all labels),0.5590277777777778,288,0.1,0.0001,0.1
+1,9,9,No compensation,0.3448275862068966,464,0.1,0.0001,0.1
+1,9,9,Reference-free normalisation,0.6142241379310345,464,0.1,0.0001,0.1
+1,9,9,"Anchored refit, current batch",0.5021551724137931,464,0.1,0.0001,0.1
+1,9,9,"Anchoring, carried forward (no update)",0.45905172413793105,464,0.1,0.0001,0.1
+1,9,9,RA-FedEM tracking,0.5818965517241379,464,0.1,0.0001,0.1
+1,9,9,Classifier retrained with anchors,0.915948275862069,464,0.1,0.0001,0.1
+1,9,9,Oracle affine (all labels),0.46120689655172414,464,0.1,0.0001,0.1
+1,9,10,No compensation,0.44657762938230383,3594,0.1,0.0001,0.1
+1,9,10,Reference-free normalisation,0.44129104062326097,3594,0.1,0.0001,0.1
+1,9,10,"Anchored refit, current batch",0.4065108514190317,3594,0.1,0.0001,0.1
+1,9,10,"Anchoring, carried forward (no update)",0.5239287701725097,3594,0.1,0.0001,0.1
+1,9,10,RA-FedEM tracking,0.5503617139677239,3594,0.1,0.0001,0.1
+1,9,10,Classifier retrained with anchors,0.7064552031163049,3594,0.1,0.0001,0.1
+1,9,10,Oracle affine (all labels),0.3060656649972176,3594,0.1,0.0001,0.1
+2,0,2,No compensation,0.8660714285714286,1232,0.1,0.01,0.1
+2,0,2,Reference-free normalisation,0.7922077922077922,1232,0.1,0.01,0.1
+2,0,2,"Anchored refit, current batch",0.7581168831168831,1232,0.1,0.01,0.1
+2,0,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,0.1,0.01,0.1
+2,0,2,RA-FedEM tracking,0.8262987012987013,1232,0.1,0.01,0.1
+2,0,2,Classifier retrained with anchors,0.9602272727272727,1232,0.1,0.01,0.1
+2,0,2,Oracle affine (all labels),0.7775974025974026,1232,0.1,0.01,0.1
+2,0,3,No compensation,0.6878172588832487,1576,0.1,0.01,0.1
+2,0,3,Reference-free normalisation,0.8394670050761421,1576,0.1,0.01,0.1
+2,0,3,"Anchored refit, current batch",0.4352791878172589,1576,0.1,0.01,0.1
+2,0,3,"Anchoring, carried forward (no update)",0.7106598984771574,1576,0.1,0.01,0.1
+2,0,3,RA-FedEM tracking,0.758248730964467,1576,0.1,0.01,0.1
+2,0,3,Classifier retrained with anchors,0.9670050761421319,1576,0.1,0.01,0.1
+2,0,3,Oracle affine (all labels),0.5482233502538071,1576,0.1,0.01,0.1
+2,0,4,No compensation,0.7086092715231788,151,0.1,0.01,0.1
+2,0,4,Reference-free normalisation,0.6754966887417219,151,0.1,0.01,0.1
+2,0,4,"Anchored refit, current batch",0.4966887417218543,151,0.1,0.01,0.1
+2,0,4,"Anchoring, carried forward (no update)",0.7880794701986755,151,0.1,0.01,0.1
+2,0,4,RA-FedEM tracking,0.6490066225165563,151,0.1,0.01,0.1
+2,0,4,Classifier retrained with anchors,0.8675496688741722,151,0.1,0.01,0.1
+2,0,4,Oracle affine (all labels),0.4370860927152318,151,0.1,0.01,0.1
+2,0,5,No compensation,0.3422459893048128,187,0.1,0.01,0.1
+2,0,5,Reference-free normalisation,0.7486631016042781,187,0.1,0.01,0.1
+2,0,5,"Anchored refit, current batch",0.5828877005347594,187,0.1,0.01,0.1
+2,0,5,"Anchoring, carried forward (no update)",0.786096256684492,187,0.1,0.01,0.1
+2,0,5,RA-FedEM tracking,0.7165775401069518,187,0.1,0.01,0.1
+2,0,5,Classifier retrained with anchors,0.9786096256684492,187,0.1,0.01,0.1
+2,0,5,Oracle affine (all labels),0.7112299465240641,187,0.1,0.01,0.1
+2,0,6,No compensation,0.4383741258741259,2288,0.1,0.01,0.1
+2,0,6,Reference-free normalisation,0.9187062937062938,2288,0.1,0.01,0.1
+2,0,6,"Anchored refit, current batch",0.7631118881118881,2288,0.1,0.01,0.1
+2,0,6,"Anchoring, carried forward (no update)",0.7473776223776224,2288,0.1,0.01,0.1
+2,0,6,RA-FedEM tracking,0.7888986013986014,2288,0.1,0.01,0.1
+2,0,6,Classifier retrained with anchors,0.9326923076923077,2288,0.1,0.01,0.1
+2,0,6,Oracle affine (all labels),0.7176573426573427,2288,0.1,0.01,0.1
+2,0,7,No compensation,0.44432102193835044,3601,0.1,0.01,0.1
+2,0,7,Reference-free normalisation,0.6339905581782838,3601,0.1,0.01,0.1
+2,0,7,"Anchored refit, current batch",0.515690086087198,3601,0.1,0.01,0.1
+2,0,7,"Anchoring, carried forward (no update)",0.6203832268814218,3601,0.1,0.01,0.1
+2,0,7,RA-FedEM tracking,0.546514856984171,3601,0.1,0.01,0.1
+2,0,7,Classifier retrained with anchors,0.870313801721744,3601,0.1,0.01,0.1
+2,0,7,Oracle affine (all labels),0.4918078311580117,3601,0.1,0.01,0.1
+2,0,8,No compensation,0.2978723404255319,282,0.1,0.01,0.1
+2,0,8,Reference-free normalisation,0.5319148936170213,282,0.1,0.01,0.1
+2,0,8,"Anchored refit, current batch",0.8049645390070922,282,0.1,0.01,0.1
+2,0,8,"Anchoring, carried forward (no update)",0.7943262411347518,282,0.1,0.01,0.1
+2,0,8,RA-FedEM tracking,0.7978723404255319,282,0.1,0.01,0.1
+2,0,8,Classifier retrained with anchors,0.9078014184397163,282,0.1,0.01,0.1
+2,0,8,Oracle affine (all labels),0.5567375886524822,282,0.1,0.01,0.1
+2,0,9,No compensation,0.34497816593886466,458,0.1,0.01,0.1
+2,0,9,Reference-free normalisation,0.6135371179039302,458,0.1,0.01,0.1
+2,0,9,"Anchored refit, current batch",0.1965065502183406,458,0.1,0.01,0.1
+2,0,9,"Anchoring, carried forward (no update)",0.44759825327510916,458,0.1,0.01,0.1
+2,0,9,RA-FedEM tracking,0.6004366812227074,458,0.1,0.01,0.1
+2,0,9,Classifier retrained with anchors,0.9737991266375546,458,0.1,0.01,0.1
+2,0,9,Oracle affine (all labels),0.4606986899563319,458,0.1,0.01,0.1
+2,0,10,No compensation,0.44648829431438125,3588,0.1,0.01,0.1
+2,0,10,Reference-free normalisation,0.4411928651059086,3588,0.1,0.01,0.1
+2,0,10,"Anchored refit, current batch",0.44732441471571904,3588,0.1,0.01,0.1
+2,0,10,"Anchoring, carried forward (no update)",0.44648829431438125,3588,0.1,0.01,0.1
+2,0,10,RA-FedEM tracking,0.511984392419175,3588,0.1,0.01,0.1
+2,0,10,Classifier retrained with anchors,0.7193422519509476,3588,0.1,0.01,0.1
+2,0,10,Oracle affine (all labels),0.306298773690078,3588,0.1,0.01,0.1
+2,1,2,No compensation,0.8660714285714286,1232,0.001,0.001,0.1
+2,1,2,Reference-free normalisation,0.7922077922077922,1232,0.001,0.001,0.1
+2,1,2,"Anchored refit, current batch",0.8449675324675324,1232,0.001,0.001,0.1
+2,1,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,0.001,0.001,0.1
+2,1,2,RA-FedEM tracking,0.8603896103896104,1232,0.001,0.001,0.1
+2,1,2,Classifier retrained with anchors,0.8961038961038961,1232,0.001,0.001,0.1
+2,1,2,Oracle affine (all labels),0.7775974025974026,1232,0.001,0.001,0.1
+2,1,3,No compensation,0.6865482233502538,1576,0.001,0.001,0.1
+2,1,3,Reference-free normalisation,0.8286802030456852,1576,0.001,0.001,0.1
+2,1,3,"Anchored refit, current batch",0.5431472081218274,1576,0.001,0.001,0.1
+2,1,3,"Anchoring, carried forward (no update)",0.7036802030456852,1576,0.001,0.001,0.1
+2,1,3,RA-FedEM tracking,0.7703045685279187,1576,0.001,0.001,0.1
+2,1,3,Classifier retrained with anchors,0.8654822335025381,1576,0.001,0.001,0.1
+2,1,3,Oracle affine (all labels),0.5482233502538071,1576,0.001,0.001,0.1
+2,1,4,No compensation,0.7086092715231788,151,0.001,0.001,0.1
+2,1,4,Reference-free normalisation,0.6754966887417219,151,0.001,0.001,0.1
+2,1,4,"Anchored refit, current batch",0.46357615894039733,151,0.001,0.001,0.1
+2,1,4,"Anchoring, carried forward (no update)",0.7947019867549668,151,0.001,0.001,0.1
+2,1,4,RA-FedEM tracking,0.7814569536423841,151,0.001,0.001,0.1
+2,1,4,Classifier retrained with anchors,0.7682119205298014,151,0.001,0.001,0.1
+2,1,4,Oracle affine (all labels),0.4370860927152318,151,0.001,0.001,0.1
+2,1,5,No compensation,0.3422459893048128,187,0.001,0.001,0.1
+2,1,5,Reference-free normalisation,0.7433155080213903,187,0.001,0.001,0.1
+2,1,5,"Anchored refit, current batch",0.6684491978609626,187,0.001,0.001,0.1
+2,1,5,"Anchoring, carried forward (no update)",0.6951871657754011,187,0.001,0.001,0.1
+2,1,5,RA-FedEM tracking,0.7005347593582888,187,0.001,0.001,0.1
+2,1,5,Classifier retrained with anchors,0.9090909090909091,187,0.001,0.001,0.1
+2,1,5,Oracle affine (all labels),0.7058823529411765,187,0.001,0.001,0.1
+2,1,6,No compensation,0.4388111888111888,2288,0.001,0.001,0.1
+2,1,6,Reference-free normalisation,0.9191433566433567,2288,0.001,0.001,0.1
+2,1,6,"Anchored refit, current batch",0.8846153846153846,2288,0.001,0.001,0.1
+2,1,6,"Anchoring, carried forward (no update)",0.7447552447552448,2288,0.001,0.001,0.1
+2,1,6,RA-FedEM tracking,0.7526223776223776,2288,0.001,0.001,0.1
+2,1,6,Classifier retrained with anchors,0.9414335664335665,2288,0.001,0.001,0.1
+2,1,6,Oracle affine (all labels),0.7185314685314685,2288,0.001,0.001,0.1
+2,1,7,No compensation,0.44404332129963897,3601,0.001,0.001,0.1
+2,1,7,Reference-free normalisation,0.6334351569008608,3601,0.001,0.001,0.1
+2,1,7,"Anchored refit, current batch",0.4779227992224382,3601,0.001,0.001,0.1
+2,1,7,"Anchoring, carried forward (no update)",0.6073312968619827,3601,0.001,0.001,0.1
+2,1,7,RA-FedEM tracking,0.6164954179394613,3601,0.001,0.001,0.1
+2,1,7,Classifier retrained with anchors,0.8478200499861149,3601,0.001,0.001,0.1
+2,1,7,Oracle affine (all labels),0.49208553179672315,3601,0.001,0.001,0.1
+2,1,8,No compensation,0.29432624113475175,282,0.001,0.001,0.1
+2,1,8,Reference-free normalisation,0.5319148936170213,282,0.001,0.001,0.1
+2,1,8,"Anchored refit, current batch",0.6879432624113475,282,0.001,0.001,0.1
+2,1,8,"Anchoring, carried forward (no update)",0.5035460992907801,282,0.001,0.001,0.1
+2,1,8,RA-FedEM tracking,0.5141843971631206,282,0.001,0.001,0.1
+2,1,8,Classifier retrained with anchors,0.7907801418439716,282,0.001,0.001,0.1
+2,1,8,Oracle affine (all labels),0.5602836879432624,282,0.001,0.001,0.1
+2,1,9,No compensation,0.34497816593886466,458,0.001,0.001,0.1
+2,1,9,Reference-free normalisation,0.6135371179039302,458,0.001,0.001,0.1
+2,1,9,"Anchored refit, current batch",0.43231441048034935,458,0.001,0.001,0.1
+2,1,9,"Anchoring, carried forward (no update)",0.49344978165938863,458,0.001,0.001,0.1
+2,1,9,RA-FedEM tracking,0.49563318777292575,458,0.001,0.001,0.1
+2,1,9,Classifier retrained with anchors,0.9366812227074236,458,0.001,0.001,0.1
+2,1,9,Oracle affine (all labels),0.4606986899563319,458,0.001,0.001,0.1
+2,1,10,No compensation,0.44648829431438125,3588,0.001,0.001,0.1
+2,1,10,Reference-free normalisation,0.44175027870680045,3588,0.001,0.001,0.1
+2,1,10,"Anchored refit, current batch",0.4746376811594203,3588,0.001,0.001,0.1
+2,1,10,"Anchoring, carried forward (no update)",0.48968784838350055,3588,0.001,0.001,0.1
+2,1,10,RA-FedEM tracking,0.4874581939799331,3588,0.001,0.001,0.1
+2,1,10,Classifier retrained with anchors,0.717948717948718,3588,0.001,0.001,0.1
+2,1,10,Oracle affine (all labels),0.30657748049052397,3588,0.001,0.001,0.1
+2,2,2,No compensation,0.8660714285714286,1232,1.0,0.01,0.1
+2,2,2,Reference-free normalisation,0.7930194805194806,1232,1.0,0.01,0.1
+2,2,2,"Anchored refit, current batch",0.7751623376623377,1232,1.0,0.01,0.1
+2,2,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,1.0,0.01,0.1
+2,2,2,RA-FedEM tracking,0.8003246753246753,1232,1.0,0.01,0.1
+2,2,2,Classifier retrained with anchors,0.9732142857142857,1232,1.0,0.01,0.1
+2,2,2,Oracle affine (all labels),0.7784090909090909,1232,1.0,0.01,0.1
+2,2,3,No compensation,0.6871827411167513,1576,1.0,0.01,0.1
+2,2,3,Reference-free normalisation,0.8299492385786802,1576,1.0,0.01,0.1
+2,2,3,"Anchored refit, current batch",0.5634517766497462,1576,1.0,0.01,0.1
+2,2,3,"Anchoring, carried forward (no update)",0.6998730964467005,1576,1.0,0.01,0.1
+2,2,3,RA-FedEM tracking,0.7011421319796954,1576,1.0,0.01,0.1
+2,2,3,Classifier retrained with anchors,0.9796954314720813,1576,1.0,0.01,0.1
+2,2,3,Oracle affine (all labels),0.5488578680203046,1576,1.0,0.01,0.1
+2,2,4,No compensation,0.7152317880794702,151,1.0,0.01,0.1
+2,2,4,Reference-free normalisation,0.6688741721854304,151,1.0,0.01,0.1
+2,2,4,"Anchored refit, current batch",0.4966887417218543,151,1.0,0.01,0.1
+2,2,4,"Anchoring, carried forward (no update)",0.7218543046357616,151,1.0,0.01,0.1
+2,2,4,RA-FedEM tracking,0.7086092715231788,151,1.0,0.01,0.1
+2,2,4,Classifier retrained with anchors,0.8675496688741722,151,1.0,0.01,0.1
+2,2,4,Oracle affine (all labels),0.44370860927152317,151,1.0,0.01,0.1
+2,2,5,No compensation,0.3422459893048128,187,1.0,0.01,0.1
+2,2,5,Reference-free normalisation,0.7540106951871658,187,1.0,0.01,0.1
+2,2,5,"Anchored refit, current batch",0.6898395721925134,187,1.0,0.01,0.1
+2,2,5,"Anchoring, carried forward (no update)",0.8074866310160428,187,1.0,0.01,0.1
+2,2,5,RA-FedEM tracking,0.7379679144385026,187,1.0,0.01,0.1
+2,2,5,Classifier retrained with anchors,0.9679144385026738,187,1.0,0.01,0.1
+2,2,5,Oracle affine (all labels),0.7165775401069518,187,1.0,0.01,0.1
+2,2,6,No compensation,0.4388111888111888,2288,1.0,0.01,0.1
+2,2,6,Reference-free normalisation,0.9191433566433567,2288,1.0,0.01,0.1
+2,2,6,"Anchored refit, current batch",0.8002622377622378,2288,1.0,0.01,0.1
+2,2,6,"Anchoring, carried forward (no update)",0.7591783216783217,2288,1.0,0.01,0.1
+2,2,6,RA-FedEM tracking,0.9090909090909091,2288,1.0,0.01,0.1
+2,2,6,Classifier retrained with anchors,0.9366258741258742,2288,1.0,0.01,0.1
+2,2,6,Oracle affine (all labels),0.7180944055944056,2288,1.0,0.01,0.1
+2,2,7,No compensation,0.44404332129963897,3601,1.0,0.01,0.1
+2,2,7,Reference-free normalisation,0.6337128575395723,3601,1.0,0.01,0.1
+2,2,7,"Anchored refit, current batch",0.48097750624826435,3601,1.0,0.01,0.1
+2,2,7,"Anchoring, carried forward (no update)",0.6464870869202999,3601,1.0,0.01,0.1
+2,2,7,RA-FedEM tracking,0.5628991946681478,3601,1.0,0.01,0.1
+2,2,7,Classifier retrained with anchors,0.857261871702305,3601,1.0,0.01,0.1
+2,2,7,Oracle affine (all labels),0.4923632324354346,3601,1.0,0.01,0.1
+2,2,8,No compensation,0.29432624113475175,282,1.0,0.01,0.1
+2,2,8,Reference-free normalisation,0.5319148936170213,282,1.0,0.01,0.1
+2,2,8,"Anchored refit, current batch",0.6524822695035462,282,1.0,0.01,0.1
+2,2,8,"Anchoring, carried forward (no update)",0.7836879432624113,282,1.0,0.01,0.1
+2,2,8,RA-FedEM tracking,0.7375886524822695,282,1.0,0.01,0.1
+2,2,8,Classifier retrained with anchors,0.925531914893617,282,1.0,0.01,0.1
+2,2,8,Oracle affine (all labels),0.5602836879432624,282,1.0,0.01,0.1
+2,2,9,No compensation,0.34497816593886466,458,1.0,0.01,0.1
+2,2,9,Reference-free normalisation,0.6135371179039302,458,1.0,0.01,0.1
+2,2,9,"Anchored refit, current batch",0.4366812227074236,458,1.0,0.01,0.1
+2,2,9,"Anchoring, carried forward (no update)",0.3951965065502183,458,1.0,0.01,0.1
+2,2,9,RA-FedEM tracking,0.6048034934497817,458,1.0,0.01,0.1
+2,2,9,Classifier retrained with anchors,0.9541484716157205,458,1.0,0.01,0.1
+2,2,9,Oracle affine (all labels),0.4606986899563319,458,1.0,0.01,0.1
+2,2,10,No compensation,0.4467670011148272,3588,1.0,0.01,0.1
+2,2,10,Reference-free normalisation,0.4420289855072464,3588,1.0,0.01,0.1
+2,2,10,"Anchored refit, current batch",0.5164437012263099,3588,1.0,0.01,0.1
+2,2,10,"Anchoring, carried forward (no update)",0.45819397993311034,3588,1.0,0.01,0.1
+2,2,10,RA-FedEM tracking,0.5236900780379041,3588,1.0,0.01,0.1
+2,2,10,Classifier retrained with anchors,0.7146042363433668,3588,1.0,0.01,0.1
+2,2,10,Oracle affine (all labels),0.306298773690078,3588,1.0,0.01,0.1
+2,3,2,No compensation,0.8660714285714286,1232,0.001,0.0001,0.1
+2,3,2,Reference-free normalisation,0.7922077922077922,1232,0.001,0.0001,0.1
+2,3,2,"Anchored refit, current batch",0.7248376623376623,1232,0.001,0.0001,0.1
+2,3,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,0.001,0.0001,0.1
+2,3,2,RA-FedEM tracking,0.8327922077922078,1232,0.001,0.0001,0.1
+2,3,2,Classifier retrained with anchors,0.9626623376623377,1232,0.001,0.0001,0.1
+2,3,2,Oracle affine (all labels),0.7767857142857143,1232,0.001,0.0001,0.1
+2,3,3,No compensation,0.6865482233502538,1576,0.001,0.0001,0.1
+2,3,3,Reference-free normalisation,0.8293147208121827,1576,0.001,0.0001,0.1
+2,3,3,"Anchored refit, current batch",0.6871827411167513,1576,0.001,0.0001,0.1
+2,3,3,"Anchoring, carried forward (no update)",0.7036802030456852,1576,0.001,0.0001,0.1
+2,3,3,RA-FedEM tracking,0.743020304568528,1576,0.001,0.0001,0.1
+2,3,3,Classifier retrained with anchors,0.9359137055837563,1576,0.001,0.0001,0.1
+2,3,3,Oracle affine (all labels),0.5475888324873096,1576,0.001,0.0001,0.1
+2,3,4,No compensation,0.7019867549668874,151,0.001,0.0001,0.1
+2,3,4,Reference-free normalisation,0.6821192052980133,151,0.001,0.0001,0.1
+2,3,4,"Anchored refit, current batch",0.4900662251655629,151,0.001,0.0001,0.1
+2,3,4,"Anchoring, carried forward (no update)",0.7947019867549668,151,0.001,0.0001,0.1
+2,3,4,RA-FedEM tracking,0.7880794701986755,151,0.001,0.0001,0.1
+2,3,4,Classifier retrained with anchors,0.9006622516556292,151,0.001,0.0001,0.1
+2,3,4,Oracle affine (all labels),0.4370860927152318,151,0.001,0.0001,0.1
+2,3,5,No compensation,0.3422459893048128,187,0.001,0.0001,0.1
+2,3,5,Reference-free normalisation,0.7433155080213903,187,0.001,0.0001,0.1
+2,3,5,"Anchored refit, current batch",0.732620320855615,187,0.001,0.0001,0.1
+2,3,5,"Anchoring, carried forward (no update)",0.7165775401069518,187,0.001,0.0001,0.1
+2,3,5,RA-FedEM tracking,0.7058823529411765,187,0.001,0.0001,0.1
+2,3,5,Classifier retrained with anchors,0.9786096256684492,187,0.001,0.0001,0.1
+2,3,5,Oracle affine (all labels),0.7005347593582888,187,0.001,0.0001,0.1
+2,3,6,No compensation,0.4388111888111888,2288,0.001,0.0001,0.1
+2,3,6,Reference-free normalisation,0.9195804195804196,2288,0.001,0.0001,0.1
+2,3,6,"Anchored refit, current batch",0.8273601398601399,2288,0.001,0.0001,0.1
+2,3,6,"Anchoring, carried forward (no update)",0.7447552447552448,2288,0.001,0.0001,0.1
+2,3,6,RA-FedEM tracking,0.7539335664335665,2288,0.001,0.0001,0.1
+2,3,6,Classifier retrained with anchors,0.9536713286713286,2288,0.001,0.0001,0.1
+2,3,6,Oracle affine (all labels),0.7180944055944056,2288,0.001,0.0001,0.1
+2,3,7,No compensation,0.44404332129963897,3601,0.001,0.0001,0.1
+2,3,7,Reference-free normalisation,0.6339905581782838,3601,0.001,0.0001,0.1
+2,3,7,"Anchored refit, current batch",0.46181616217717303,3601,0.001,0.0001,0.1
+2,3,7,"Anchoring, carried forward (no update)",0.592057761732852,3601,0.001,0.0001,0.1
+2,3,7,RA-FedEM tracking,0.6181616217717301,3601,0.001,0.0001,0.1
+2,3,7,Classifier retrained with anchors,0.8983615662316023,3601,0.001,0.0001,0.1
+2,3,7,Oracle affine (all labels),0.49153013051930017,3601,0.001,0.0001,0.1
+2,3,8,No compensation,0.29432624113475175,282,0.001,0.0001,0.1
+2,3,8,Reference-free normalisation,0.5319148936170213,282,0.001,0.0001,0.1
+2,3,8,"Anchored refit, current batch",0.5638297872340425,282,0.001,0.0001,0.1
+2,3,8,"Anchoring, carried forward (no update)",0.524822695035461,282,0.001,0.0001,0.1
+2,3,8,RA-FedEM tracking,0.524822695035461,282,0.001,0.0001,0.1
+2,3,8,Classifier retrained with anchors,0.7340425531914894,282,0.001,0.0001,0.1
+2,3,8,Oracle affine (all labels),0.5602836879432624,282,0.001,0.0001,0.1
+2,3,9,No compensation,0.34497816593886466,458,0.001,0.0001,0.1
+2,3,9,Reference-free normalisation,0.6135371179039302,458,0.001,0.0001,0.1
+2,3,9,"Anchored refit, current batch",0.4410480349344978,458,0.001,0.0001,0.1
+2,3,9,"Anchoring, carried forward (no update)",0.4978165938864629,458,0.001,0.0001,0.1
+2,3,9,RA-FedEM tracking,0.5,458,0.001,0.0001,0.1
+2,3,9,Classifier retrained with anchors,0.9716157205240175,458,0.001,0.0001,0.1
+2,3,9,Oracle affine (all labels),0.462882096069869,458,0.001,0.0001,0.1
+2,3,10,No compensation,0.44648829431438125,3588,0.001,0.0001,0.1
+2,3,10,Reference-free normalisation,0.4420289855072464,3588,0.001,0.0001,0.1
+2,3,10,"Anchored refit, current batch",0.34085841694537344,3588,0.001,0.0001,0.1
+2,3,10,"Anchoring, carried forward (no update)",0.5025083612040134,3588,0.001,0.0001,0.1
+2,3,10,RA-FedEM tracking,0.5066889632107023,3588,0.001,0.0001,0.1
+2,3,10,Classifier retrained with anchors,0.7321627647714605,3588,0.001,0.0001,0.1
+2,3,10,Oracle affine (all labels),0.306298773690078,3588,0.001,0.0001,0.1
+2,4,2,No compensation,0.8660714285714286,1232,0.001,0.0001,0.1
+2,4,2,Reference-free normalisation,0.7922077922077922,1232,0.001,0.0001,0.1
+2,4,2,"Anchored refit, current batch",0.6193181818181818,1232,0.001,0.0001,0.1
+2,4,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,0.001,0.0001,0.1
+2,4,2,RA-FedEM tracking,0.8831168831168831,1232,0.001,0.0001,0.1
+2,4,2,Classifier retrained with anchors,0.9586038961038961,1232,0.001,0.0001,0.1
+2,4,2,Oracle affine (all labels),0.7784090909090909,1232,0.001,0.0001,0.1
+2,4,3,No compensation,0.6865482233502538,1576,0.001,0.0001,0.1
+2,4,3,Reference-free normalisation,0.8293147208121827,1576,0.001,0.0001,0.1
+2,4,3,"Anchored refit, current batch",0.5431472081218274,1576,0.001,0.0001,0.1
+2,4,3,"Anchoring, carried forward (no update)",0.7036802030456852,1576,0.001,0.0001,0.1
+2,4,3,RA-FedEM tracking,0.7296954314720813,1576,0.001,0.0001,0.1
+2,4,3,Classifier retrained with anchors,0.9479695431472082,1576,0.001,0.0001,0.1
+2,4,3,Oracle affine (all labels),0.5475888324873096,1576,0.001,0.0001,0.1
+2,4,4,No compensation,0.7152317880794702,151,0.001,0.0001,0.1
+2,4,4,Reference-free normalisation,0.6754966887417219,151,0.001,0.0001,0.1
+2,4,4,"Anchored refit, current batch",0.48344370860927155,151,0.001,0.0001,0.1
+2,4,4,"Anchoring, carried forward (no update)",0.8145695364238411,151,0.001,0.0001,0.1
+2,4,4,RA-FedEM tracking,0.7748344370860927,151,0.001,0.0001,0.1
+2,4,4,Classifier retrained with anchors,0.9072847682119205,151,0.001,0.0001,0.1
+2,4,4,Oracle affine (all labels),0.4370860927152318,151,0.001,0.0001,0.1
+2,4,5,No compensation,0.3422459893048128,187,0.001,0.0001,0.1
+2,4,5,Reference-free normalisation,0.7540106951871658,187,0.001,0.0001,0.1
+2,4,5,"Anchored refit, current batch",0.7005347593582888,187,0.001,0.0001,0.1
+2,4,5,"Anchoring, carried forward (no update)",0.679144385026738,187,0.001,0.0001,0.1
+2,4,5,RA-FedEM tracking,0.7112299465240641,187,0.001,0.0001,0.1
+2,4,5,Classifier retrained with anchors,0.9679144385026738,187,0.001,0.0001,0.1
+2,4,5,Oracle affine (all labels),0.7112299465240641,187,0.001,0.0001,0.1
+2,4,6,No compensation,0.4392482517482518,2288,0.001,0.0001,0.1
+2,4,6,Reference-free normalisation,0.9204545454545454,2288,0.001,0.0001,0.1
+2,4,6,"Anchored refit, current batch",0.9073426573426573,2288,0.001,0.0001,0.1
+2,4,6,"Anchoring, carried forward (no update)",0.7416958041958042,2288,0.001,0.0001,0.1
+2,4,6,RA-FedEM tracking,0.7425699300699301,2288,0.001,0.0001,0.1
+2,4,6,Classifier retrained with anchors,0.9379370629370629,2288,0.001,0.0001,0.1
+2,4,6,Oracle affine (all labels),0.7172202797202797,2288,0.001,0.0001,0.1
+2,4,7,No compensation,0.44432102193835044,3601,0.001,0.0001,0.1
+2,4,7,Reference-free normalisation,0.6337128575395723,3601,0.001,0.0001,0.1
+2,4,7,"Anchored refit, current batch",0.5673424048875313,3601,0.001,0.0001,0.1
+2,4,7,"Anchoring, carried forward (no update)",0.5826159400166621,3601,0.001,0.0001,0.1
+2,4,7,RA-FedEM tracking,0.5956678700361011,3601,0.001,0.0001,0.1
+2,4,7,Classifier retrained with anchors,0.89225215217995,3601,0.001,0.0001,0.1
+2,4,7,Oracle affine (all labels),0.4926409330741461,3601,0.001,0.0001,0.1
+2,4,8,No compensation,0.29432624113475175,282,0.001,0.0001,0.1
+2,4,8,Reference-free normalisation,0.5319148936170213,282,0.001,0.0001,0.1
+2,4,8,"Anchored refit, current batch",0.5638297872340425,282,0.001,0.0001,0.1
+2,4,8,"Anchoring, carried forward (no update)",0.5,282,0.001,0.0001,0.1
+2,4,8,RA-FedEM tracking,0.5106382978723404,282,0.001,0.0001,0.1
+2,4,8,Classifier retrained with anchors,0.7127659574468085,282,0.001,0.0001,0.1
+2,4,8,Oracle affine (all labels),0.5567375886524822,282,0.001,0.0001,0.1
+2,4,9,No compensation,0.34497816593886466,458,0.001,0.0001,0.1
+2,4,9,Reference-free normalisation,0.6135371179039302,458,0.001,0.0001,0.1
+2,4,9,"Anchored refit, current batch",0.4344978165938865,458,0.001,0.0001,0.1
+2,4,9,"Anchoring, carried forward (no update)",0.49563318777292575,458,0.001,0.0001,0.1
+2,4,9,RA-FedEM tracking,0.4978165938864629,458,0.001,0.0001,0.1
+2,4,9,Classifier retrained with anchors,0.9606986899563319,458,0.001,0.0001,0.1
+2,4,9,Oracle affine (all labels),0.4606986899563319,458,0.001,0.0001,0.1
+2,4,10,No compensation,0.4467670011148272,3588,0.001,0.0001,0.1
+2,4,10,Reference-free normalisation,0.4423076923076923,3588,0.001,0.0001,0.1
+2,4,10,"Anchored refit, current batch",0.36761426978818285,3588,0.001,0.0001,0.1
+2,4,10,"Anchoring, carried forward (no update)",0.5312151616499443,3588,0.001,0.0001,0.1
+2,4,10,RA-FedEM tracking,0.5170011148272018,3588,0.001,0.0001,0.1
+2,4,10,Classifier retrained with anchors,0.6878483835005574,3588,0.001,0.0001,0.1
+2,4,10,Oracle affine (all labels),0.30657748049052397,3588,0.001,0.0001,0.1
+2,5,2,No compensation,0.8668831168831169,1232,0.001,0.0001,0.1
+2,5,2,Reference-free normalisation,0.7922077922077922,1232,0.001,0.0001,0.1
+2,5,2,"Anchored refit, current batch",0.676948051948052,1232,0.001,0.0001,0.1
+2,5,2,"Anchoring, carried forward (no update)",0.8668831168831169,1232,0.001,0.0001,0.1
+2,5,2,RA-FedEM tracking,0.8814935064935064,1232,0.001,0.0001,0.1
+2,5,2,Classifier retrained with anchors,0.8928571428571429,1232,0.001,0.0001,0.1
+2,5,2,Oracle affine (all labels),0.7775974025974026,1232,0.001,0.0001,0.1
+2,5,3,No compensation,0.6865482233502538,1576,0.001,0.0001,0.1
+2,5,3,Reference-free normalisation,0.8312182741116751,1576,0.001,0.0001,0.1
+2,5,3,"Anchored refit, current batch",0.4282994923857868,1576,0.001,0.0001,0.1
+2,5,3,"Anchoring, carried forward (no update)",0.7049492385786802,1576,0.001,0.0001,0.1
+2,5,3,RA-FedEM tracking,0.7404822335025381,1576,0.001,0.0001,0.1
+2,5,3,Classifier retrained with anchors,0.9517766497461929,1576,0.001,0.0001,0.1
+2,5,3,Oracle affine (all labels),0.5482233502538071,1576,0.001,0.0001,0.1
+2,5,4,No compensation,0.7086092715231788,151,0.001,0.0001,0.1
+2,5,4,Reference-free normalisation,0.6887417218543046,151,0.001,0.0001,0.1
+2,5,4,"Anchored refit, current batch",0.37748344370860926,151,0.001,0.0001,0.1
+2,5,4,"Anchoring, carried forward (no update)",0.7947019867549668,151,0.001,0.0001,0.1
+2,5,4,RA-FedEM tracking,0.7814569536423841,151,0.001,0.0001,0.1
+2,5,4,Classifier retrained with anchors,0.8940397350993378,151,0.001,0.0001,0.1
+2,5,4,Oracle affine (all labels),0.4370860927152318,151,0.001,0.0001,0.1
+2,5,5,No compensation,0.3422459893048128,187,0.001,0.0001,0.1
+2,5,5,Reference-free normalisation,0.7486631016042781,187,0.001,0.0001,0.1
+2,5,5,"Anchored refit, current batch",0.5775401069518716,187,0.001,0.0001,0.1
+2,5,5,"Anchoring, carried forward (no update)",0.7058823529411765,187,0.001,0.0001,0.1
+2,5,5,RA-FedEM tracking,0.7165775401069518,187,0.001,0.0001,0.1
+2,5,5,Classifier retrained with anchors,0.9786096256684492,187,0.001,0.0001,0.1
+2,5,5,Oracle affine (all labels),0.7112299465240641,187,0.001,0.0001,0.1
+2,5,6,No compensation,0.4392482517482518,2288,0.001,0.0001,0.1
+2,5,6,Reference-free normalisation,0.9195804195804196,2288,0.001,0.0001,0.1
+2,5,6,"Anchored refit, current batch",0.8688811188811189,2288,0.001,0.0001,0.1
+2,5,6,"Anchoring, carried forward (no update)",0.7552447552447552,2288,0.001,0.0001,0.1
+2,5,6,RA-FedEM tracking,0.7552447552447552,2288,0.001,0.0001,0.1
+2,5,6,Classifier retrained with anchors,0.784527972027972,2288,0.001,0.0001,0.1
+2,5,6,Oracle affine (all labels),0.7176573426573427,2288,0.001,0.0001,0.1
+2,5,7,No compensation,0.44404332129963897,3601,0.001,0.0001,0.1
+2,5,7,Reference-free normalisation,0.6337128575395723,3601,0.001,0.0001,0.1
+2,5,7,"Anchored refit, current batch",0.5542904748680922,3601,0.001,0.0001,0.1
+2,5,7,"Anchoring, carried forward (no update)",0.5942793668425438,3601,0.001,0.0001,0.1
+2,5,7,RA-FedEM tracking,0.6181616217717301,3601,0.001,0.0001,0.1
+2,5,7,Classifier retrained with anchors,0.8408775340183282,3601,0.001,0.0001,0.1
+2,5,7,Oracle affine (all labels),0.49153013051930017,3601,0.001,0.0001,0.1
+2,5,8,No compensation,0.29432624113475175,282,0.001,0.0001,0.1
+2,5,8,Reference-free normalisation,0.5319148936170213,282,0.001,0.0001,0.1
+2,5,8,"Anchored refit, current batch",0.5602836879432624,282,0.001,0.0001,0.1
+2,5,8,"Anchoring, carried forward (no update)",0.5141843971631206,282,0.001,0.0001,0.1
+2,5,8,RA-FedEM tracking,0.5212765957446809,282,0.001,0.0001,0.1
+2,5,8,Classifier retrained with anchors,0.8226950354609929,282,0.001,0.0001,0.1
+2,5,8,Oracle affine (all labels),0.5602836879432624,282,0.001,0.0001,0.1
+2,5,9,No compensation,0.34497816593886466,458,0.001,0.0001,0.1
+2,5,9,Reference-free normalisation,0.6135371179039302,458,0.001,0.0001,0.1
+2,5,9,"Anchored refit, current batch",0.4585152838427948,458,0.001,0.0001,0.1
+2,5,9,"Anchoring, carried forward (no update)",0.49563318777292575,458,0.001,0.0001,0.1
+2,5,9,RA-FedEM tracking,0.4978165938864629,458,0.001,0.0001,0.1
+2,5,9,Classifier retrained with anchors,0.962882096069869,458,0.001,0.0001,0.1
+2,5,9,Oracle affine (all labels),0.4606986899563319,458,0.001,0.0001,0.1
+2,5,10,No compensation,0.44704570791527315,3588,0.001,0.0001,0.1
+2,5,10,Reference-free normalisation,0.4414715719063545,3588,0.001,0.0001,0.1
+2,5,10,"Anchored refit, current batch",0.4930323299888517,3588,0.001,0.0001,0.1
+2,5,10,"Anchoring, carried forward (no update)",0.507803790412486,3588,0.001,0.0001,0.1
+2,5,10,RA-FedEM tracking,0.5192307692307693,3588,0.001,0.0001,0.1
+2,5,10,Classifier retrained with anchors,0.7037346711259754,3588,0.001,0.0001,0.1
+2,5,10,Oracle affine (all labels),0.3071348940914158,3588,0.001,0.0001,0.1
+2,6,2,No compensation,0.8676948051948052,1232,0.1,0.001,0.1
+2,6,2,Reference-free normalisation,0.7922077922077922,1232,0.1,0.001,0.1
+2,6,2,"Anchored refit, current batch",0.7646103896103896,1232,0.1,0.001,0.1
+2,6,2,"Anchoring, carried forward (no update)",0.8676948051948052,1232,0.1,0.001,0.1
+2,6,2,RA-FedEM tracking,0.814935064935065,1232,0.1,0.001,0.1
+2,6,2,Classifier retrained with anchors,0.9724025974025974,1232,0.1,0.001,0.1
+2,6,2,Oracle affine (all labels),0.7775974025974026,1232,0.1,0.001,0.1
+2,6,3,No compensation,0.6865482233502538,1576,0.1,0.001,0.1
+2,6,3,Reference-free normalisation,0.8299492385786802,1576,0.1,0.001,0.1
+2,6,3,"Anchored refit, current batch",0.3965736040609137,1576,0.1,0.001,0.1
+2,6,3,"Anchoring, carried forward (no update)",0.7284263959390863,1576,0.1,0.001,0.1
+2,6,3,RA-FedEM tracking,0.7753807106598984,1576,0.1,0.001,0.1
+2,6,3,Classifier retrained with anchors,0.9644670050761421,1576,0.1,0.001,0.1
+2,6,3,Oracle affine (all labels),0.5482233502538071,1576,0.1,0.001,0.1
+2,6,4,No compensation,0.7086092715231788,151,0.1,0.001,0.1
+2,6,4,Reference-free normalisation,0.6754966887417219,151,0.1,0.001,0.1
+2,6,4,"Anchored refit, current batch",0.4768211920529801,151,0.1,0.001,0.1
+2,6,4,"Anchoring, carried forward (no update)",0.7880794701986755,151,0.1,0.001,0.1
+2,6,4,RA-FedEM tracking,0.6821192052980133,151,0.1,0.001,0.1
+2,6,4,Classifier retrained with anchors,0.9205298013245033,151,0.1,0.001,0.1
+2,6,4,Oracle affine (all labels),0.44370860927152317,151,0.1,0.001,0.1
+2,6,5,No compensation,0.3422459893048128,187,0.1,0.001,0.1
+2,6,5,Reference-free normalisation,0.7540106951871658,187,0.1,0.001,0.1
+2,6,5,"Anchored refit, current batch",0.6149732620320856,187,0.1,0.001,0.1
+2,6,5,"Anchoring, carried forward (no update)",0.839572192513369,187,0.1,0.001,0.1
+2,6,5,RA-FedEM tracking,0.7379679144385026,187,0.1,0.001,0.1
+2,6,5,Classifier retrained with anchors,0.983957219251337,187,0.1,0.001,0.1
+2,6,5,Oracle affine (all labels),0.7165775401069518,187,0.1,0.001,0.1
+2,6,6,No compensation,0.4383741258741259,2288,0.1,0.001,0.1
+2,6,6,Reference-free normalisation,0.9187062937062938,2288,0.1,0.001,0.1
+2,6,6,"Anchored refit, current batch",0.8033216783216783,2288,0.1,0.001,0.1
+2,6,6,"Anchoring, carried forward (no update)",0.7727272727272727,2288,0.1,0.001,0.1
+2,6,6,RA-FedEM tracking,0.8006993006993007,2288,0.1,0.001,0.1
+2,6,6,Classifier retrained with anchors,0.8763111888111889,2288,0.1,0.001,0.1
+2,6,6,Oracle affine (all labels),0.7185314685314685,2288,0.1,0.001,0.1
+2,6,7,No compensation,0.44404332129963897,3601,0.1,0.001,0.1
+2,6,7,Reference-free normalisation,0.6334351569008608,3601,0.1,0.001,0.1
+2,6,7,"Anchored refit, current batch",0.4357123021382949,3601,0.1,0.001,0.1
+2,6,7,"Anchoring, carried forward (no update)",0.6120522077200777,3601,0.1,0.001,0.1
+2,6,7,RA-FedEM tracking,0.5656762010552624,3601,0.1,0.001,0.1
+2,6,7,Classifier retrained with anchors,0.8667036934184948,3601,0.1,0.001,0.1
+2,6,7,Oracle affine (all labels),0.4918078311580117,3601,0.1,0.001,0.1
+2,6,8,No compensation,0.30141843971631205,282,0.1,0.001,0.1
+2,6,8,Reference-free normalisation,0.5354609929078015,282,0.1,0.001,0.1
+2,6,8,"Anchored refit, current batch",0.5602836879432624,282,0.1,0.001,0.1
+2,6,8,"Anchoring, carried forward (no update)",0.5390070921985816,282,0.1,0.001,0.1
+2,6,8,RA-FedEM tracking,0.7978723404255319,282,0.1,0.001,0.1
+2,6,8,Classifier retrained with anchors,0.6524822695035462,282,0.1,0.001,0.1
+2,6,8,Oracle affine (all labels),0.5602836879432624,282,0.1,0.001,0.1
+2,6,9,No compensation,0.34497816593886466,458,0.1,0.001,0.1
+2,6,9,Reference-free normalisation,0.6135371179039302,458,0.1,0.001,0.1
+2,6,9,"Anchored refit, current batch",0.4650655021834061,458,0.1,0.001,0.1
+2,6,9,"Anchoring, carried forward (no update)",0.3799126637554585,458,0.1,0.001,0.1
+2,6,9,RA-FedEM tracking,0.5633187772925764,458,0.1,0.001,0.1
+2,6,9,Classifier retrained with anchors,0.9737991266375546,458,0.1,0.001,0.1
+2,6,9,Oracle affine (all labels),0.462882096069869,458,0.1,0.001,0.1
+2,6,10,No compensation,0.4467670011148272,3588,0.1,0.001,0.1
+2,6,10,Reference-free normalisation,0.44175027870680045,3588,0.1,0.001,0.1
+2,6,10,"Anchored refit, current batch",0.3363991081382386,3588,0.1,0.001,0.1
+2,6,10,"Anchoring, carried forward (no update)",0.46962095875139354,3588,0.1,0.001,0.1
+2,6,10,RA-FedEM tracking,0.5259197324414716,3588,0.1,0.001,0.1
+2,6,10,Classifier retrained with anchors,0.7931995540691192,3588,0.1,0.001,0.1
+2,6,10,Oracle affine (all labels),0.3060200668896321,3588,0.1,0.001,0.1
+2,7,2,No compensation,0.8660714285714286,1232,0.1,0.001,0.1
+2,7,2,Reference-free normalisation,0.7922077922077922,1232,0.1,0.001,0.1
+2,7,2,"Anchored refit, current batch",0.6323051948051948,1232,0.1,0.001,0.1
+2,7,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,0.1,0.001,0.1
+2,7,2,RA-FedEM tracking,0.8344155844155844,1232,0.1,0.001,0.1
+2,7,2,Classifier retrained with anchors,0.9586038961038961,1232,0.1,0.001,0.1
+2,7,2,Oracle affine (all labels),0.7784090909090909,1232,0.1,0.001,0.1
+2,7,3,No compensation,0.6865482233502538,1576,0.1,0.001,0.1
+2,7,3,Reference-free normalisation,0.8305837563451777,1576,0.1,0.001,0.1
+2,7,3,"Anchored refit, current batch",0.47017766497461927,1576,0.1,0.001,0.1
+2,7,3,"Anchoring, carried forward (no update)",0.7030456852791879,1576,0.1,0.001,0.1
+2,7,3,RA-FedEM tracking,0.7722081218274112,1576,0.1,0.001,0.1
+2,7,3,Classifier retrained with anchors,0.9581218274111675,1576,0.1,0.001,0.1
+2,7,3,Oracle affine (all labels),0.5475888324873096,1576,0.1,0.001,0.1
+2,7,4,No compensation,0.7152317880794702,151,0.1,0.001,0.1
+2,7,4,Reference-free normalisation,0.6754966887417219,151,0.1,0.001,0.1
+2,7,4,"Anchored refit, current batch",0.5298013245033113,151,0.1,0.001,0.1
+2,7,4,"Anchoring, carried forward (no update)",0.7880794701986755,151,0.1,0.001,0.1
+2,7,4,RA-FedEM tracking,0.7748344370860927,151,0.1,0.001,0.1
+2,7,4,Classifier retrained with anchors,0.8609271523178808,151,0.1,0.001,0.1
+2,7,4,Oracle affine (all labels),0.4304635761589404,151,0.1,0.001,0.1
+2,7,5,No compensation,0.3422459893048128,187,0.1,0.001,0.1
+2,7,5,Reference-free normalisation,0.7540106951871658,187,0.1,0.001,0.1
+2,7,5,"Anchored refit, current batch",0.6256684491978609,187,0.1,0.001,0.1
+2,7,5,"Anchoring, carried forward (no update)",0.7272727272727273,187,0.1,0.001,0.1
+2,7,5,RA-FedEM tracking,0.7379679144385026,187,0.1,0.001,0.1
+2,7,5,Classifier retrained with anchors,0.9732620320855615,187,0.1,0.001,0.1
+2,7,5,Oracle affine (all labels),0.7219251336898396,187,0.1,0.001,0.1
+2,7,6,No compensation,0.4388111888111888,2288,0.1,0.001,0.1
+2,7,6,Reference-free normalisation,0.9195804195804196,2288,0.1,0.001,0.1
+2,7,6,"Anchored refit, current batch",0.8186188811188811,2288,0.1,0.001,0.1
+2,7,6,"Anchoring, carried forward (no update)",0.7648601398601399,2288,0.1,0.001,0.1
+2,7,6,RA-FedEM tracking,0.9134615384615384,2288,0.1,0.001,0.1
+2,7,6,Classifier retrained with anchors,0.9562937062937062,2288,0.1,0.001,0.1
+2,7,6,Oracle affine (all labels),0.7180944055944056,2288,0.1,0.001,0.1
+2,7,7,No compensation,0.44404332129963897,3601,0.1,0.001,0.1
+2,7,7,Reference-free normalisation,0.6337128575395723,3601,0.1,0.001,0.1
+2,7,7,"Anchored refit, current batch",0.5170785892807553,3601,0.1,0.001,0.1
+2,7,7,"Anchoring, carried forward (no update)",0.6403776728686476,3601,0.1,0.001,0.1
+2,7,7,RA-FedEM tracking,0.596778672590947,3601,0.1,0.001,0.1
+2,7,7,Classifier retrained with anchors,0.8950291585670647,3601,0.1,0.001,0.1
+2,7,7,Oracle affine (all labels),0.49153013051930017,3601,0.1,0.001,0.1
+2,7,8,No compensation,0.2978723404255319,282,0.1,0.001,0.1
+2,7,8,Reference-free normalisation,0.5319148936170213,282,0.1,0.001,0.1
+2,7,8,"Anchored refit, current batch",0.5390070921985816,282,0.1,0.001,0.1
+2,7,8,"Anchoring, carried forward (no update)",0.524822695035461,282,0.1,0.001,0.1
+2,7,8,RA-FedEM tracking,0.7553191489361702,282,0.1,0.001,0.1
+2,7,8,Classifier retrained with anchors,0.9184397163120568,282,0.1,0.001,0.1
+2,7,8,Oracle affine (all labels),0.5602836879432624,282,0.1,0.001,0.1
+2,7,9,No compensation,0.34497816593886466,458,0.1,0.001,0.1
+2,7,9,Reference-free normalisation,0.6135371179039302,458,0.1,0.001,0.1
+2,7,9,"Anchored refit, current batch",0.4781659388646288,458,0.1,0.001,0.1
+2,7,9,"Anchoring, carried forward (no update)",0.38209606986899564,458,0.1,0.001,0.1
+2,7,9,RA-FedEM tracking,0.5917030567685589,458,0.1,0.001,0.1
+2,7,9,Classifier retrained with anchors,0.9694323144104804,458,0.1,0.001,0.1
+2,7,9,Oracle affine (all labels),0.4606986899563319,458,0.1,0.001,0.1
+2,7,10,No compensation,0.44648829431438125,3588,0.1,0.001,0.1
+2,7,10,Reference-free normalisation,0.4420289855072464,3588,0.1,0.001,0.1
+2,7,10,"Anchored refit, current batch",0.3319397993311037,3588,0.1,0.001,0.1
+2,7,10,"Anchoring, carried forward (no update)",0.48773690078037907,3588,0.1,0.001,0.1
+2,7,10,RA-FedEM tracking,0.4506688963210702,3588,0.1,0.001,0.1
+2,7,10,Classifier retrained with anchors,0.7271460423634337,3588,0.1,0.001,0.1
+2,7,10,Oracle affine (all labels),0.306298773690078,3588,0.1,0.001,0.1
+2,8,2,No compensation,0.8668831168831169,1232,0.001,0.0001,1.0
+2,8,2,Reference-free normalisation,0.7913961038961039,1232,0.001,0.0001,1.0
+2,8,2,"Anchored refit, current batch",0.7313311688311688,1232,0.001,0.0001,1.0
+2,8,2,"Anchoring, carried forward (no update)",0.8668831168831169,1232,0.001,0.0001,1.0
+2,8,2,RA-FedEM tracking,0.7978896103896104,1232,0.001,0.0001,1.0
+2,8,2,Classifier retrained with anchors,0.9626623376623377,1232,0.001,0.0001,1.0
+2,8,2,Oracle affine (all labels),0.7775974025974026,1232,0.001,0.0001,1.0
+2,8,3,No compensation,0.6878172588832487,1576,0.001,0.0001,1.0
+2,8,3,Reference-free normalisation,0.8312182741116751,1576,0.001,0.0001,1.0
+2,8,3,"Anchored refit, current batch",0.8718274111675127,1576,0.001,0.0001,1.0
+2,8,3,"Anchoring, carried forward (no update)",0.6770304568527918,1576,0.001,0.0001,1.0
+2,8,3,RA-FedEM tracking,0.6732233502538071,1576,0.001,0.0001,1.0
+2,8,3,Classifier retrained with anchors,0.9581218274111675,1576,0.001,0.0001,1.0
+2,8,3,Oracle affine (all labels),0.5469543147208121,1576,0.001,0.0001,1.0
+2,8,4,No compensation,0.7086092715231788,151,0.001,0.0001,1.0
+2,8,4,Reference-free normalisation,0.6887417218543046,151,0.001,0.0001,1.0
+2,8,4,"Anchored refit, current batch",0.5761589403973509,151,0.001,0.0001,1.0
+2,8,4,"Anchoring, carried forward (no update)",0.7483443708609272,151,0.001,0.0001,1.0
+2,8,4,RA-FedEM tracking,0.5894039735099338,151,0.001,0.0001,1.0
+2,8,4,Classifier retrained with anchors,0.8807947019867549,151,0.001,0.0001,1.0
+2,8,4,Oracle affine (all labels),0.44370860927152317,151,0.001,0.0001,1.0
+2,8,5,No compensation,0.3422459893048128,187,0.001,0.0001,1.0
+2,8,5,Reference-free normalisation,0.7486631016042781,187,0.001,0.0001,1.0
+2,8,5,"Anchored refit, current batch",0.6256684491978609,187,0.001,0.0001,1.0
+2,8,5,"Anchoring, carried forward (no update)",0.7379679144385026,187,0.001,0.0001,1.0
+2,8,5,RA-FedEM tracking,0.7379679144385026,187,0.001,0.0001,1.0
+2,8,5,Classifier retrained with anchors,0.9786096256684492,187,0.001,0.0001,1.0
+2,8,5,Oracle affine (all labels),0.7005347593582888,187,0.001,0.0001,1.0
+2,8,6,No compensation,0.4388111888111888,2288,0.001,0.0001,1.0
+2,8,6,Reference-free normalisation,0.9191433566433567,2288,0.001,0.0001,1.0
+2,8,6,"Anchored refit, current batch",0.8037587412587412,2288,0.001,0.0001,1.0
+2,8,6,"Anchoring, carried forward (no update)",0.7141608391608392,2288,0.001,0.0001,1.0
+2,8,6,RA-FedEM tracking,0.7290209790209791,2288,0.001,0.0001,1.0
+2,8,6,Classifier retrained with anchors,0.9497377622377622,2288,0.001,0.0001,1.0
+2,8,6,Oracle affine (all labels),0.7185314685314685,2288,0.001,0.0001,1.0
+2,8,7,No compensation,0.44432102193835044,3601,0.001,0.0001,1.0
+2,8,7,Reference-free normalisation,0.6337128575395723,3601,0.001,0.0001,1.0
+2,8,7,"Anchored refit, current batch",0.5631768953068592,3601,0.001,0.0001,1.0
+2,8,7,"Anchoring, carried forward (no update)",0.5942793668425438,3601,0.001,0.0001,1.0
+2,8,7,RA-FedEM tracking,0.5890030547070259,3601,0.001,0.0001,1.0
+2,8,7,Classifier retrained with anchors,0.8930852540960844,3601,0.001,0.0001,1.0
+2,8,7,Oracle affine (all labels),0.4912524298805887,3601,0.001,0.0001,1.0
+2,8,8,No compensation,0.2978723404255319,282,0.001,0.0001,1.0
+2,8,8,Reference-free normalisation,0.5319148936170213,282,0.001,0.0001,1.0
+2,8,8,"Anchored refit, current batch",0.7801418439716312,282,0.001,0.0001,1.0
+2,8,8,"Anchoring, carried forward (no update)",0.5177304964539007,282,0.001,0.0001,1.0
+2,8,8,RA-FedEM tracking,0.5425531914893617,282,0.001,0.0001,1.0
+2,8,8,Classifier retrained with anchors,0.9148936170212766,282,0.001,0.0001,1.0
+2,8,8,Oracle affine (all labels),0.5602836879432624,282,0.001,0.0001,1.0
+2,8,9,No compensation,0.34497816593886466,458,0.001,0.0001,1.0
+2,8,9,Reference-free normalisation,0.6135371179039302,458,0.001,0.0001,1.0
+2,8,9,"Anchored refit, current batch",0.4781659388646288,458,0.001,0.0001,1.0
+2,8,9,"Anchoring, carried forward (no update)",0.6069868995633187,458,0.001,0.0001,1.0
+2,8,9,RA-FedEM tracking,0.5938864628820961,458,0.001,0.0001,1.0
+2,8,9,Classifier retrained with anchors,0.9737991266375546,458,0.001,0.0001,1.0
+2,8,9,Oracle affine (all labels),0.4650655021834061,458,0.001,0.0001,1.0
+2,8,10,No compensation,0.4467670011148272,3588,0.001,0.0001,1.0
+2,8,10,Reference-free normalisation,0.4411928651059086,3588,0.001,0.0001,1.0
+2,8,10,"Anchored refit, current batch",0.49052396878483834,3588,0.001,0.0001,1.0
+2,8,10,"Anchoring, carried forward (no update)",0.48717948717948717,3588,0.001,0.0001,1.0
+2,8,10,RA-FedEM tracking,0.5228539576365663,3588,0.001,0.0001,1.0
+2,8,10,Classifier retrained with anchors,0.7028985507246377,3588,0.001,0.0001,1.0
+2,8,10,Oracle affine (all labels),0.30657748049052397,3588,0.001,0.0001,1.0
+2,9,2,No compensation,0.8660714285714286,1232,0.01,0.0001,0.1
+2,9,2,Reference-free normalisation,0.7922077922077922,1232,0.01,0.0001,0.1
+2,9,2,"Anchored refit, current batch",0.7840909090909091,1232,0.01,0.0001,0.1
+2,9,2,"Anchoring, carried forward (no update)",0.8660714285714286,1232,0.01,0.0001,0.1
+2,9,2,RA-FedEM tracking,0.8319805194805194,1232,0.01,0.0001,0.1
+2,9,2,Classifier retrained with anchors,0.950487012987013,1232,0.01,0.0001,0.1
+2,9,2,Oracle affine (all labels),0.7775974025974026,1232,0.01,0.0001,0.1
+2,9,3,No compensation,0.6865482233502538,1576,0.01,0.0001,0.1
+2,9,3,Reference-free normalisation,0.8299492385786802,1576,0.01,0.0001,0.1
+2,9,3,"Anchored refit, current batch",0.5348984771573604,1576,0.01,0.0001,0.1
+2,9,3,"Anchoring, carried forward (no update)",0.7036802030456852,1576,0.01,0.0001,0.1
+2,9,3,RA-FedEM tracking,0.75,1576,0.01,0.0001,0.1
+2,9,3,Classifier retrained with anchors,0.9638324873096447,1576,0.01,0.0001,0.1
+2,9,3,Oracle affine (all labels),0.5482233502538071,1576,0.01,0.0001,0.1
+2,9,4,No compensation,0.7086092715231788,151,0.01,0.0001,0.1
+2,9,4,Reference-free normalisation,0.6821192052980133,151,0.01,0.0001,0.1
+2,9,4,"Anchored refit, current batch",0.6622516556291391,151,0.01,0.0001,0.1
+2,9,4,"Anchoring, carried forward (no update)",0.7947019867549668,151,0.01,0.0001,0.1
+2,9,4,RA-FedEM tracking,0.7748344370860927,151,0.01,0.0001,0.1
+2,9,4,Classifier retrained with anchors,0.8874172185430463,151,0.01,0.0001,0.1
+2,9,4,Oracle affine (all labels),0.4370860927152318,151,0.01,0.0001,0.1
+2,9,5,No compensation,0.3422459893048128,187,0.01,0.0001,0.1
+2,9,5,Reference-free normalisation,0.7433155080213903,187,0.01,0.0001,0.1
+2,9,5,"Anchored refit, current batch",0.7433155080213903,187,0.01,0.0001,0.1
+2,9,5,"Anchoring, carried forward (no update)",0.7112299465240641,187,0.01,0.0001,0.1
+2,9,5,RA-FedEM tracking,0.7112299465240641,187,0.01,0.0001,0.1
+2,9,5,Classifier retrained with anchors,0.9732620320855615,187,0.01,0.0001,0.1
+2,9,5,Oracle affine (all labels),0.7005347593582888,187,0.01,0.0001,0.1
+2,9,6,No compensation,0.4392482517482518,2288,0.01,0.0001,0.1
+2,9,6,Reference-free normalisation,0.9213286713286714,2288,0.01,0.0001,0.1
+2,9,6,"Anchored refit, current batch",0.9064685314685315,2288,0.01,0.0001,0.1
+2,9,6,"Anchoring, carried forward (no update)",0.7543706293706294,2288,0.01,0.0001,0.1
+2,9,6,RA-FedEM tracking,0.7648601398601399,2288,0.01,0.0001,0.1
+2,9,6,Classifier retrained with anchors,0.8863636363636364,2288,0.01,0.0001,0.1
+2,9,6,Oracle affine (all labels),0.7189685314685315,2288,0.01,0.0001,0.1
+2,9,7,No compensation,0.44404332129963897,3601,0.01,0.0001,0.1
+2,9,7,Reference-free normalisation,0.6339905581782838,3601,0.01,0.0001,0.1
+2,9,7,"Anchored refit, current batch",0.4373785059705637,3601,0.01,0.0001,0.1
+2,9,7,"Anchoring, carried forward (no update)",0.6228825326298251,3601,0.01,0.0001,0.1
+2,9,7,RA-FedEM tracking,0.618717023049153,3601,0.01,0.0001,0.1
+2,9,7,Classifier retrained with anchors,0.7936684254373785,3601,0.01,0.0001,0.1
+2,9,7,Oracle affine (all labels),0.4918078311580117,3601,0.01,0.0001,0.1
+2,9,8,No compensation,0.2978723404255319,282,0.01,0.0001,0.1
+2,9,8,Reference-free normalisation,0.5354609929078015,282,0.01,0.0001,0.1
+2,9,8,"Anchored refit, current batch",0.7411347517730497,282,0.01,0.0001,0.1
+2,9,8,"Anchoring, carried forward (no update)",0.5354609929078015,282,0.01,0.0001,0.1
+2,9,8,RA-FedEM tracking,0.7872340425531915,282,0.01,0.0001,0.1
+2,9,8,Classifier retrained with anchors,0.8262411347517731,282,0.01,0.0001,0.1
+2,9,8,Oracle affine (all labels),0.5602836879432624,282,0.01,0.0001,0.1
+2,9,9,No compensation,0.34497816593886466,458,0.01,0.0001,0.1
+2,9,9,Reference-free normalisation,0.6135371179039302,458,0.01,0.0001,0.1
+2,9,9,"Anchored refit, current batch",0.4781659388646288,458,0.01,0.0001,0.1
+2,9,9,"Anchoring, carried forward (no update)",0.5,458,0.01,0.0001,0.1
+2,9,9,RA-FedEM tracking,0.517467248908297,458,0.01,0.0001,0.1
+2,9,9,Classifier retrained with anchors,0.9410480349344978,458,0.01,0.0001,0.1
+2,9,9,Oracle affine (all labels),0.4606986899563319,458,0.01,0.0001,0.1
+2,9,10,No compensation,0.4467670011148272,3588,0.01,0.0001,0.1
+2,9,10,Reference-free normalisation,0.44175027870680045,3588,0.01,0.0001,0.1
+2,9,10,"Anchored refit, current batch",0.3372352285395764,3588,0.01,0.0001,0.1
+2,9,10,"Anchoring, carried forward (no update)",0.46432552954292083,3588,0.01,0.0001,0.1
+2,9,10,RA-FedEM tracking,0.5094760312151616,3588,0.01,0.0001,0.1
+2,9,10,Classifier retrained with anchors,0.6594202898550725,3588,0.01,0.0001,0.1
+2,9,10,Oracle affine (all labels),0.3068561872909699,3588,0.01,0.0001,0.1
+5,0,2,No compensation,0.8687448728465955,1219,0.1,0.1,0.1
+5,0,2,Reference-free normalisation,0.7981952420016407,1219,0.1,0.1,0.1
+5,0,2,"Anchored refit, current batch",0.7973748974569319,1219,0.1,0.1,0.1
+5,0,2,"Anchoring, carried forward (no update)",0.8687448728465955,1219,0.1,0.1,0.1
+5,0,2,RA-FedEM tracking,0.7817883511074651,1219,0.1,0.1,0.1
+5,0,2,Classifier retrained with anchors,0.970467596390484,1219,0.1,0.1,0.1
+5,0,2,Oracle affine (all labels),0.77850697292863,1219,0.1,0.1,0.1
+5,0,3,No compensation,0.6893017296604741,1561,0.1,0.1,0.1
+5,0,3,Reference-free normalisation,0.8392056374119155,1561,0.1,0.1,0.1
+5,0,3,"Anchored refit, current batch",0.6418962203715567,1561,0.1,0.1,0.1
+5,0,3,"Anchoring, carried forward (no update)",0.6739269698910955,1561,0.1,0.1,0.1
+5,0,3,RA-FedEM tracking,0.41832158872517616,1561,0.1,0.1,0.1
+5,0,3,Classifier retrained with anchors,0.9769378603459321,1561,0.1,0.1,0.1
+5,0,3,Oracle affine (all labels),0.5496476617552851,1561,0.1,0.1,0.1
+5,0,4,No compensation,0.7352941176470589,136,0.1,0.1,0.1
+5,0,4,Reference-free normalisation,0.6691176470588235,136,0.1,0.1,0.1
+5,0,4,"Anchored refit, current batch",0.5661764705882353,136,0.1,0.1,0.1
+5,0,4,"Anchoring, carried forward (no update)",0.36764705882352944,136,0.1,0.1,0.1
+5,0,4,RA-FedEM tracking,0.6764705882352942,136,0.1,0.1,0.1
+5,0,4,Classifier retrained with anchors,0.9044117647058824,136,0.1,0.1,0.1
+5,0,4,Oracle affine (all labels),0.4117647058823529,136,0.1,0.1,0.1
+5,0,5,No compensation,0.3372093023255814,172,0.1,0.1,0.1
+5,0,5,Reference-free normalisation,0.7383720930232558,172,0.1,0.1,0.1
+5,0,5,"Anchored refit, current batch",0.5930232558139535,172,0.1,0.1,0.1
+5,0,5,"Anchoring, carried forward (no update)",0.7151162790697675,172,0.1,0.1,0.1
+5,0,5,RA-FedEM tracking,0.6686046511627907,172,0.1,0.1,0.1
+5,0,5,Classifier retrained with anchors,0.9767441860465116,172,0.1,0.1,0.1
+5,0,5,Oracle affine (all labels),0.6918604651162791,172,0.1,0.1,0.1
+5,0,6,No compensation,0.4392070484581498,2270,0.1,0.1,0.1
+5,0,6,Reference-free normalisation,0.9202643171806167,2270,0.1,0.1,0.1
+5,0,6,"Anchored refit, current batch",0.7665198237885462,2270,0.1,0.1,0.1
+5,0,6,"Anchoring, carried forward (no update)",0.7167400881057269,2270,0.1,0.1,0.1
+5,0,6,RA-FedEM tracking,0.8766519823788547,2270,0.1,0.1,0.1
+5,0,6,Classifier retrained with anchors,0.9775330396475771,2270,0.1,0.1,0.1
+5,0,6,Oracle affine (all labels),0.7180616740088106,2270,0.1,0.1,0.1
+5,0,7,No compensation,0.4440413061680156,3583,0.1,0.1,0.1
+5,0,7,Reference-free normalisation,0.6335473067262071,3583,0.1,0.1,0.1
+5,0,7,"Anchored refit, current batch",0.5291655037677924,3583,0.1,0.1,0.1
+5,0,7,"Anchoring, carried forward (no update)",0.6131733184482278,3583,0.1,0.1,0.1
+5,0,7,RA-FedEM tracking,0.552330449344125,3583,0.1,0.1,0.1
+5,0,7,Classifier retrained with anchors,0.886128942227184,3583,0.1,0.1,0.1
+5,0,7,Oracle affine (all labels),0.4914875802400223,3583,0.1,0.1,0.1
+5,0,8,No compensation,0.2803030303030303,264,0.1,0.1,0.1
+5,0,8,Reference-free normalisation,0.5189393939393939,264,0.1,0.1,0.1
+5,0,8,"Anchored refit, current batch",0.5795454545454546,264,0.1,0.1,0.1
+5,0,8,"Anchoring, carried forward (no update)",0.5037878787878788,264,0.1,0.1,0.1
+5,0,8,RA-FedEM tracking,0.7045454545454546,264,0.1,0.1,0.1
+5,0,8,Classifier retrained with anchors,0.9204545454545454,264,0.1,0.1,0.1
+5,0,8,Oracle affine (all labels),0.553030303030303,264,0.1,0.1,0.1
+5,0,9,No compensation,0.34545454545454546,440,0.1,0.1,0.1
+5,0,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.1,0.1
+5,0,9,"Anchored refit, current batch",0.4772727272727273,440,0.1,0.1,0.1
+5,0,9,"Anchoring, carried forward (no update)",0.29318181818181815,440,0.1,0.1,0.1
+5,0,9,RA-FedEM tracking,0.25681818181818183,440,0.1,0.1,0.1
+5,0,9,Classifier retrained with anchors,0.975,440,0.1,0.1,0.1
+5,0,9,Oracle affine (all labels),0.4590909090909091,440,0.1,0.1,0.1
+5,0,10,No compensation,0.44649859943977593,3570,0.1,0.1,0.1
+5,0,10,Reference-free normalisation,0.44173669467787113,3570,0.1,0.1,0.1
+5,0,10,"Anchored refit, current batch",0.2935574229691877,3570,0.1,0.1,0.1
+5,0,10,"Anchoring, carried forward (no update)",0.42661064425770306,3570,0.1,0.1,0.1
+5,0,10,RA-FedEM tracking,0.3938375350140056,3570,0.1,0.1,0.1
+5,0,10,Classifier retrained with anchors,0.8436974789915966,3570,0.1,0.1,0.1
+5,0,10,Oracle affine (all labels),0.3067226890756303,3570,0.1,0.1,0.1
+5,1,2,No compensation,0.8679245283018868,1219,0.1,0.1,0.1
+5,1,2,Reference-free normalisation,0.7973748974569319,1219,0.1,0.1,0.1
+5,1,2,"Anchored refit, current batch",0.7555373256767842,1219,0.1,0.1,0.1
+5,1,2,"Anchoring, carried forward (no update)",0.8679245283018868,1219,0.1,0.1,0.1
+5,1,2,RA-FedEM tracking,0.7301066447908121,1219,0.1,0.1,0.1
+5,1,2,Classifier retrained with anchors,0.9762100082034455,1219,0.1,0.1,0.1
+5,1,2,Oracle affine (all labels),0.7793273174733388,1219,0.1,0.1,0.1
+5,1,3,No compensation,0.6880204996796925,1561,0.1,0.1,0.1
+5,1,3,Reference-free normalisation,0.8295964125560538,1561,0.1,0.1,0.1
+5,1,3,"Anchored refit, current batch",0.535554131966688,1561,0.1,0.1,0.1
+5,1,3,"Anchoring, carried forward (no update)",0.643818065342729,1561,0.1,0.1,0.1
+5,1,3,RA-FedEM tracking,0.6162716207559257,1561,0.1,0.1,0.1
+5,1,3,Classifier retrained with anchors,0.9622037155669443,1561,0.1,0.1,0.1
+5,1,3,Oracle affine (all labels),0.547085201793722,1561,0.1,0.1,0.1
+5,1,4,No compensation,0.7279411764705882,136,0.1,0.1,0.1
+5,1,4,Reference-free normalisation,0.6617647058823529,136,0.1,0.1,0.1
+5,1,4,"Anchored refit, current batch",0.4852941176470588,136,0.1,0.1,0.1
+5,1,4,"Anchoring, carried forward (no update)",0.6323529411764706,136,0.1,0.1,0.1
+5,1,4,RA-FedEM tracking,0.5,136,0.1,0.1,0.1
+5,1,4,Classifier retrained with anchors,0.9852941176470589,136,0.1,0.1,0.1
+5,1,4,Oracle affine (all labels),0.4117647058823529,136,0.1,0.1,0.1
+5,1,5,No compensation,0.3372093023255814,172,0.1,0.1,0.1
+5,1,5,Reference-free normalisation,0.7558139534883721,172,0.1,0.1,0.1
+5,1,5,"Anchored refit, current batch",0.6918604651162791,172,0.1,0.1,0.1
+5,1,5,"Anchoring, carried forward (no update)",0.75,172,0.1,0.1,0.1
+5,1,5,RA-FedEM tracking,0.6511627906976745,172,0.1,0.1,0.1
+5,1,5,Classifier retrained with anchors,1.0,172,0.1,0.1,0.1
+5,1,5,Oracle affine (all labels),0.7034883720930233,172,0.1,0.1,0.1
+5,1,6,No compensation,0.439647577092511,2270,0.1,0.1,0.1
+5,1,6,Reference-free normalisation,0.9198237885462555,2270,0.1,0.1,0.1
+5,1,6,"Anchored refit, current batch",0.6348017621145374,2270,0.1,0.1,0.1
+5,1,6,"Anchoring, carried forward (no update)",0.3894273127753304,2270,0.1,0.1,0.1
+5,1,6,RA-FedEM tracking,0.7731277533039648,2270,0.1,0.1,0.1
+5,1,6,Classifier retrained with anchors,0.9837004405286344,2270,0.1,0.1,0.1
+5,1,6,Oracle affine (all labels),0.7193832599118942,2270,0.1,0.1,0.1
+5,1,7,No compensation,0.4437622104381803,3583,0.1,0.1,0.1
+5,1,7,Reference-free normalisation,0.6338264024560424,3583,0.1,0.1,0.1
+5,1,7,"Anchored refit, current batch",0.5057214624616243,3583,0.1,0.1,0.1
+5,1,7,"Anchoring, carried forward (no update)",0.5743790120011164,3583,0.1,0.1,0.1
+5,1,7,RA-FedEM tracking,0.5353056098241696,3583,0.1,0.1,0.1
+5,1,7,Classifier retrained with anchors,0.922132291375942,3583,0.1,0.1,0.1
+5,1,7,Oracle affine (all labels),0.4917666759698577,3583,0.1,0.1,0.1
+5,1,8,No compensation,0.2916666666666667,264,0.1,0.1,0.1
+5,1,8,Reference-free normalisation,0.5378787878787878,264,0.1,0.1,0.1
+5,1,8,"Anchored refit, current batch",0.5189393939393939,264,0.1,0.1,0.1
+5,1,8,"Anchoring, carried forward (no update)",0.5,264,0.1,0.1,0.1
+5,1,8,RA-FedEM tracking,0.5946969696969697,264,0.1,0.1,0.1
+5,1,8,Classifier retrained with anchors,0.9393939393939394,264,0.1,0.1,0.1
+5,1,8,Oracle affine (all labels),0.5643939393939394,264,0.1,0.1,0.1
+5,1,9,No compensation,0.3431818181818182,440,0.1,0.1,0.1
+5,1,9,Reference-free normalisation,0.6068181818181818,440,0.1,0.1,0.1
+5,1,9,"Anchored refit, current batch",0.4818181818181818,440,0.1,0.1,0.1
+5,1,9,"Anchoring, carried forward (no update)",0.40454545454545454,440,0.1,0.1,0.1
+5,1,9,RA-FedEM tracking,0.475,440,0.1,0.1,0.1
+5,1,9,Classifier retrained with anchors,0.9818181818181818,440,0.1,0.1,0.1
+5,1,9,Oracle affine (all labels),0.46136363636363636,440,0.1,0.1,0.1
+5,1,10,No compensation,0.446218487394958,3570,0.1,0.1,0.1
+5,1,10,Reference-free normalisation,0.4403361344537815,3570,0.1,0.1,0.1
+5,1,10,"Anchored refit, current batch",0.42100840336134454,3570,0.1,0.1,0.1
+5,1,10,"Anchoring, carried forward (no update)",0.43137254901960786,3570,0.1,0.1,0.1
+5,1,10,RA-FedEM tracking,0.434733893557423,3570,0.1,0.1,0.1
+5,1,10,Classifier retrained with anchors,0.7747899159663866,3570,0.1,0.1,0.1
+5,1,10,Oracle affine (all labels),0.30532212885154064,3570,0.1,0.1,0.1
+5,2,2,No compensation,0.8679245283018868,1219,0.1,0.1,0.1
+5,2,2,Reference-free normalisation,0.7949138638228056,1219,0.1,0.1,0.1
+5,2,2,"Anchored refit, current batch",0.7251845775225595,1219,0.1,0.1,0.1
+5,2,2,"Anchoring, carried forward (no update)",0.8679245283018868,1219,0.1,0.1,0.1
+5,2,2,RA-FedEM tracking,0.7891714520098442,1219,0.1,0.1,0.1
+5,2,2,Classifier retrained with anchors,0.9712879409351928,1219,0.1,0.1,0.1
+5,2,2,Oracle affine (all labels),0.7793273174733388,1219,0.1,0.1,0.1
+5,2,3,No compensation,0.6886611146700833,1561,0.1,0.1,0.1
+5,2,3,Reference-free normalisation,0.8283151825752723,1561,0.1,0.1,0.1
+5,2,3,"Anchored refit, current batch",0.649583600256246,1561,0.1,0.1,0.1
+5,2,3,"Anchoring, carried forward (no update)",0.6937860345932095,1561,0.1,0.1,0.1
+5,2,3,RA-FedEM tracking,0.509929532351057,1561,0.1,0.1,0.1
+5,2,3,Classifier retrained with anchors,0.9698910954516335,1561,0.1,0.1,0.1
+5,2,3,Oracle affine (all labels),0.547085201793722,1561,0.1,0.1,0.1
+5,2,4,No compensation,0.7352941176470589,136,0.1,0.1,0.1
+5,2,4,Reference-free normalisation,0.6691176470588235,136,0.1,0.1,0.1
+5,2,4,"Anchored refit, current batch",0.6176470588235294,136,0.1,0.1,0.1
+5,2,4,"Anchoring, carried forward (no update)",0.4411764705882353,136,0.1,0.1,0.1
+5,2,4,RA-FedEM tracking,0.49264705882352944,136,0.1,0.1,0.1
+5,2,4,Classifier retrained with anchors,0.9485294117647058,136,0.1,0.1,0.1
+5,2,4,Oracle affine (all labels),0.41911764705882354,136,0.1,0.1,0.1
+5,2,5,No compensation,0.3372093023255814,172,0.1,0.1,0.1
+5,2,5,Reference-free normalisation,0.7441860465116279,172,0.1,0.1,0.1
+5,2,5,"Anchored refit, current batch",0.6686046511627907,172,0.1,0.1,0.1
+5,2,5,"Anchoring, carried forward (no update)",0.5406976744186046,172,0.1,0.1,0.1
+5,2,5,RA-FedEM tracking,0.6627906976744186,172,0.1,0.1,0.1
+5,2,5,Classifier retrained with anchors,0.9825581395348837,172,0.1,0.1,0.1
+5,2,5,Oracle affine (all labels),0.6976744186046512,172,0.1,0.1,0.1
+5,2,6,No compensation,0.44008810572687224,2270,0.1,0.1,0.1
+5,2,6,Reference-free normalisation,0.9215859030837005,2270,0.1,0.1,0.1
+5,2,6,"Anchored refit, current batch",0.847136563876652,2270,0.1,0.1,0.1
+5,2,6,"Anchoring, carried forward (no update)",0.677533039647577,2270,0.1,0.1,0.1
+5,2,6,RA-FedEM tracking,0.7110132158590309,2270,0.1,0.1,0.1
+5,2,6,Classifier retrained with anchors,0.9625550660792952,2270,0.1,0.1,0.1
+5,2,6,Oracle affine (all labels),0.7202643171806168,2270,0.1,0.1,0.1
+5,2,7,No compensation,0.4440413061680156,3583,0.1,0.1,0.1
+5,2,7,Reference-free normalisation,0.6335473067262071,3583,0.1,0.1,0.1
+5,2,7,"Anchored refit, current batch",0.512977951437343,3583,0.1,0.1,0.1
+5,2,7,"Anchoring, carried forward (no update)",0.5927993301702484,3583,0.1,0.1,0.1
+5,2,7,RA-FedEM tracking,0.543957577449065,3583,0.1,0.1,0.1
+5,2,7,Classifier retrained with anchors,0.906223834775328,3583,0.1,0.1,0.1
+5,2,7,Oracle affine (all labels),0.4917666759698577,3583,0.1,0.1,0.1
+5,2,8,No compensation,0.2840909090909091,264,0.1,0.1,0.1
+5,2,8,Reference-free normalisation,0.5227272727272727,264,0.1,0.1,0.1
+5,2,8,"Anchored refit, current batch",0.6212121212121212,264,0.1,0.1,0.1
+5,2,8,"Anchoring, carried forward (no update)",0.5037878787878788,264,0.1,0.1,0.1
+5,2,8,RA-FedEM tracking,0.6401515151515151,264,0.1,0.1,0.1
+5,2,8,Classifier retrained with anchors,0.9128787878787878,264,0.1,0.1,0.1
+5,2,8,Oracle affine (all labels),0.553030303030303,264,0.1,0.1,0.1
+5,2,9,No compensation,0.34545454545454546,440,0.1,0.1,0.1
+5,2,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.1,0.1
+5,2,9,"Anchored refit, current batch",0.48409090909090907,440,0.1,0.1,0.1
+5,2,9,"Anchoring, carried forward (no update)",0.37272727272727274,440,0.1,0.1,0.1
+5,2,9,RA-FedEM tracking,0.39545454545454545,440,0.1,0.1,0.1
+5,2,9,Classifier retrained with anchors,0.9886363636363636,440,0.1,0.1,0.1
+5,2,9,Oracle affine (all labels),0.46136363636363636,440,0.1,0.1,0.1
+5,2,10,No compensation,0.44677871148459386,3570,0.1,0.1,0.1
+5,2,10,Reference-free normalisation,0.44201680672268906,3570,0.1,0.1,0.1
+5,2,10,"Anchored refit, current batch",0.33585434173669465,3570,0.1,0.1,0.1
+5,2,10,"Anchoring, carried forward (no update)",0.4372549019607843,3570,0.1,0.1,0.1
+5,2,10,RA-FedEM tracking,0.44901960784313727,3570,0.1,0.1,0.1
+5,2,10,Classifier retrained with anchors,0.800280112044818,3570,0.1,0.1,0.1
+5,2,10,Oracle affine (all labels),0.3070028011204482,3570,0.1,0.1,0.1
+5,3,2,No compensation,0.8679245283018868,1219,0.1,0.1,0.1
+5,3,2,Reference-free normalisation,0.7965545529122231,1219,0.1,0.1,0.1
+5,3,2,"Anchored refit, current batch",0.8367514356029533,1219,0.1,0.1,0.1
+5,3,2,"Anchoring, carried forward (no update)",0.8679245283018868,1219,0.1,0.1,0.1
+5,3,2,RA-FedEM tracking,0.7891714520098442,1219,0.1,0.1,0.1
+5,3,2,Classifier retrained with anchors,0.9762100082034455,1219,0.1,0.1,0.1
+5,3,2,Oracle affine (all labels),0.77850697292863,1219,0.1,0.1,0.1
+5,3,3,No compensation,0.6873798846893018,1561,0.1,0.1,0.1
+5,3,3,Reference-free normalisation,0.8308776425368354,1561,0.1,0.1,0.1
+5,3,3,"Anchored refit, current batch",0.7482383087764254,1561,0.1,0.1,0.1
+5,3,3,"Anchoring, carried forward (no update)",0.7033952594490711,1561,0.1,0.1,0.1
+5,3,3,RA-FedEM tracking,0.49903907751441384,1561,0.1,0.1,0.1
+5,3,3,Classifier retrained with anchors,0.9833440102498399,1561,0.1,0.1,0.1
+5,3,3,Oracle affine (all labels),0.5490070467648943,1561,0.1,0.1,0.1
+5,3,4,No compensation,0.7279411764705882,136,0.1,0.1,0.1
+5,3,4,Reference-free normalisation,0.6617647058823529,136,0.1,0.1,0.1
+5,3,4,"Anchored refit, current batch",0.4264705882352941,136,0.1,0.1,0.1
+5,3,4,"Anchoring, carried forward (no update)",0.40441176470588236,136,0.1,0.1,0.1
+5,3,4,RA-FedEM tracking,0.8161764705882353,136,0.1,0.1,0.1
+5,3,4,Classifier retrained with anchors,0.9558823529411765,136,0.1,0.1,0.1
+5,3,4,Oracle affine (all labels),0.41911764705882354,136,0.1,0.1,0.1
+5,3,5,No compensation,0.3372093023255814,172,0.1,0.1,0.1
+5,3,5,Reference-free normalisation,0.75,172,0.1,0.1,0.1
+5,3,5,"Anchored refit, current batch",0.8081395348837209,172,0.1,0.1,0.1
+5,3,5,"Anchoring, carried forward (no update)",0.8023255813953488,172,0.1,0.1,0.1
+5,3,5,RA-FedEM tracking,0.7209302325581395,172,0.1,0.1,0.1
+5,3,5,Classifier retrained with anchors,0.9825581395348837,172,0.1,0.1,0.1
+5,3,5,Oracle affine (all labels),0.7267441860465116,172,0.1,0.1,0.1
+5,3,6,No compensation,0.43876651982378856,2270,0.1,0.1,0.1
+5,3,6,Reference-free normalisation,0.918942731277533,2270,0.1,0.1,0.1
+5,3,6,"Anchored refit, current batch",0.9118942731277533,2270,0.1,0.1,0.1
+5,3,6,"Anchoring, carried forward (no update)",0.37577092511013216,2270,0.1,0.1,0.1
+5,3,6,RA-FedEM tracking,0.9079295154185022,2270,0.1,0.1,0.1
+5,3,6,Classifier retrained with anchors,0.9511013215859031,2270,0.1,0.1,0.1
+5,3,6,Oracle affine (all labels),0.7180616740088106,2270,0.1,0.1,0.1
+5,3,7,No compensation,0.4440413061680156,3583,0.1,0.1,0.1
+5,3,7,Reference-free normalisation,0.6335473067262071,3583,0.1,0.1,0.1
+5,3,7,"Anchored refit, current batch",0.564052469997209,3583,0.1,0.1,0.1
+5,3,7,"Anchoring, carried forward (no update)",0.5216299190622383,3583,0.1,0.1,0.1
+5,3,7,RA-FedEM tracking,0.5676807144850684,3583,0.1,0.1,0.1
+5,3,7,Classifier retrained with anchors,0.9327379291096847,3583,0.1,0.1,0.1
+5,3,7,Oracle affine (all labels),0.492045771699693,3583,0.1,0.1,0.1
+5,3,8,No compensation,0.2878787878787879,264,0.1,0.1,0.1
+5,3,8,Reference-free normalisation,0.5227272727272727,264,0.1,0.1,0.1
+5,3,8,"Anchored refit, current batch",0.803030303030303,264,0.1,0.1,0.1
+5,3,8,"Anchoring, carried forward (no update)",0.7878787878787878,264,0.1,0.1,0.1
+5,3,8,RA-FedEM tracking,0.7954545454545454,264,0.1,0.1,0.1
+5,3,8,Classifier retrained with anchors,0.8674242424242424,264,0.1,0.1,0.1
+5,3,8,Oracle affine (all labels),0.5454545454545454,264,0.1,0.1,0.1
+5,3,9,No compensation,0.34545454545454546,440,0.1,0.1,0.1
+5,3,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.1,0.1
+5,3,9,"Anchored refit, current batch",0.4590909090909091,440,0.1,0.1,0.1
+5,3,9,"Anchoring, carried forward (no update)",0.2818181818181818,440,0.1,0.1,0.1
+5,3,9,RA-FedEM tracking,0.4,440,0.1,0.1,0.1
+5,3,9,Classifier retrained with anchors,0.9795454545454545,440,0.1,0.1,0.1
+5,3,9,Oracle affine (all labels),0.4590909090909091,440,0.1,0.1,0.1
+5,3,10,No compensation,0.44677871148459386,3570,0.1,0.1,0.1
+5,3,10,Reference-free normalisation,0.4425770308123249,3570,0.1,0.1,0.1
+5,3,10,"Anchored refit, current batch",0.4638655462184874,3570,0.1,0.1,0.1
+5,3,10,"Anchoring, carried forward (no update)",0.4350140056022409,3570,0.1,0.1,0.1
+5,3,10,RA-FedEM tracking,0.49159663865546216,3570,0.1,0.1,0.1
+5,3,10,Classifier retrained with anchors,0.8070028011204482,3570,0.1,0.1,0.1
+5,3,10,Oracle affine (all labels),0.3061624649859944,3570,0.1,0.1,0.1
+5,4,2,No compensation,0.8679245283018868,1219,0.1,0.01,0.1
+5,4,2,Reference-free normalisation,0.7957342083675144,1219,0.1,0.01,0.1
+5,4,2,"Anchored refit, current batch",0.756357670221493,1219,0.1,0.01,0.1
+5,4,2,"Anchoring, carried forward (no update)",0.8679245283018868,1219,0.1,0.01,0.1
+5,4,2,RA-FedEM tracking,0.8014766201804758,1219,0.1,0.01,0.1
+5,4,2,Classifier retrained with anchors,0.9712879409351928,1219,0.1,0.01,0.1
+5,4,2,Oracle affine (all labels),0.77850697292863,1219,0.1,0.01,0.1
+5,4,3,No compensation,0.6880204996796925,1561,0.1,0.01,0.1
+5,4,3,Reference-free normalisation,0.8295964125560538,1561,0.1,0.01,0.1
+5,4,3,"Anchored refit, current batch",0.8436899423446509,1561,0.1,0.01,0.1
+5,4,3,"Anchoring, carried forward (no update)",0.7482383087764254,1561,0.1,0.01,0.1
+5,4,3,RA-FedEM tracking,0.6700832799487508,1561,0.1,0.01,0.1
+5,4,3,Classifier retrained with anchors,0.9795003203074952,1561,0.1,0.01,0.1
+5,4,3,Oracle affine (all labels),0.5490070467648943,1561,0.1,0.01,0.1
+5,4,4,No compensation,0.7352941176470589,136,0.1,0.01,0.1
+5,4,4,Reference-free normalisation,0.6617647058823529,136,0.1,0.01,0.1
+5,4,4,"Anchored refit, current batch",0.7279411764705882,136,0.1,0.01,0.1
+5,4,4,"Anchoring, carried forward (no update)",0.7720588235294118,136,0.1,0.01,0.1
+5,4,4,RA-FedEM tracking,0.6470588235294118,136,0.1,0.01,0.1
+5,4,4,Classifier retrained with anchors,0.9044117647058824,136,0.1,0.01,0.1
+5,4,4,Oracle affine (all labels),0.40441176470588236,136,0.1,0.01,0.1
+5,4,5,No compensation,0.3372093023255814,172,0.1,0.01,0.1
+5,4,5,Reference-free normalisation,0.7616279069767442,172,0.1,0.01,0.1
+5,4,5,"Anchored refit, current batch",0.5232558139534884,172,0.1,0.01,0.1
+5,4,5,"Anchoring, carried forward (no update)",0.7732558139534884,172,0.1,0.01,0.1
+5,4,5,RA-FedEM tracking,0.7209302325581395,172,0.1,0.01,0.1
+5,4,5,Classifier retrained with anchors,0.9883720930232558,172,0.1,0.01,0.1
+5,4,5,Oracle affine (all labels),0.7151162790697675,172,0.1,0.01,0.1
+5,4,6,No compensation,0.43876651982378856,2270,0.1,0.01,0.1
+5,4,6,Reference-free normalisation,0.9193832599118943,2270,0.1,0.01,0.1
+5,4,6,"Anchored refit, current batch",0.7440528634361233,2270,0.1,0.01,0.1
+5,4,6,"Anchoring, carried forward (no update)",0.7162995594713656,2270,0.1,0.01,0.1
+5,4,6,RA-FedEM tracking,0.9154185022026432,2270,0.1,0.01,0.1
+5,4,6,Classifier retrained with anchors,0.9405286343612335,2270,0.1,0.01,0.1
+5,4,6,Oracle affine (all labels),0.718942731277533,2270,0.1,0.01,0.1
+5,4,7,No compensation,0.4437622104381803,3583,0.1,0.01,0.1
+5,4,7,Reference-free normalisation,0.6335473067262071,3583,0.1,0.01,0.1
+5,4,7,"Anchored refit, current batch",0.5461903432877477,3583,0.1,0.01,0.1
+5,4,7,"Anchoring, carried forward (no update)",0.5788445436784817,3583,0.1,0.01,0.1
+5,4,7,RA-FedEM tracking,0.5604242255093497,3583,0.1,0.01,0.1
+5,4,7,Classifier retrained with anchors,0.9246441529444599,3583,0.1,0.01,0.1
+5,4,7,Oracle affine (all labels),0.49092938878035164,3583,0.1,0.01,0.1
+5,4,8,No compensation,0.2916666666666667,264,0.1,0.01,0.1
+5,4,8,Reference-free normalisation,0.5303030303030303,264,0.1,0.01,0.1
+5,4,8,"Anchored refit, current batch",0.6439393939393939,264,0.1,0.01,0.1
+5,4,8,"Anchoring, carried forward (no update)",0.5113636363636364,264,0.1,0.01,0.1
+5,4,8,RA-FedEM tracking,0.5568181818181818,264,0.1,0.01,0.1
+5,4,8,Classifier retrained with anchors,0.928030303030303,264,0.1,0.01,0.1
+5,4,8,Oracle affine (all labels),0.571969696969697,264,0.1,0.01,0.1
+5,4,9,No compensation,0.34545454545454546,440,0.1,0.01,0.1
+5,4,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.01,0.1
+5,4,9,"Anchored refit, current batch",0.46136363636363636,440,0.1,0.01,0.1
+5,4,9,"Anchoring, carried forward (no update)",0.43636363636363634,440,0.1,0.01,0.1
+5,4,9,RA-FedEM tracking,0.5568181818181818,440,0.1,0.01,0.1
+5,4,9,Classifier retrained with anchors,0.9727272727272728,440,0.1,0.01,0.1
+5,4,9,Oracle affine (all labels),0.45681818181818185,440,0.1,0.01,0.1
+5,4,10,No compensation,0.4470588235294118,3570,0.1,0.01,0.1
+5,4,10,Reference-free normalisation,0.44173669467787113,3570,0.1,0.01,0.1
+5,4,10,"Anchored refit, current batch",0.584873949579832,3570,0.1,0.01,0.1
+5,4,10,"Anchoring, carried forward (no update)",0.44985994397759105,3570,0.1,0.01,0.1
+5,4,10,RA-FedEM tracking,0.49299719887955185,3570,0.1,0.01,0.1
+5,4,10,Classifier retrained with anchors,0.8033613445378152,3570,0.1,0.01,0.1
+5,4,10,Oracle affine (all labels),0.3070028011204482,3570,0.1,0.01,0.1
+5,5,2,No compensation,0.867104183757178,1219,0.01,0.0001,0.1
+5,5,2,Reference-free normalisation,0.7949138638228056,1219,0.01,0.0001,0.1
+5,5,2,"Anchored refit, current batch",0.8014766201804758,1219,0.01,0.0001,0.1
+5,5,2,"Anchoring, carried forward (no update)",0.867104183757178,1219,0.01,0.0001,0.1
+5,5,2,RA-FedEM tracking,0.8195242001640689,1219,0.01,0.0001,0.1
+5,5,2,Classifier retrained with anchors,0.9598031173092699,1219,0.01,0.0001,0.1
+5,5,2,Oracle affine (all labels),0.7793273174733388,1219,0.01,0.0001,0.1
+5,5,3,No compensation,0.6886611146700833,1561,0.01,0.0001,0.1
+5,5,3,Reference-free normalisation,0.8308776425368354,1561,0.01,0.0001,0.1
+5,5,3,"Anchored refit, current batch",0.7847533632286996,1561,0.01,0.0001,0.1
+5,5,3,"Anchoring, carried forward (no update)",0.7065983344010249,1561,0.01,0.0001,0.1
+5,5,3,RA-FedEM tracking,0.7719410634208841,1561,0.01,0.0001,0.1
+5,5,3,Classifier retrained with anchors,0.9795003203074952,1561,0.01,0.0001,0.1
+5,5,3,Oracle affine (all labels),0.5496476617552851,1561,0.01,0.0001,0.1
+5,5,4,No compensation,0.7205882352941176,136,0.01,0.0001,0.1
+5,5,4,Reference-free normalisation,0.6838235294117647,136,0.01,0.0001,0.1
+5,5,4,"Anchored refit, current batch",0.5661764705882353,136,0.01,0.0001,0.1
+5,5,4,"Anchoring, carried forward (no update)",0.7867647058823529,136,0.01,0.0001,0.1
+5,5,4,RA-FedEM tracking,0.6544117647058824,136,0.01,0.0001,0.1
+5,5,4,Classifier retrained with anchors,0.9852941176470589,136,0.01,0.0001,0.1
+5,5,4,Oracle affine (all labels),0.4338235294117647,136,0.01,0.0001,0.1
+5,5,5,No compensation,0.3372093023255814,172,0.01,0.0001,0.1
+5,5,5,Reference-free normalisation,0.7441860465116279,172,0.01,0.0001,0.1
+5,5,5,"Anchored refit, current batch",0.8023255813953488,172,0.01,0.0001,0.1
+5,5,5,"Anchoring, carried forward (no update)",0.8023255813953488,172,0.01,0.0001,0.1
+5,5,5,RA-FedEM tracking,0.7383720930232558,172,0.01,0.0001,0.1
+5,5,5,Classifier retrained with anchors,0.9883720930232558,172,0.01,0.0001,0.1
+5,5,5,Oracle affine (all labels),0.6918604651162791,172,0.01,0.0001,0.1
+5,5,6,No compensation,0.4409691629955947,2270,0.01,0.0001,0.1
+5,5,6,Reference-free normalisation,0.920704845814978,2270,0.01,0.0001,0.1
+5,5,6,"Anchored refit, current batch",0.6480176211453744,2270,0.01,0.0001,0.1
+5,5,6,"Anchoring, carried forward (no update)",0.7537444933920705,2270,0.01,0.0001,0.1
+5,5,6,RA-FedEM tracking,0.798237885462555,2270,0.01,0.0001,0.1
+5,5,6,Classifier retrained with anchors,0.9629955947136564,2270,0.01,0.0001,0.1
+5,5,6,Oracle affine (all labels),0.7198237885462555,2270,0.01,0.0001,0.1
+5,5,7,No compensation,0.4440413061680156,3583,0.01,0.0001,0.1
+5,5,7,Reference-free normalisation,0.6335473067262071,3583,0.01,0.0001,0.1
+5,5,7,"Anchored refit, current batch",0.576611777839799,3583,0.01,0.0001,0.1
+5,5,7,"Anchoring, carried forward (no update)",0.6382919341334078,3583,0.01,0.0001,0.1
+5,5,7,RA-FedEM tracking,0.6449902316494558,3583,0.01,0.0001,0.1
+5,5,7,Classifier retrained with anchors,0.902037398827798,3583,0.01,0.0001,0.1
+5,5,7,Oracle affine (all labels),0.4917666759698577,3583,0.01,0.0001,0.1
+5,5,8,No compensation,0.2840909090909091,264,0.01,0.0001,0.1
+5,5,8,Reference-free normalisation,0.5227272727272727,264,0.01,0.0001,0.1
+5,5,8,"Anchored refit, current batch",0.5340909090909091,264,0.01,0.0001,0.1
+5,5,8,"Anchoring, carried forward (no update)",0.5454545454545454,264,0.01,0.0001,0.1
+5,5,8,RA-FedEM tracking,0.7727272727272727,264,0.01,0.0001,0.1
+5,5,8,Classifier retrained with anchors,0.9393939393939394,264,0.01,0.0001,0.1
+5,5,8,Oracle affine (all labels),0.553030303030303,264,0.01,0.0001,0.1
+5,5,9,No compensation,0.34545454545454546,440,0.01,0.0001,0.1
+5,5,9,Reference-free normalisation,0.6113636363636363,440,0.01,0.0001,0.1
+5,5,9,"Anchored refit, current batch",0.43863636363636366,440,0.01,0.0001,0.1
+5,5,9,"Anchoring, carried forward (no update)",0.37727272727272726,440,0.01,0.0001,0.1
+5,5,9,RA-FedEM tracking,0.5636363636363636,440,0.01,0.0001,0.1
+5,5,9,Classifier retrained with anchors,0.9818181818181818,440,0.01,0.0001,0.1
+5,5,9,Oracle affine (all labels),0.46136363636363636,440,0.01,0.0001,0.1
+5,5,10,No compensation,0.44565826330532216,3570,0.01,0.0001,0.1
+5,5,10,Reference-free normalisation,0.442296918767507,3570,0.01,0.0001,0.1
+5,5,10,"Anchored refit, current batch",0.26442577030812325,3570,0.01,0.0001,0.1
+5,5,10,"Anchoring, carried forward (no update)",0.4831932773109244,3570,0.01,0.0001,0.1
+5,5,10,RA-FedEM tracking,0.492156862745098,3570,0.01,0.0001,0.1
+5,5,10,Classifier retrained with anchors,0.8210084033613445,3570,0.01,0.0001,0.1
+5,5,10,Oracle affine (all labels),0.3058823529411765,3570,0.01,0.0001,0.1
+5,6,2,No compensation,0.8679245283018868,1219,0.1,0.1,0.1
+5,6,2,Reference-free normalisation,0.7965545529122231,1219,0.1,0.1,0.1
+5,6,2,"Anchored refit, current batch",0.5340442986054142,1219,0.1,0.1,0.1
+5,6,2,"Anchoring, carried forward (no update)",0.8679245283018868,1219,0.1,0.1,0.1
+5,6,2,RA-FedEM tracking,0.7645611156685808,1219,0.1,0.1,0.1
+5,6,2,Classifier retrained with anchors,0.9737489745693191,1219,0.1,0.1,0.1
+5,6,2,Oracle affine (all labels),0.7809680065627563,1219,0.1,0.1,0.1
+5,6,3,No compensation,0.6880204996796925,1561,0.1,0.1,0.1
+5,6,3,Reference-free normalisation,0.8321588725176169,1561,0.1,0.1,0.1
+5,6,3,"Anchored refit, current batch",0.7219730941704036,1561,0.1,0.1,0.1
+5,6,3,"Anchoring, carried forward (no update)",0.6662395900064062,1561,0.1,0.1,0.1
+5,6,3,RA-FedEM tracking,0.4746957078795644,1561,0.1,0.1,0.1
+5,6,3,Classifier retrained with anchors,0.9833440102498399,1561,0.1,0.1,0.1
+5,6,3,Oracle affine (all labels),0.5477258167841127,1561,0.1,0.1,0.1
+5,6,4,No compensation,0.7352941176470589,136,0.1,0.1,0.1
+5,6,4,Reference-free normalisation,0.6544117647058824,136,0.1,0.1,0.1
+5,6,4,"Anchored refit, current batch",0.7573529411764706,136,0.1,0.1,0.1
+5,6,4,"Anchoring, carried forward (no update)",0.38235294117647056,136,0.1,0.1,0.1
+5,6,4,RA-FedEM tracking,0.3235294117647059,136,0.1,0.1,0.1
+5,6,4,Classifier retrained with anchors,0.9411764705882353,136,0.1,0.1,0.1
+5,6,4,Oracle affine (all labels),0.4117647058823529,136,0.1,0.1,0.1
+5,6,5,No compensation,0.3372093023255814,172,0.1,0.1,0.1
+5,6,5,Reference-free normalisation,0.7383720930232558,172,0.1,0.1,0.1
+5,6,5,"Anchored refit, current batch",0.6337209302325582,172,0.1,0.1,0.1
+5,6,5,"Anchoring, carried forward (no update)",0.6918604651162791,172,0.1,0.1,0.1
+5,6,5,RA-FedEM tracking,0.563953488372093,172,0.1,0.1,0.1
+5,6,5,Classifier retrained with anchors,0.9767441860465116,172,0.1,0.1,0.1
+5,6,5,Oracle affine (all labels),0.7093023255813954,172,0.1,0.1,0.1
+5,6,6,No compensation,0.4392070484581498,2270,0.1,0.1,0.1
+5,6,6,Reference-free normalisation,0.9198237885462555,2270,0.1,0.1,0.1
+5,6,6,"Anchored refit, current batch",0.7325991189427313,2270,0.1,0.1,0.1
+5,6,6,"Anchoring, carried forward (no update)",0.7458149779735683,2270,0.1,0.1,0.1
+5,6,6,RA-FedEM tracking,0.7775330396475771,2270,0.1,0.1,0.1
+5,6,6,Classifier retrained with anchors,0.966079295154185,2270,0.1,0.1,0.1
+5,6,6,Oracle affine (all labels),0.7193832599118942,2270,0.1,0.1,0.1
+5,6,7,No compensation,0.4437622104381803,3583,0.1,0.1,0.1
+5,6,7,Reference-free normalisation,0.6335473067262071,3583,0.1,0.1,0.1
+5,6,7,"Anchored refit, current batch",0.47334635780072565,3583,0.1,0.1,0.1
+5,6,7,"Anchoring, carried forward (no update)",0.6039631593636617,3583,0.1,0.1,0.1
+5,6,7,RA-FedEM tracking,0.5193971532235557,3583,0.1,0.1,0.1
+5,6,7,Classifier retrained with anchors,0.9045492603963159,3583,0.1,0.1,0.1
+5,6,7,Oracle affine (all labels),0.491208484510187,3583,0.1,0.1,0.1
+5,6,8,No compensation,0.2803030303030303,264,0.1,0.1,0.1
+5,6,8,Reference-free normalisation,0.5189393939393939,264,0.1,0.1,0.1
+5,6,8,"Anchored refit, current batch",0.5909090909090909,264,0.1,0.1,0.1
+5,6,8,"Anchoring, carried forward (no update)",0.5075757575757576,264,0.1,0.1,0.1
+5,6,8,RA-FedEM tracking,0.8143939393939394,264,0.1,0.1,0.1
+5,6,8,Classifier retrained with anchors,0.9393939393939394,264,0.1,0.1,0.1
+5,6,8,Oracle affine (all labels),0.5568181818181818,264,0.1,0.1,0.1
+5,6,9,No compensation,0.34545454545454546,440,0.1,0.1,0.1
+5,6,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.1,0.1
+5,6,9,"Anchored refit, current batch",0.45,440,0.1,0.1,0.1
+5,6,9,"Anchoring, carried forward (no update)",0.2590909090909091,440,0.1,0.1,0.1
+5,6,9,RA-FedEM tracking,0.44545454545454544,440,0.1,0.1,0.1
+5,6,9,Classifier retrained with anchors,0.9818181818181818,440,0.1,0.1,0.1
+5,6,9,Oracle affine (all labels),0.46136363636363636,440,0.1,0.1,0.1
+5,6,10,No compensation,0.44649859943977593,3570,0.1,0.1,0.1
+5,6,10,Reference-free normalisation,0.4414565826330532,3570,0.1,0.1,0.1
+5,6,10,"Anchored refit, current batch",0.3330532212885154,3570,0.1,0.1,0.1
+5,6,10,"Anchoring, carried forward (no update)",0.450140056022409,3570,0.1,0.1,0.1
+5,6,10,RA-FedEM tracking,0.44285714285714284,3570,0.1,0.1,0.1
+5,6,10,Classifier retrained with anchors,0.9005602240896359,3570,0.1,0.1,0.1
+5,6,10,Oracle affine (all labels),0.3058823529411765,3570,0.1,0.1,0.1
+5,7,2,No compensation,0.8679245283018868,1219,0.1,0.1,0.1
+5,7,2,Reference-free normalisation,0.7973748974569319,1219,0.1,0.1,0.1
+5,7,2,"Anchored refit, current batch",0.7317473338802297,1219,0.1,0.1,0.1
+5,7,2,"Anchoring, carried forward (no update)",0.8679245283018868,1219,0.1,0.1,0.1
+5,7,2,RA-FedEM tracking,0.7990155865463495,1219,0.1,0.1,0.1
+5,7,2,Classifier retrained with anchors,0.9786710418375718,1219,0.1,0.1,0.1
+5,7,2,Oracle affine (all labels),0.77850697292863,1219,0.1,0.1,0.1
+5,7,3,No compensation,0.6873798846893018,1561,0.1,0.1,0.1
+5,7,3,Reference-free normalisation,0.8302370275464446,1561,0.1,0.1,0.1
+5,7,3,"Anchored refit, current batch",0.6540679051889814,1561,0.1,0.1,0.1
+5,7,3,"Anchoring, carried forward (no update)",0.6931454196028187,1561,0.1,0.1,0.1
+5,7,3,RA-FedEM tracking,0.5080076873798847,1561,0.1,0.1,0.1
+5,7,3,Classifier retrained with anchors,0.9557975656630365,1561,0.1,0.1,0.1
+5,7,3,Oracle affine (all labels),0.547085201793722,1561,0.1,0.1,0.1
+5,7,4,No compensation,0.7426470588235294,136,0.1,0.1,0.1
+5,7,4,Reference-free normalisation,0.6544117647058824,136,0.1,0.1,0.1
+5,7,4,"Anchored refit, current batch",0.5073529411764706,136,0.1,0.1,0.1
+5,7,4,"Anchoring, carried forward (no update)",0.3014705882352941,136,0.1,0.1,0.1
+5,7,4,RA-FedEM tracking,0.27941176470588236,136,0.1,0.1,0.1
+5,7,4,Classifier retrained with anchors,0.9411764705882353,136,0.1,0.1,0.1
+5,7,4,Oracle affine (all labels),0.4264705882352941,136,0.1,0.1,0.1
+5,7,5,No compensation,0.3372093023255814,172,0.1,0.1,0.1
+5,7,5,Reference-free normalisation,0.7441860465116279,172,0.1,0.1,0.1
+5,7,5,"Anchored refit, current batch",0.7325581395348837,172,0.1,0.1,0.1
+5,7,5,"Anchoring, carried forward (no update)",0.436046511627907,172,0.1,0.1,0.1
+5,7,5,RA-FedEM tracking,0.627906976744186,172,0.1,0.1,0.1
+5,7,5,Classifier retrained with anchors,0.9883720930232558,172,0.1,0.1,0.1
+5,7,5,Oracle affine (all labels),0.7209302325581395,172,0.1,0.1,0.1
+5,7,6,No compensation,0.439647577092511,2270,0.1,0.1,0.1
+5,7,6,Reference-free normalisation,0.9229074889867841,2270,0.1,0.1,0.1
+5,7,6,"Anchored refit, current batch",0.7400881057268722,2270,0.1,0.1,0.1
+5,7,6,"Anchoring, carried forward (no update)",0.35594713656387666,2270,0.1,0.1,0.1
+5,7,6,RA-FedEM tracking,0.8665198237885463,2270,0.1,0.1,0.1
+5,7,6,Classifier retrained with anchors,0.9466960352422907,2270,0.1,0.1,0.1
+5,7,6,Oracle affine (all labels),0.7193832599118942,2270,0.1,0.1,0.1
+5,7,7,No compensation,0.44432040189785094,3583,0.1,0.1,0.1
+5,7,7,Reference-free normalisation,0.6341054981858778,3583,0.1,0.1,0.1
+5,7,7,"Anchored refit, current batch",0.509628802679319,3583,0.1,0.1,0.1
+5,7,7,"Anchoring, carried forward (no update)",0.537259279933017,3583,0.1,0.1,0.1
+5,7,7,RA-FedEM tracking,0.545632151828077,3583,0.1,0.1,0.1
+5,7,7,Classifier retrained with anchors,0.892827239743232,3583,0.1,0.1,0.1
+5,7,7,Oracle affine (all labels),0.4917666759698577,3583,0.1,0.1,0.1
+5,7,8,No compensation,0.2840909090909091,264,0.1,0.1,0.1
+5,7,8,Reference-free normalisation,0.5151515151515151,264,0.1,0.1,0.1
+5,7,8,"Anchored refit, current batch",0.7272727272727273,264,0.1,0.1,0.1
+5,7,8,"Anchoring, carried forward (no update)",0.48863636363636365,264,0.1,0.1,0.1
+5,7,8,RA-FedEM tracking,0.7992424242424242,264,0.1,0.1,0.1
+5,7,8,Classifier retrained with anchors,0.9393939393939394,264,0.1,0.1,0.1
+5,7,8,Oracle affine (all labels),0.5606060606060606,264,0.1,0.1,0.1
+5,7,9,No compensation,0.34545454545454546,440,0.1,0.1,0.1
+5,7,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.1,0.1
+5,7,9,"Anchored refit, current batch",0.46136363636363636,440,0.1,0.1,0.1
+5,7,9,"Anchoring, carried forward (no update)",0.3477272727272727,440,0.1,0.1,0.1
+5,7,9,RA-FedEM tracking,0.42272727272727273,440,0.1,0.1,0.1
+5,7,9,Classifier retrained with anchors,0.9772727272727273,440,0.1,0.1,0.1
+5,7,9,Oracle affine (all labels),0.4590909090909091,440,0.1,0.1,0.1
+5,7,10,No compensation,0.4470588235294118,3570,0.1,0.1,0.1
+5,7,10,Reference-free normalisation,0.442296918767507,3570,0.1,0.1,0.1
+5,7,10,"Anchored refit, current batch",0.5002801120448179,3570,0.1,0.1,0.1
+5,7,10,"Anchoring, carried forward (no update)",0.4602240896358543,3570,0.1,0.1,0.1
+5,7,10,RA-FedEM tracking,0.4938375350140056,3570,0.1,0.1,0.1
+5,7,10,Classifier retrained with anchors,0.764985994397759,3570,0.1,0.1,0.1
+5,7,10,Oracle affine (all labels),0.30644257703081235,3570,0.1,0.1,0.1
+5,8,2,No compensation,0.867104183757178,1219,0.01,0.1,0.1
+5,8,2,Reference-free normalisation,0.7957342083675144,1219,0.01,0.1,0.1
+5,8,2,"Anchored refit, current batch",0.7899917965545529,1219,0.01,0.1,0.1
+5,8,2,"Anchoring, carried forward (no update)",0.867104183757178,1219,0.01,0.1,0.1
+5,8,2,RA-FedEM tracking,0.748974569319114,1219,0.01,0.1,0.1
+5,8,2,Classifier retrained with anchors,0.9589827727645611,1219,0.01,0.1,0.1
+5,8,2,Oracle affine (all labels),0.7801476620180475,1219,0.01,0.1,0.1
+5,8,3,No compensation,0.6873798846893018,1561,0.01,0.1,0.1
+5,8,3,Reference-free normalisation,0.8289557975656631,1561,0.01,0.1,0.1
+5,8,3,"Anchored refit, current batch",0.5477258167841127,1561,0.01,0.1,0.1
+5,8,3,"Anchoring, carried forward (no update)",0.6707238949391415,1561,0.01,0.1,0.1
+5,8,3,RA-FedEM tracking,0.4971172325432415,1561,0.01,0.1,0.1
+5,8,3,Classifier retrained with anchors,0.9641255605381166,1561,0.01,0.1,0.1
+5,8,3,Oracle affine (all labels),0.5477258167841127,1561,0.01,0.1,0.1
+5,8,4,No compensation,0.7426470588235294,136,0.01,0.1,0.1
+5,8,4,Reference-free normalisation,0.6617647058823529,136,0.01,0.1,0.1
+5,8,4,"Anchored refit, current batch",0.5735294117647058,136,0.01,0.1,0.1
+5,8,4,"Anchoring, carried forward (no update)",0.36764705882352944,136,0.01,0.1,0.1
+5,8,4,RA-FedEM tracking,0.6323529411764706,136,0.01,0.1,0.1
+5,8,4,Classifier retrained with anchors,0.9779411764705882,136,0.01,0.1,0.1
+5,8,4,Oracle affine (all labels),0.4117647058823529,136,0.01,0.1,0.1
+5,8,5,No compensation,0.3372093023255814,172,0.01,0.1,0.1
+5,8,5,Reference-free normalisation,0.7558139534883721,172,0.01,0.1,0.1
+5,8,5,"Anchored refit, current batch",0.7209302325581395,172,0.01,0.1,0.1
+5,8,5,"Anchoring, carried forward (no update)",0.8197674418604651,172,0.01,0.1,0.1
+5,8,5,RA-FedEM tracking,0.6453488372093024,172,0.01,0.1,0.1
+5,8,5,Classifier retrained with anchors,0.9883720930232558,172,0.01,0.1,0.1
+5,8,5,Oracle affine (all labels),0.7034883720930233,172,0.01,0.1,0.1
+5,8,6,No compensation,0.4392070484581498,2270,0.01,0.1,0.1
+5,8,6,Reference-free normalisation,0.920704845814978,2270,0.01,0.1,0.1
+5,8,6,"Anchored refit, current batch",0.9026431718061674,2270,0.01,0.1,0.1
+5,8,6,"Anchoring, carried forward (no update)",0.5118942731277533,2270,0.01,0.1,0.1
+5,8,6,RA-FedEM tracking,0.871806167400881,2270,0.01,0.1,0.1
+5,8,6,Classifier retrained with anchors,0.9651982378854626,2270,0.01,0.1,0.1
+5,8,6,Oracle affine (all labels),0.7193832599118942,2270,0.01,0.1,0.1
+5,8,7,No compensation,0.4440413061680156,3583,0.01,0.1,0.1
+5,8,7,Reference-free normalisation,0.6335473067262071,3583,0.01,0.1,0.1
+5,8,7,"Anchored refit, current batch",0.577449065029305,3583,0.01,0.1,0.1
+5,8,7,"Anchoring, carried forward (no update)",0.465252581635501,3583,0.01,0.1,0.1
+5,8,7,RA-FedEM tracking,0.6159642757465811,3583,0.01,0.1,0.1
+5,8,7,Classifier retrained with anchors,0.8978509628802679,3583,0.01,0.1,0.1
+5,8,7,Oracle affine (all labels),0.48981300586101034,3583,0.01,0.1,0.1
+5,8,8,No compensation,0.2878787878787879,264,0.01,0.1,0.1
+5,8,8,Reference-free normalisation,0.5265151515151515,264,0.01,0.1,0.1
+5,8,8,"Anchored refit, current batch",0.5568181818181818,264,0.01,0.1,0.1
+5,8,8,"Anchoring, carried forward (no update)",0.42424242424242425,264,0.01,0.1,0.1
+5,8,8,RA-FedEM tracking,0.5189393939393939,264,0.01,0.1,0.1
+5,8,8,Classifier retrained with anchors,0.928030303030303,264,0.01,0.1,0.1
+5,8,8,Oracle affine (all labels),0.5643939393939394,264,0.01,0.1,0.1
+5,8,9,No compensation,0.34545454545454546,440,0.01,0.1,0.1
+5,8,9,Reference-free normalisation,0.6136363636363636,440,0.01,0.1,0.1
+5,8,9,"Anchored refit, current batch",0.49772727272727274,440,0.01,0.1,0.1
+5,8,9,"Anchoring, carried forward (no update)",0.5477272727272727,440,0.01,0.1,0.1
+5,8,9,RA-FedEM tracking,0.35454545454545455,440,0.01,0.1,0.1
+5,8,9,Classifier retrained with anchors,0.9818181818181818,440,0.01,0.1,0.1
+5,8,9,Oracle affine (all labels),0.4659090909090909,440,0.01,0.1,0.1
+5,8,10,No compensation,0.4470588235294118,3570,0.01,0.1,0.1
+5,8,10,Reference-free normalisation,0.4411764705882353,3570,0.01,0.1,0.1
+5,8,10,"Anchored refit, current batch",0.46750700280112045,3570,0.01,0.1,0.1
+5,8,10,"Anchoring, carried forward (no update)",0.43753501400560224,3570,0.01,0.1,0.1
+5,8,10,RA-FedEM tracking,0.5394957983193277,3570,0.01,0.1,0.1
+5,8,10,Classifier retrained with anchors,0.7742296918767507,3570,0.01,0.1,0.1
+5,8,10,Oracle affine (all labels),0.3061624649859944,3570,0.01,0.1,0.1
+5,9,2,No compensation,0.867104183757178,1219,0.1,0.0001,0.1
+5,9,2,Reference-free normalisation,0.7957342083675144,1219,0.1,0.0001,0.1
+5,9,2,"Anchored refit, current batch",0.7571780147662018,1219,0.1,0.0001,0.1
+5,9,2,"Anchoring, carried forward (no update)",0.867104183757178,1219,0.1,0.0001,0.1
+5,9,2,RA-FedEM tracking,0.8170631665299426,1219,0.1,0.0001,0.1
+5,9,2,Classifier retrained with anchors,0.9655455291222313,1219,0.1,0.0001,0.1
+5,9,2,Oracle affine (all labels),0.7793273174733388,1219,0.1,0.0001,0.1
+5,9,3,No compensation,0.6873798846893018,1561,0.1,0.0001,0.1
+5,9,3,Reference-free normalisation,0.8289557975656631,1561,0.1,0.0001,0.1
+5,9,3,"Anchored refit, current batch",0.6630365150544523,1561,0.1,0.0001,0.1
+5,9,3,"Anchoring, carried forward (no update)",0.7206918641896221,1561,0.1,0.0001,0.1
+5,9,3,RA-FedEM tracking,0.7905188981422165,1561,0.1,0.0001,0.1
+5,9,3,Classifier retrained with anchors,0.9762972453555413,1561,0.1,0.0001,0.1
+5,9,3,Oracle affine (all labels),0.5483664317745035,1561,0.1,0.0001,0.1
+5,9,4,No compensation,0.7426470588235294,136,0.1,0.0001,0.1
+5,9,4,Reference-free normalisation,0.6617647058823529,136,0.1,0.0001,0.1
+5,9,4,"Anchored refit, current batch",0.7058823529411765,136,0.1,0.0001,0.1
+5,9,4,"Anchoring, carried forward (no update)",0.7720588235294118,136,0.1,0.0001,0.1
+5,9,4,RA-FedEM tracking,0.6764705882352942,136,0.1,0.0001,0.1
+5,9,4,Classifier retrained with anchors,0.9558823529411765,136,0.1,0.0001,0.1
+5,9,4,Oracle affine (all labels),0.4264705882352941,136,0.1,0.0001,0.1
+5,9,5,No compensation,0.3372093023255814,172,0.1,0.0001,0.1
+5,9,5,Reference-free normalisation,0.7383720930232558,172,0.1,0.0001,0.1
+5,9,5,"Anchored refit, current batch",0.6569767441860465,172,0.1,0.0001,0.1
+5,9,5,"Anchoring, carried forward (no update)",0.813953488372093,172,0.1,0.0001,0.1
+5,9,5,RA-FedEM tracking,0.813953488372093,172,0.1,0.0001,0.1
+5,9,5,Classifier retrained with anchors,0.9825581395348837,172,0.1,0.0001,0.1
+5,9,5,Oracle affine (all labels),0.686046511627907,172,0.1,0.0001,0.1
+5,9,6,No compensation,0.4392070484581498,2270,0.1,0.0001,0.1
+5,9,6,Reference-free normalisation,0.9185022026431718,2270,0.1,0.0001,0.1
+5,9,6,"Anchored refit, current batch",0.7422907488986784,2270,0.1,0.0001,0.1
+5,9,6,"Anchoring, carried forward (no update)",0.758590308370044,2270,0.1,0.0001,0.1
+5,9,6,RA-FedEM tracking,0.8876651982378855,2270,0.1,0.0001,0.1
+5,9,6,Classifier retrained with anchors,0.926431718061674,2270,0.1,0.0001,0.1
+5,9,6,Oracle affine (all labels),0.7185022026431718,2270,0.1,0.0001,0.1
+5,9,7,No compensation,0.4437622104381803,3583,0.1,0.0001,0.1
+5,9,7,Reference-free normalisation,0.6332682109963718,3583,0.1,0.0001,0.1
+5,9,7,"Anchored refit, current batch",0.5559586938319844,3583,0.1,0.0001,0.1
+5,9,7,"Anchoring, carried forward (no update)",0.6606195925202344,3583,0.1,0.0001,0.1
+5,9,7,RA-FedEM tracking,0.610940552609545,3583,0.1,0.0001,0.1
+5,9,7,Classifier retrained with anchors,0.9056656433156572,3583,0.1,0.0001,0.1
+5,9,7,Oracle affine (all labels),0.4917666759698577,3583,0.1,0.0001,0.1
+5,9,8,No compensation,0.2840909090909091,264,0.1,0.0001,0.1
+5,9,8,Reference-free normalisation,0.5151515151515151,264,0.1,0.0001,0.1
+5,9,8,"Anchored refit, current batch",0.7386363636363636,264,0.1,0.0001,0.1
+5,9,8,"Anchoring, carried forward (no update)",0.5189393939393939,264,0.1,0.0001,0.1
+5,9,8,RA-FedEM tracking,0.7613636363636364,264,0.1,0.0001,0.1
+5,9,8,Classifier retrained with anchors,0.6553030303030303,264,0.1,0.0001,0.1
+5,9,8,Oracle affine (all labels),0.5492424242424242,264,0.1,0.0001,0.1
+5,9,9,No compensation,0.34545454545454546,440,0.1,0.0001,0.1
+5,9,9,Reference-free normalisation,0.6113636363636363,440,0.1,0.0001,0.1
+5,9,9,"Anchored refit, current batch",0.45,440,0.1,0.0001,0.1
+5,9,9,"Anchoring, carried forward (no update)",0.37727272727272726,440,0.1,0.0001,0.1
+5,9,9,RA-FedEM tracking,0.5840909090909091,440,0.1,0.0001,0.1
+5,9,9,Classifier retrained with anchors,0.9727272727272728,440,0.1,0.0001,0.1
+5,9,9,Oracle affine (all labels),0.4636363636363636,440,0.1,0.0001,0.1
+5,9,10,No compensation,0.446218487394958,3570,0.1,0.0001,0.1
+5,9,10,Reference-free normalisation,0.4414565826330532,3570,0.1,0.0001,0.1
+5,9,10,"Anchored refit, current batch",0.33473389355742295,3570,0.1,0.0001,0.1
+5,9,10,"Anchoring, carried forward (no update)",0.515686274509804,3570,0.1,0.0001,0.1
+5,9,10,RA-FedEM tracking,0.5605042016806723,3570,0.1,0.0001,0.1
+5,9,10,Classifier retrained with anchors,0.7899159663865546,3570,0.1,0.0001,0.1
+5,9,10,Oracle affine (all labels),0.30560224089635857,3570,0.1,0.0001,0.1

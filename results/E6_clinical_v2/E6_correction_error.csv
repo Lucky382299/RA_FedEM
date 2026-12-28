@@ -1,0 +1,91 @@
+rate,seed,method,MAE_corrupted_norm
+0.2,0,FedAvg (no correction),1.1706153423047136
+0.2,0,FedAvg + anchor-verified aggregation,1.1706153423047136
+0.2,0,SC-FedRC (reference-free),1.0368067716899
+0.2,0,Last-anchor offset,0.37774571233069065
+0.2,0,RA-FedEM (anchoring + reliability),0.38665629823446795
+0.2,0,RA-FedEM + fixed spike threshold,0.35605452744143967
+0.2,0,RA-FedEM + learned spike threshold,0.38663402715941486
+0.2,0,RA-FedEM + anchor-verified aggregation,0.38665629823446795
+0.2,0,RA-FedEM full (learned spike + anchor-verified aggregation),0.38663402715941486
+0.2,1,FedAvg (no correction),1.15635255483621
+0.2,1,FedAvg + anchor-verified aggregation,1.15635255483621
+0.2,1,SC-FedRC (reference-free),1.0139315540777516
+0.2,1,Last-anchor offset,0.3333352515233762
+0.2,1,RA-FedEM (anchoring + reliability),0.33904466725134313
+0.2,1,RA-FedEM + fixed spike threshold,0.3107679290561278
+0.2,1,RA-FedEM + learned spike threshold,0.3424089800974276
+0.2,1,RA-FedEM + anchor-verified aggregation,0.33904466725134313
+0.2,1,RA-FedEM full (learned spike + anchor-verified aggregation),0.3424089800974276
+0.2,2,FedAvg (no correction),1.1598384555112187
+0.2,2,FedAvg + anchor-verified aggregation,1.1598384555112187
+0.2,2,SC-FedRC (reference-free),1.0443096251462527
+0.2,2,Last-anchor offset,0.3577425155396708
+0.2,2,RA-FedEM (anchoring + reliability),0.3529484949764376
+0.2,2,RA-FedEM + fixed spike threshold,0.3510763074336985
+0.2,2,RA-FedEM + learned spike threshold,0.35755375405516454
+0.2,2,RA-FedEM + anchor-verified aggregation,0.3529484949764376
+0.2,2,RA-FedEM full (learned spike + anchor-verified aggregation),0.35755375405516454
+0.2,3,FedAvg (no correction),1.2280055428471623
+0.2,3,FedAvg + anchor-verified aggregation,1.2280055428471623
+0.2,3,SC-FedRC (reference-free),1.0053720756382571
+0.2,3,Last-anchor offset,0.3552488471938116
+0.2,3,RA-FedEM (anchoring + reliability),0.36255180785283186
+0.2,3,RA-FedEM + fixed spike threshold,0.3581497257664479
+0.2,3,RA-FedEM + learned spike threshold,0.36484739586979464
+0.2,3,RA-FedEM + anchor-verified aggregation,0.36255180785283186
+0.2,3,RA-FedEM full (learned spike + anchor-verified aggregation),0.36484739586979464
+0.2,4,FedAvg (no correction),1.169644297547916
+0.2,4,FedAvg + anchor-verified aggregation,1.169644297547916
+0.2,4,SC-FedRC (reference-free),1.000825572284074
+0.2,4,Last-anchor offset,0.34977680624643614
+0.2,4,RA-FedEM (anchoring + reliability),0.36429648829648276
+0.2,4,RA-FedEM + fixed spike threshold,0.35411589188779163
+0.2,4,RA-FedEM + learned spike threshold,0.3787705854961805
+0.2,4,RA-FedEM + anchor-verified aggregation,0.36429648829648276
+0.2,4,RA-FedEM full (learned spike + anchor-verified aggregation),0.3787705854961805
+0.4,0,FedAvg (no correction),1.210522703339885
+0.4,0,FedAvg + anchor-verified aggregation,1.210522703339885
+0.4,0,SC-FedRC (reference-free),1.0540075010107903
+0.4,0,Last-anchor offset,0.3366290253828574
+0.4,0,RA-FedEM (anchoring + reliability),0.32404872681694946
+0.4,0,RA-FedEM + fixed spike threshold,0.3324435355471663
+0.4,0,RA-FedEM + learned spike threshold,0.33103459833752263
+0.4,0,RA-FedEM + anchor-verified aggregation,0.32404872681694946
+0.4,0,RA-FedEM full (learned spike + anchor-verified aggregation),0.33103459833752263
+0.4,1,FedAvg (no correction),1.2207087609106462
+0.4,1,FedAvg + anchor-verified aggregation,1.2207087609106462
+0.4,1,SC-FedRC (reference-free),1.0967162797518593
+0.4,1,Last-anchor offset,0.34528310702538867
+0.4,1,RA-FedEM (anchoring + reliability),0.33780667198655656
+0.4,1,RA-FedEM + fixed spike threshold,0.34808936638987265
+0.4,1,RA-FedEM + learned spike threshold,0.3426540749871808
+0.4,1,RA-FedEM + anchor-verified aggregation,0.33780667198655656
+0.4,1,RA-FedEM full (learned spike + anchor-verified aggregation),0.3426540749871808
+0.4,2,FedAvg (no correction),1.1832407905341842
+0.4,2,FedAvg + anchor-verified aggregation,1.1832407905341842
+0.4,2,SC-FedRC (reference-free),1.027744052721654
+0.4,2,Last-anchor offset,0.3492955781440307
+0.4,2,RA-FedEM (anchoring + reliability),0.34199650260915915
+0.4,2,RA-FedEM + fixed spike threshold,0.3416699016444228
+0.4,2,RA-FedEM + learned spike threshold,0.34583393604913654
+0.4,2,RA-FedEM + anchor-verified aggregation,0.34199650260915915
+0.4,2,RA-FedEM full (learned spike + anchor-verified aggregation),0.34583393604913654
+0.4,3,FedAvg (no correction),1.172185178111221
+0.4,3,FedAvg + anchor-verified aggregation,1.172185178111221
+0.4,3,SC-FedRC (reference-free),1.0464144501008004
+0.4,3,Last-anchor offset,0.3520828794871793
+0.4,3,RA-FedEM (anchoring + reliability),0.36531555876865685
+0.4,3,RA-FedEM + fixed spike threshold,0.3560633775741673
+0.4,3,RA-FedEM + learned spike threshold,0.3731523211840754
+0.4,3,RA-FedEM + anchor-verified aggregation,0.36531555876865685
+0.4,3,RA-FedEM full (learned spike + anchor-verified aggregation),0.3731523211840754
+0.4,4,FedAvg (no correction),1.1962829606273844
+0.4,4,FedAvg + anchor-verified aggregation,1.1962829606273844
+0.4,4,SC-FedRC (reference-free),1.077406099458063
+0.4,4,Last-anchor offset,0.3627733861845117
+0.4,4,RA-FedEM (anchoring + reliability),0.35192320132625327
+0.4,4,RA-FedEM + fixed spike threshold,0.3500136733113501
+0.4,4,RA-FedEM + learned spike threshold,0.3563052818597924
+0.4,4,RA-FedEM + anchor-verified aggregation,0.35192320132625327
+0.4,4,RA-FedEM full (learned spike + anchor-verified aggregation),0.3563052818597924

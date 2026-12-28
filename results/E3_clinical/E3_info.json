@@ -1,0 +1,12 @@
+{
+ "eicu_stays": 1573,
+ "mimic_stays": 117,
+ "client_sizes": [
+  220,
+  221,
+  221,
+  220,
+  219
+ ],
+ "runtime_s": 2691.0
+}

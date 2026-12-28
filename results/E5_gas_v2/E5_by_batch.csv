@@ -1,0 +1,244 @@
+anchors_per_gas,batch,method,accuracy
+1,2,Low-rank drift tracking,0.8301292407108238
+1,2,No compensation,0.8659935379644589
+1,2,Normalisation + retraining,0.8835218093699515
+1,2,RA-FedEM: low-rank tracking + retraining,0.9063812600969305
+1,2,RA-FedEM: normalisation + tracking + retraining,0.8887722132471728
+1,2,Reference-free normalisation,0.7920840064620356
+1,2,Retrain with all anchors,0.9130856219709209
+1,2,"Retrain, drift-aware forgetting (lambda=0.5)",0.9146203554119549
+1,2,"Retrain, drift-aware forgetting (lambda=1.0)",0.9177705977382876
+1,3,Low-rank drift tracking,0.7908918406072106
+1,3,No compensation,0.6863377609108159
+1,3,Normalisation + retraining,0.9437697659709045
+1,3,RA-FedEM: low-rank tracking + retraining,0.9063883617963315
+1,3,RA-FedEM: normalisation + tracking + retraining,0.8736875395319418
+1,3,Reference-free normalisation,0.8316888045540797
+1,3,Retrain with all anchors,0.8629348513598988
+1,3,"Retrain, drift-aware forgetting (lambda=0.5)",0.8856419987349777
+1,3,"Retrain, drift-aware forgetting (lambda=1.0)",0.9058191018342822
+1,4,Low-rank drift tracking,0.7557692307692307
+1,4,No compensation,0.7044871794871795
+1,4,Normalisation + retraining,0.823076923076923
+1,4,RA-FedEM: low-rank tracking + retraining,0.7801282051282051
+1,4,RA-FedEM: normalisation + tracking + retraining,0.558974358974359
+1,4,Reference-free normalisation,0.6833333333333333
+1,4,Retrain with all anchors,0.7948717948717949
+1,4,"Retrain, drift-aware forgetting (lambda=0.5)",0.7589743589743589
+1,4,"Retrain, drift-aware forgetting (lambda=1.0)",0.716025641025641
+1,5,Low-rank drift tracking,0.7505208333333333
+1,5,No compensation,0.34375
+1,5,Normalisation + retraining,0.9010416666666666
+1,5,RA-FedEM: low-rank tracking + retraining,0.9395833333333334
+1,5,RA-FedEM: normalisation + tracking + retraining,0.9380208333333334
+1,5,Reference-free normalisation,0.7489583333333333
+1,5,Retrain with all anchors,0.9380208333333334
+1,5,"Retrain, drift-aware forgetting (lambda=0.5)",0.9489583333333333
+1,5,"Retrain, drift-aware forgetting (lambda=1.0)",0.9692708333333334
+1,6,Low-rank drift tracking,0.7886660854402789
+1,6,No compensation,0.4386224934612031
+1,6,Normalisation + retraining,0.9402353966870096
+1,6,RA-FedEM: low-rank tracking + retraining,0.9258500435919791
+1,6,RA-FedEM: normalisation + tracking + retraining,0.8660418482999128
+1,6,Reference-free normalisation,0.9191804707933742
+1,6,Retrain with all anchors,0.9298169136878813
+1,6,"Retrain, drift-aware forgetting (lambda=0.5)",0.9248474280732346
+1,6,"Retrain, drift-aware forgetting (lambda=1.0)",0.8829991281604185
+1,7,Low-rank drift tracking,0.645079013030219
+1,7,No compensation,0.44413640144164124
+1,7,Normalisation + retraining,0.6890767951205988
+1,7,RA-FedEM: low-rank tracking + retraining,0.8051566398669255
+1,7,RA-FedEM: normalisation + tracking + retraining,0.774715830329914
+1,7,Reference-free normalisation,0.6338508455780427
+1,7,Retrain with all anchors,0.789187690601608
+1,7,"Retrain, drift-aware forgetting (lambda=0.5)",0.8003604103132798
+1,7,"Retrain, drift-aware forgetting (lambda=1.0)",0.7680621014693652
+1,8,Low-rank drift tracking,0.6993055555555555
+1,8,No compensation,0.29930555555555555
+1,8,Normalisation + retraining,0.6413194444444444
+1,8,RA-FedEM: low-rank tracking + retraining,0.8065972222222222
+1,8,RA-FedEM: normalisation + tracking + retraining,0.6614583333333333
+1,8,Reference-free normalisation,0.532986111111111
+1,8,Retrain with all anchors,0.7430555555555556
+1,8,"Retrain, drift-aware forgetting (lambda=0.5)",0.7993055555555555
+1,8,"Retrain, drift-aware forgetting (lambda=1.0)",0.83125
+1,9,Low-rank drift tracking,0.49590517241379306
+1,9,No compensation,0.34461206896551727
+1,9,Normalisation + retraining,0.725
+1,9,RA-FedEM: low-rank tracking + retraining,0.7122844827586208
+1,9,RA-FedEM: normalisation + tracking + retraining,0.8286637931034482
+1,9,Reference-free normalisation,0.6137931034482759
+1,9,Retrain with all anchors,0.8719827586206896
+1,9,"Retrain, drift-aware forgetting (lambda=0.5)",0.9467672413793103
+1,9,"Retrain, drift-aware forgetting (lambda=1.0)",0.9543103448275861
+1,10,Low-rank drift tracking,0.5143572621035059
+1,10,No compensation,0.44663327768503064
+1,10,Normalisation + retraining,0.5781302170283806
+1,10,RA-FedEM: low-rank tracking + retraining,0.6579020589872009
+1,10,RA-FedEM: normalisation + tracking + retraining,0.5800222593210906
+1,10,Reference-free normalisation,0.4417918753478019
+1,10,Retrain with all anchors,0.6775180856983862
+1,10,"Retrain, drift-aware forgetting (lambda=0.5)",0.6860044518642182
+1,10,"Retrain, drift-aware forgetting (lambda=1.0)",0.5678074568725654
+2,2,Low-rank drift tracking,0.8193181818181818
+2,2,No compensation,0.8663961038961039
+2,2,Normalisation + retraining,0.9270292207792208
+2,2,RA-FedEM: low-rank tracking + retraining,0.9554383116883116
+2,2,RA-FedEM: normalisation + tracking + retraining,0.93125
+2,2,Reference-free normalisation,0.7922077922077922
+2,2,Retrain with all anchors,0.9487824675324676
+2,2,"Retrain, drift-aware forgetting (lambda=0.5)",0.9512987012987013
+2,2,"Retrain, drift-aware forgetting (lambda=1.0)",0.9534902597402597
+2,3,Low-rank drift tracking,0.7887055837563451
+2,3,No compensation,0.6868654822335025
+2,3,Normalisation + retraining,0.9701142131979695
+2,3,RA-FedEM: low-rank tracking + retraining,0.9517131979695431
+2,3,RA-FedEM: normalisation + tracking + retraining,0.9508883248730964
+2,3,Reference-free normalisation,0.8309644670050762
+2,3,Retrain with all anchors,0.949238578680203
+2,3,"Retrain, drift-aware forgetting (lambda=0.5)",0.9654187817258884
+2,3,"Retrain, drift-aware forgetting (lambda=1.0)",0.973223350253807
+2,4,Low-rank drift tracking,0.7311258278145696
+2,4,No compensation,0.7099337748344371
+2,4,Normalisation + retraining,0.8774834437086092
+2,4,RA-FedEM: low-rank tracking + retraining,0.857615894039735
+2,4,RA-FedEM: normalisation + tracking + retraining,0.7437086092715232
+2,4,Reference-free normalisation,0.6788079470198676
+2,4,Retrain with all anchors,0.8754966887417218
+2,4,"Retrain, drift-aware forgetting (lambda=0.5)",0.8649006622516555
+2,4,"Retrain, drift-aware forgetting (lambda=1.0)",0.8284768211920529
+2,5,Low-rank drift tracking,0.7775401069518717
+2,5,No compensation,0.3422459893048128
+2,5,Normalisation + retraining,0.951336898395722
+2,5,RA-FedEM: low-rank tracking + retraining,0.9727272727272727
+2,5,RA-FedEM: normalisation + tracking + retraining,0.9363636363636363
+2,5,Reference-free normalisation,0.7491978609625669
+2,5,Retrain with all anchors,0.9689839572192513
+2,5,"Retrain, drift-aware forgetting (lambda=0.5)",0.981283422459893
+2,5,"Retrain, drift-aware forgetting (lambda=1.0)",0.9871657754010694
+2,6,Low-rank drift tracking,0.7861013986013986
+2,6,No compensation,0.43885489510489506
+2,6,Normalisation + retraining,0.9295891608391609
+2,6,RA-FedEM: low-rank tracking + retraining,0.919493006993007
+2,6,RA-FedEM: normalisation + tracking + retraining,0.8940122377622378
+2,6,Reference-free normalisation,0.9195367132867134
+2,6,Retrain with all anchors,0.9155594405594405
+2,6,"Retrain, drift-aware forgetting (lambda=0.5)",0.9170017482517483
+2,6,"Retrain, drift-aware forgetting (lambda=1.0)",0.873076923076923
+2,7,Low-rank drift tracking,0.6548736462093863
+2,7,No compensation,0.4441266314912524
+2,7,Normalisation + retraining,0.7748125520688698
+2,7,RA-FedEM: low-rank tracking + retraining,0.868619827825604
+2,7,RA-FedEM: normalisation + tracking + retraining,0.8710080533185227
+2,7,Reference-free normalisation,0.6337406276034434
+2,7,Retrain with all anchors,0.8655373507359068
+2,7,"Retrain, drift-aware forgetting (lambda=0.5)",0.8842543737850598
+2,7,"Retrain, drift-aware forgetting (lambda=1.0)",0.870508192168842
+2,8,Low-rank drift tracking,0.6351063829787235
+2,8,No compensation,0.29645390070921984
+2,8,Normalisation + retraining,0.6943262411347517
+2,8,RA-FedEM: low-rank tracking + retraining,0.8673758865248227
+2,8,RA-FedEM: normalisation + tracking + retraining,0.7457446808510638
+2,8,Reference-free normalisation,0.5326241134751772
+2,8,Retrain with all anchors,0.8205673758865248
+2,8,"Retrain, drift-aware forgetting (lambda=0.5)",0.9124113475177305
+2,8,"Retrain, drift-aware forgetting (lambda=1.0)",0.9180851063829788
+2,9,Low-rank drift tracking,0.5
+2,9,No compensation,0.34497816593886466
+2,9,Normalisation + retraining,0.897816593886463
+2,9,RA-FedEM: low-rank tracking + retraining,0.9270742358078603
+2,9,RA-FedEM: normalisation + tracking + retraining,0.9165938864628821
+2,9,Reference-free normalisation,0.6135371179039302
+2,9,Retrain with all anchors,0.9617903930131005
+2,9,"Retrain, drift-aware forgetting (lambda=0.5)",0.9779475982532752
+2,9,"Retrain, drift-aware forgetting (lambda=1.0)",0.9746724890829694
+2,10,Low-rank drift tracking,0.5477982162764772
+2,10,No compensation,0.4466833890746934
+2,10,Normalisation + retraining,0.6848940914158306
+2,10,RA-FedEM: low-rank tracking + retraining,0.6934503901895206
+2,10,RA-FedEM: normalisation + tracking + retraining,0.6644927536231884
+2,10,Reference-free normalisation,0.44175027870680045
+2,10,Retrain with all anchors,0.7158305462653288
+2,10,"Retrain, drift-aware forgetting (lambda=0.5)",0.7660256410256411
+2,10,"Retrain, drift-aware forgetting (lambda=1.0)",0.7299609810479375
+5,2,Low-rank drift tracking,0.8052502050861362
+5,2,No compensation,0.867760459392945
+5,2,Normalisation + retraining,0.9625922887612797
+5,2,RA-FedEM: low-rank tracking + retraining,0.9742411812961445
+5,2,RA-FedEM: normalisation + tracking + retraining,0.9683347005742412
+5,2,Reference-free normalisation,0.7963084495488105
+5,2,Retrain with all anchors,0.9702214930270714
+5,2,"Retrain, drift-aware forgetting (lambda=0.5)",0.9721082854799017
+5,2,"Retrain, drift-aware forgetting (lambda=1.0)",0.9743232157506153
+5,3,Low-rank drift tracking,0.7792440743113389
+5,3,No compensation,0.6880204996796925
+5,3,Normalisation + retraining,0.9766816143497759
+5,3,RA-FedEM: low-rank tracking + retraining,0.9705317104420244
+5,3,RA-FedEM: normalisation + tracking + retraining,0.9796284433055733
+5,3,Reference-free normalisation,0.8308776425368354
+5,3,Retrain with all anchors,0.9730941704035875
+5,3,"Retrain, drift-aware forgetting (lambda=0.5)",0.9778987828315182
+5,3,"Retrain, drift-aware forgetting (lambda=1.0)",0.9812299807815503
+5,4,Low-rank drift tracking,0.7169117647058824
+5,4,No compensation,0.7345588235294118
+5,4,Normalisation + retraining,0.9610294117647058
+5,4,RA-FedEM: low-rank tracking + retraining,0.9558823529411764
+5,4,RA-FedEM: normalisation + tracking + retraining,0.8897058823529411
+5,4,Reference-free normalisation,0.6639705882352941
+5,4,Retrain with all anchors,0.95
+5,4,"Retrain, drift-aware forgetting (lambda=0.5)",0.9522058823529411
+5,4,"Retrain, drift-aware forgetting (lambda=1.0)",0.9448529411764707
+5,5,Low-rank drift tracking,0.772093023255814
+5,5,No compensation,0.3372093023255814
+5,5,Normalisation + retraining,0.9715116279069769
+5,5,RA-FedEM: low-rank tracking + retraining,0.9866279069767442
+5,5,RA-FedEM: normalisation + tracking + retraining,0.9744186046511627
+5,5,Reference-free normalisation,0.747093023255814
+5,5,Retrain with all anchors,0.9854651162790697
+5,5,"Retrain, drift-aware forgetting (lambda=0.5)",0.9889534883720931
+5,5,"Retrain, drift-aware forgetting (lambda=1.0)",0.9883720930232558
+5,6,Low-rank drift tracking,0.7648017621145374
+5,6,No compensation,0.43947136563876654
+5,6,Normalisation + retraining,0.9633039647577093
+5,6,RA-FedEM: low-rank tracking + retraining,0.9592070484581499
+5,6,RA-FedEM: normalisation + tracking + retraining,0.9417621145374448
+5,6,Reference-free normalisation,0.9202643171806167
+5,6,Retrain with all anchors,0.9582819383259912
+5,6,"Retrain, drift-aware forgetting (lambda=0.5)",0.9509251101321586
+5,6,"Retrain, drift-aware forgetting (lambda=1.0)",0.943215859030837
+5,7,Low-rank drift tracking,0.6520513536142897
+5,7,No compensation,0.44395757744906506
+5,7,Normalisation + retraining,0.8903991068936646
+5,7,RA-FedEM: low-rank tracking + retraining,0.9140106056377337
+5,7,RA-FedEM: normalisation + tracking + retraining,0.9398548702204856
+5,7,Reference-free normalisation,0.6336031258721742
+5,7,Retrain with all anchors,0.907479765559587
+5,7,"Retrain, drift-aware forgetting (lambda=0.5)",0.9430365615406083
+5,7,"Retrain, drift-aware forgetting (lambda=1.0)",0.9567959810214903
+5,8,Low-rank drift tracking,0.7174242424242425
+5,8,No compensation,0.28560606060606064
+5,8,Normalisation + retraining,0.8132575757575757
+5,8,RA-FedEM: low-rank tracking + retraining,0.9022727272727273
+5,8,RA-FedEM: normalisation + tracking + retraining,0.8708333333333332
+5,8,Reference-free normalisation,0.5231060606060606
+5,8,Retrain with all anchors,0.8969696969696969
+5,8,"Retrain, drift-aware forgetting (lambda=0.5)",0.9208333333333334
+5,8,"Retrain, drift-aware forgetting (lambda=1.0)",0.9393939393939394
+5,9,Low-rank drift tracking,0.5
+5,9,No compensation,0.3452272727272727
+5,9,Normalisation + retraining,0.9693181818181819
+5,9,RA-FedEM: low-rank tracking + retraining,0.9690909090909091
+5,9,RA-FedEM: normalisation + tracking + retraining,0.9574999999999999
+5,9,Reference-free normalisation,0.6111363636363636
+5,9,Retrain with all anchors,0.9793181818181818
+5,9,"Retrain, drift-aware forgetting (lambda=0.5)",0.9872727272727273
+5,9,"Retrain, drift-aware forgetting (lambda=1.0)",0.9879545454545454
+5,10,Low-rank drift tracking,0.5460784313725491
+5,10,No compensation,0.4465826330532213
+5,10,Normalisation + retraining,0.7998879551820728
+5,10,RA-FedEM: low-rank tracking + retraining,0.7989915966386555
+5,10,RA-FedEM: normalisation + tracking + retraining,0.8001960784313725
+5,10,Reference-free normalisation,0.4417086834733894
+5,10,Retrain with all anchors,0.8079831932773109
+5,10,"Retrain, drift-aware forgetting (lambda=0.5)",0.8497478991596639
+5,10,"Retrain, drift-aware forgetting (lambda=1.0)",0.8248459383753503

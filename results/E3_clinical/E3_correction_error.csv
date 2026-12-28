@@ -1,0 +1,121 @@
+rate,seed,method,MAE_corrupted_norm
+0.1,0,FedAvg (no correction),1.1602340544353082
+0.1,0,FedAvg + Hampel (reference-free),1.0368415435951086
+0.1,0,SC-FedRC (reference-free),0.9562789128676137
+0.1,0,Last-anchor offset,0.3534179882220257
+0.1,0,RA-FedEM,0.29625291539398896
+0.1,0,"RA-FedEM, local prior",0.45760655162997294
+0.1,0,"RA-FedEM, no spike layer",0.3433093450628535
+0.1,0,"RA-FedEM, no reliability features",0.29625291539398896
+0.1,1,FedAvg (no correction),1.1883407726017103
+0.1,1,FedAvg + Hampel (reference-free),1.1697148666206072
+0.1,1,SC-FedRC (reference-free),1.022079608015741
+0.1,1,Last-anchor offset,0.35881709686868174
+0.1,1,RA-FedEM,0.37187746062282084
+0.1,1,"RA-FedEM, local prior",0.5522746885446926
+0.1,1,"RA-FedEM, no spike layer",0.34199290839041874
+0.1,1,"RA-FedEM, no reliability features",0.37187746062282084
+0.1,2,FedAvg (no correction),1.0921198553595293
+0.1,2,FedAvg + Hampel (reference-free),1.0565366998874073
+0.1,2,SC-FedRC (reference-free),0.9849326774214158
+0.1,2,Last-anchor offset,0.3440613677463756
+0.1,2,RA-FedEM,0.3437117314015907
+0.1,2,"RA-FedEM, local prior",0.4999830455936655
+0.1,2,"RA-FedEM, no spike layer",0.32583740946246326
+0.1,2,"RA-FedEM, no reliability features",0.3437117314015907
+0.1,3,FedAvg (no correction),1.194979164330119
+0.1,3,FedAvg + Hampel (reference-free),1.0600836669611002
+0.1,3,SC-FedRC (reference-free),0.9568689068515611
+0.1,3,Last-anchor offset,0.36585648959019895
+0.1,3,RA-FedEM,0.35174417094671456
+0.1,3,"RA-FedEM, local prior",0.5358679625202044
+0.1,3,"RA-FedEM, no spike layer",0.3610707510363328
+0.1,3,"RA-FedEM, no reliability features",0.35174417094671456
+0.1,4,FedAvg (no correction),1.1844912800067218
+0.1,4,FedAvg + Hampel (reference-free),1.0972267747621494
+0.1,4,SC-FedRC (reference-free),0.9105679057788237
+0.1,4,Last-anchor offset,0.4000472060169848
+0.1,4,RA-FedEM,0.31800167839384724
+0.1,4,"RA-FedEM, local prior",0.4965344657950903
+0.1,4,"RA-FedEM, no spike layer",0.3751601581715826
+0.1,4,"RA-FedEM, no reliability features",0.31800167839384724
+0.2,0,FedAvg (no correction),1.2264869324739285
+0.2,0,FedAvg + Hampel (reference-free),1.1505209098375184
+0.2,0,SC-FedRC (reference-free),1.057731343548824
+0.2,0,Last-anchor offset,0.3449561952703715
+0.2,0,RA-FedEM,0.33176250774279537
+0.2,0,"RA-FedEM, local prior",0.5337739648493041
+0.2,0,"RA-FedEM, no spike layer",0.330542141854716
+0.2,0,"RA-FedEM, no reliability features",0.33176250774279537
+0.2,1,FedAvg (no correction),1.2387965622963957
+0.2,1,FedAvg + Hampel (reference-free),1.1561822710781515
+0.2,1,SC-FedRC (reference-free),1.0463562686031496
+0.2,1,Last-anchor offset,0.3922320606310567
+0.2,1,RA-FedEM,0.3748240435550275
+0.2,1,"RA-FedEM, local prior",0.5374538570830313
+0.2,1,"RA-FedEM, no spike layer",0.3636694134259523
+0.2,1,"RA-FedEM, no reliability features",0.3748240435550275
+0.2,2,FedAvg (no correction),1.221399392571202
+0.2,2,FedAvg + Hampel (reference-free),1.1753303046359913
+0.2,2,SC-FedRC (reference-free),1.0507792064480397
+0.2,2,Last-anchor offset,0.37693395174454825
+0.2,2,RA-FedEM,0.3759505942573375
+0.2,2,"RA-FedEM, local prior",0.5519072999458554
+0.2,2,"RA-FedEM, no spike layer",0.36317740616592936
+0.2,2,"RA-FedEM, no reliability features",0.3759505942573375
+0.2,3,FedAvg (no correction),1.2098115724103626
+0.2,3,FedAvg + Hampel (reference-free),1.1476169214436678
+0.2,3,SC-FedRC (reference-free),1.0281466563348252
+0.2,3,Last-anchor offset,0.36928072119628885
+0.2,3,RA-FedEM,0.37492978107081953
+0.2,3,"RA-FedEM, local prior",0.5412289984423299
+0.2,3,"RA-FedEM, no spike layer",0.35254534475047566
+0.2,3,"RA-FedEM, no reliability features",0.37492978107081953
+0.2,4,FedAvg (no correction),1.145275264801906
+0.2,4,FedAvg + Hampel (reference-free),1.077507421353183
+0.2,4,SC-FedRC (reference-free),1.0205503922456802
+0.2,4,Last-anchor offset,0.33533708100947857
+0.2,4,RA-FedEM,0.32571930716221553
+0.2,4,"RA-FedEM, local prior",0.5071889869230601
+0.2,4,"RA-FedEM, no spike layer",0.3088943618376886
+0.2,4,"RA-FedEM, no reliability features",0.32571930716221553
+0.4,0,FedAvg (no correction),1.1653524287559793
+0.4,0,FedAvg + Hampel (reference-free),1.1298028322975853
+0.4,0,SC-FedRC (reference-free),1.0574567397416077
+0.4,0,Last-anchor offset,0.3702954071550248
+0.4,0,RA-FedEM,0.357727080236998
+0.4,0,"RA-FedEM, local prior",0.5375645441743331
+0.4,0,"RA-FedEM, no spike layer",0.35604358522698515
+0.4,0,"RA-FedEM, no reliability features",0.357727080236998
+0.4,1,FedAvg (no correction),1.1619845651224532
+0.4,1,FedAvg + Hampel (reference-free),1.0490894958677035
+0.4,1,SC-FedRC (reference-free),1.0319973625660301
+0.4,1,Last-anchor offset,0.38568571621322506
+0.4,1,RA-FedEM,0.3525705147622228
+0.4,1,"RA-FedEM, local prior",0.5048182444233593
+0.4,1,"RA-FedEM, no spike layer",0.3590013203120177
+0.4,1,"RA-FedEM, no reliability features",0.3525705147622228
+0.4,2,FedAvg (no correction),1.1889923752860279
+0.4,2,FedAvg + Hampel (reference-free),1.084934595183818
+0.4,2,SC-FedRC (reference-free),1.091407569173364
+0.4,2,Last-anchor offset,0.3671207976789191
+0.4,2,RA-FedEM,0.3631389734043673
+0.4,2,"RA-FedEM, local prior",0.5249815584336254
+0.4,2,"RA-FedEM, no spike layer",0.34516417270395355
+0.4,2,"RA-FedEM, no reliability features",0.3631389734043673
+0.4,3,FedAvg (no correction),1.2391122138406
+0.4,3,FedAvg + Hampel (reference-free),1.1446619876583513
+0.4,3,SC-FedRC (reference-free),1.0684166670479778
+0.4,3,Last-anchor offset,0.35729346741984974
+0.4,3,RA-FedEM,0.326789398448434
+0.4,3,"RA-FedEM, local prior",0.5043973330538083
+0.4,3,"RA-FedEM, no spike layer",0.3412880745630454
+0.4,3,"RA-FedEM, no reliability features",0.326789398448434
+0.4,4,FedAvg (no correction),1.19225759290484
+0.4,4,FedAvg + Hampel (reference-free),1.107793435248883
+0.4,4,SC-FedRC (reference-free),1.0387624748590223
+0.4,4,Last-anchor offset,0.35915438672708505
+0.4,4,RA-FedEM,0.3289544483691598
+0.4,4,"RA-FedEM, local prior",0.5144604623012224
+0.4,4,"RA-FedEM, no spike layer",0.341096161175495
+0.4,4,"RA-FedEM, no reliability features",0.3289544483691598

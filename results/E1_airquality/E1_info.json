@@ -1,0 +1,13 @@
+{
+ "hours": 9357,
+ "calibration_hours": 720,
+ "clients": [
+  2160,
+  2159,
+  2159,
+  2159
+ ],
+ "flag_rate_reference_free": 0.24153040504435183,
+ "flag_rate_spike_layer": 0.012797905311531474,
+ "runtime_s": 74.6
+}

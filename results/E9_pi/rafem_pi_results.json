@@ -1,0 +1,19 @@
+{
+ "machine": "aarch64",
+ "processor": "",
+ "python": "3.13.5",
+ "numpy": "2.2.4",
+ "node": "room",
+ "model": "Raspberry Pi 4 Model B Rev 1.4",
+ "spike_layer_us_per_hour_all_sensors": 118.03741564999939,
+ "anchor_layer_us_per_hour_no_anchor": 4.890970350000146,
+ "anchor_layer_us_per_hour_with_anchor": 29.04880090000006,
+ "predictor_params": 11201,
+ "predictor_us_per_window": 92.7456249499997,
+ "predictor_us_per_window_batch256": 21.036534859375067,
+ "full_72h_stay_correction_ms": 10.293173700000013,
+ "uplink_bytes_per_round_prior": 280,
+ "uplink_bytes_per_round_model": 44804,
+ "peak_rss_MB": 32.47265625,
+ "cpu_temp_C": 50.634
+}

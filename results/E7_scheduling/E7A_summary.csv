@@ -1,0 +1,130 @@
+target,method,policy,setting,anchors,MAE,coverage,width
+CO,Kalman + adaptive drift + adaptive conformal,periodic,6.0,292.062,0.283,0.895,1.294
+CO,Kalman + adaptive drift + adaptive conformal,periodic,12.0,149.25,0.333,0.876,1.414
+CO,Kalman + adaptive drift + adaptive conformal,periodic,24.0,77.062,0.382,0.85,1.49
+CO,Kalman + adaptive drift + adaptive conformal,periodic,48.0,40.625,0.411,0.873,1.666
+CO,Kalman + adaptive drift + adaptive conformal,periodic,96.0,21.25,0.464,0.875,1.873
+CO,Kalman + adaptive drift + adaptive conformal,periodic,168.0,12.125,0.473,0.919,2.418
+CO,Kalman + adaptive drift + adaptive conformal,random,6.0,293.188,0.303,0.902,1.407
+CO,Kalman + adaptive drift + adaptive conformal,random,12.0,146.312,0.348,0.899,1.614
+CO,Kalman + adaptive drift + adaptive conformal,random,24.0,74.125,0.382,0.918,2.086
+CO,Kalman + adaptive drift + adaptive conformal,random,48.0,33.625,0.424,0.903,2.059
+CO,Kalman + adaptive drift + adaptive conformal,random,96.0,18.688,0.467,0.913,2.554
+CO,Kalman + adaptive drift + adaptive conformal,random,168.0,11.938,0.47,0.942,3.202
+CO,Kalman + adaptive drift + adaptive conformal,triggered,0.9,1393.5,0.191,0.897,0.755
+CO,Kalman + adaptive drift + adaptive conformal,triggered,1.0,1189.5,0.202,0.891,0.828
+CO,Kalman + adaptive drift + adaptive conformal,triggered,1.2,779.75,0.235,0.895,0.979
+CO,Kalman + adaptive drift + adaptive conformal,triggered,1.5,405.75,0.263,0.909,1.175
+CO,Kalman + adaptive drift + adaptive conformal,triggered,2.0,135.25,0.347,0.881,1.433
+CO,Kalman + adaptive drift + adaptive conformal,triggered,2.5,80.25,0.379,0.903,1.729
+CO,Kalman + adaptive drift + adaptive conformal,triggered,3.0,48.25,0.443,0.903,1.965
+CO,Kalman + adaptive drift + adaptive conformal,triggered,4.0,21.25,0.457,0.941,2.445
+CO,Kalman + adaptive drift + adaptive conformal,triggered,5.0,5.5,0.598,0.895,2.924
+CO,Kalman + innovation-adaptive drift,periodic,6.0,292.062,0.283,0.9,1.183
+CO,Kalman + innovation-adaptive drift,periodic,12.0,149.25,0.333,0.883,1.312
+CO,Kalman + innovation-adaptive drift,periodic,24.0,77.062,0.382,0.867,1.462
+CO,Kalman + innovation-adaptive drift,periodic,48.0,40.625,0.411,0.887,1.693
+CO,Kalman + innovation-adaptive drift,periodic,96.0,21.25,0.464,0.89,1.983
+CO,Kalman + innovation-adaptive drift,periodic,168.0,12.125,0.473,0.925,2.43
+CO,Kalman + innovation-adaptive drift,triggered,0.9,1678.5,,,
+CO,Kalman + innovation-adaptive drift,triggered,1.0,1678.5,,,
+CO,Kalman + innovation-adaptive drift,triggered,1.2,985.5,0.201,0.94,1.013
+CO,Kalman + innovation-adaptive drift,triggered,1.5,260.75,0.272,0.903,1.19
+CO,Kalman + innovation-adaptive drift,triggered,2.0,78.75,0.342,0.884,1.448
+CO,Kalman + innovation-adaptive drift,triggered,2.5,42.75,0.392,0.894,1.693
+CO,Kalman + innovation-adaptive drift,triggered,3.0,21.75,0.413,0.912,1.933
+CO,Kalman + innovation-adaptive drift,triggered,4.0,11.5,0.496,0.917,2.44
+CO,Kalman + innovation-adaptive drift,triggered,5.0,6.25,0.518,0.933,2.897
+CO,"Kalman, fixed drift rate",periodic,6.0,292.062,0.285,0.893,1.179
+CO,"Kalman, fixed drift rate",periodic,12.0,149.25,0.337,0.878,1.316
+CO,"Kalman, fixed drift rate",periodic,24.0,77.062,0.39,0.874,1.531
+CO,"Kalman, fixed drift rate",periodic,48.0,40.625,0.417,0.892,1.805
+CO,"Kalman, fixed drift rate",periodic,96.0,21.25,0.472,0.902,2.22
+CO,"Kalman, fixed drift rate",periodic,168.0,12.125,0.479,0.94,2.737
+CO,Static calibration,none,0.0,0.0,0.616,,
+NO2,Kalman + adaptive drift + adaptive conformal,periodic,6.0,298.312,13.632,0.894,57.987
+NO2,Kalman + adaptive drift + adaptive conformal,periodic,12.0,151.75,15.669,0.871,61.397
+NO2,Kalman + adaptive drift + adaptive conformal,periodic,24.0,78.0,18.159,0.835,65.143
+NO2,Kalman + adaptive drift + adaptive conformal,periodic,48.0,40.812,18.949,0.857,71.985
+NO2,Kalman + adaptive drift + adaptive conformal,periodic,96.0,21.062,19.493,0.903,86.562
+NO2,Kalman + adaptive drift + adaptive conformal,periodic,168.0,12.125,20.426,0.913,96.367
+NO2,Kalman + adaptive drift + adaptive conformal,random,6.0,299.625,13.983,0.902,61.527
+NO2,Kalman + adaptive drift + adaptive conformal,random,12.0,147.312,15.086,0.9,67.172
+NO2,Kalman + adaptive drift + adaptive conformal,random,24.0,75.812,16.557,0.908,74.901
+NO2,Kalman + adaptive drift + adaptive conformal,random,48.0,34.25,18.76,0.913,85.983
+NO2,Kalman + adaptive drift + adaptive conformal,random,96.0,18.562,20.431,0.913,94.047
+NO2,Kalman + adaptive drift + adaptive conformal,random,168.0,12.0,20.52,0.922,105.309
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,0.9,1323.0,13.037,0.714,33.824
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,1.0,967.0,13.61,0.736,37.06
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,1.2,586.0,13.567,0.806,43.82
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,1.5,329.0,15.048,0.837,53.291
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,2.0,113.0,16.267,0.88,64.511
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,2.5,58.75,17.749,0.895,74.284
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,3.0,10.5,19.716,0.856,76.305
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,4.0,7.5,18.918,0.91,91.295
+NO2,Kalman + adaptive drift + adaptive conformal,triggered,5.0,6.0,20.57,0.927,108.709
+NO2,Kalman + innovation-adaptive drift,periodic,6.0,298.312,13.632,0.909,59.582
+NO2,Kalman + innovation-adaptive drift,periodic,12.0,151.75,15.669,0.886,63.491
+NO2,Kalman + innovation-adaptive drift,periodic,24.0,78.0,18.159,0.864,69.386
+NO2,Kalman + innovation-adaptive drift,periodic,48.0,40.812,18.949,0.877,75.588
+NO2,Kalman + innovation-adaptive drift,periodic,96.0,21.062,19.493,0.908,86.034
+NO2,Kalman + innovation-adaptive drift,periodic,168.0,12.125,20.426,0.918,96.012
+NO2,Kalman + innovation-adaptive drift,triggered,0.9,1692.75,,,
+NO2,Kalman + innovation-adaptive drift,triggered,1.0,1692.75,,,
+NO2,Kalman + innovation-adaptive drift,triggered,1.2,1348.75,14.277,0.797,45.368
+NO2,Kalman + innovation-adaptive drift,triggered,1.5,657.5,13.064,0.913,56.65
+NO2,Kalman + innovation-adaptive drift,triggered,2.0,61.75,16.863,0.87,65.889
+NO2,Kalman + innovation-adaptive drift,triggered,2.5,30.25,18.613,0.88,74.12
+NO2,Kalman + innovation-adaptive drift,triggered,3.0,17.0,19.064,0.895,81.482
+NO2,Kalman + innovation-adaptive drift,triggered,4.0,7.5,19.512,0.908,93.667
+NO2,Kalman + innovation-adaptive drift,triggered,5.0,5.0,21.205,0.926,108.471
+NO2,"Kalman, fixed drift rate",periodic,6.0,298.312,13.616,0.906,59.922
+NO2,"Kalman, fixed drift rate",periodic,12.0,151.75,15.65,0.884,64.267
+NO2,"Kalman, fixed drift rate",periodic,24.0,78.0,18.244,0.874,72.787
+NO2,"Kalman, fixed drift rate",periodic,48.0,40.812,19.046,0.887,79.944
+NO2,"Kalman, fixed drift rate",periodic,96.0,21.062,19.67,0.914,91.096
+NO2,"Kalman, fixed drift rate",periodic,168.0,12.125,20.497,0.93,101.364
+NO2,Static calibration,none,0.0,0.0,19.722,,
+NOx,Kalman + adaptive drift + adaptive conformal,periodic,6.0,298.438,40.066,0.896,177.341
+NOx,Kalman + adaptive drift + adaptive conformal,periodic,12.0,151.812,46.382,0.879,191.597
+NOx,Kalman + adaptive drift + adaptive conformal,periodic,24.0,78.0,56.631,0.826,195.994
+NOx,Kalman + adaptive drift + adaptive conformal,periodic,48.0,40.812,59.448,0.86,223.368
+NOx,Kalman + adaptive drift + adaptive conformal,periodic,96.0,21.062,61.906,0.891,263.635
+NOx,Kalman + adaptive drift + adaptive conformal,periodic,168.0,12.125,70.253,0.92,366.142
+NOx,Kalman + adaptive drift + adaptive conformal,random,6.0,299.75,42.204,0.894,189.569
+NOx,Kalman + adaptive drift + adaptive conformal,random,12.0,147.375,47.765,0.899,217.853
+NOx,Kalman + adaptive drift + adaptive conformal,random,24.0,75.812,51.613,0.912,259.416
+NOx,Kalman + adaptive drift + adaptive conformal,random,48.0,34.25,57.834,0.912,289.504
+NOx,Kalman + adaptive drift + adaptive conformal,random,96.0,18.562,64.587,0.935,374.074
+NOx,Kalman + adaptive drift + adaptive conformal,random,168.0,12.0,75.307,0.917,424.356
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,0.9,1450.25,21.495,0.889,61.132
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,1.0,1385.0,18.719,0.867,67.807
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,1.2,1179.75,19.486,0.888,80.259
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,1.5,1026.5,26.308,0.842,96.904
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,2.0,776.75,29.787,0.892,125.758
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,2.5,461.75,34.376,0.891,148.466
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,3.0,214.0,44.133,0.859,166.654
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,4.0,123.75,49.551,0.878,208.286
+NOx,Kalman + adaptive drift + adaptive conformal,triggered,5.0,38.75,56.146,0.878,237.188
+NOx,Kalman + innovation-adaptive drift,periodic,6.0,298.438,40.066,0.844,138.543
+NOx,Kalman + innovation-adaptive drift,periodic,12.0,151.812,46.382,0.839,157.213
+NOx,Kalman + innovation-adaptive drift,periodic,24.0,78.0,56.631,0.816,177.431
+NOx,Kalman + innovation-adaptive drift,periodic,48.0,40.812,59.448,0.844,206.259
+NOx,Kalman + innovation-adaptive drift,periodic,96.0,21.062,61.906,0.891,261.211
+NOx,Kalman + innovation-adaptive drift,periodic,168.0,12.125,70.253,0.911,344.031
+NOx,Kalman + innovation-adaptive drift,triggered,0.9,1693.5,,,
+NOx,Kalman + innovation-adaptive drift,triggered,1.0,1693.5,,,
+NOx,Kalman + innovation-adaptive drift,triggered,1.2,1693.5,,,
+NOx,Kalman + innovation-adaptive drift,triggered,1.5,1685.75,14.077,1.0,104.678
+NOx,Kalman + innovation-adaptive drift,triggered,2.0,360.5,34.81,0.854,129.75
+NOx,Kalman + innovation-adaptive drift,triggered,2.5,145.0,38.986,0.854,148.545
+NOx,Kalman + innovation-adaptive drift,triggered,3.0,74.25,44.855,0.846,165.53
+NOx,Kalman + innovation-adaptive drift,triggered,4.0,32.0,52.328,0.856,198.054
+NOx,Kalman + innovation-adaptive drift,triggered,5.0,20.0,58.705,0.858,231.355
+NOx,"Kalman, fixed drift rate",periodic,6.0,298.438,39.776,0.823,133.394
+NOx,"Kalman, fixed drift rate",periodic,12.0,151.812,45.582,0.819,150.827
+NOx,"Kalman, fixed drift rate",periodic,24.0,78.0,56.511,0.811,182.057
+NOx,"Kalman, fixed drift rate",periodic,48.0,40.812,59.655,0.839,213.665
+NOx,"Kalman, fixed drift rate",periodic,96.0,21.062,62.097,0.879,263.265
+NOx,"Kalman, fixed drift rate",periodic,168.0,12.125,70.343,0.884,319.685
+NOx,Static calibration,none,0.0,0.0,164.09,,
